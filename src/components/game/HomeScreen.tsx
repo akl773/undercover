@@ -24,8 +24,8 @@ export function HomeScreen() {
             in the room.
           </h1>
           <p className="max-w-sm text-base leading-relaxed text-[var(--muted)]">
-            Pass-and-play word game. One device, many secrets. Civilians share a
-            word — Undercover has a close twin — Mr. White has nothing.
+            Pass-and-play word game. Most players only see a word. Undercover
+            doesn’t know they are Undercover. Only Mr. White is told who they are.
           </p>
         </div>
 

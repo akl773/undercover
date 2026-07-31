@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/Button";
 import { BrandMark, Card, PhaseLabel, Screen } from "@/components/ui/Screen";
-import { roleHint, roleLabel } from "@/lib/game/roles";
+import { roleLabel } from "@/lib/game/roles";
 import {
   selectCurrentRevealPlayer,
   useGameStore,
@@ -54,12 +54,7 @@ export function RevealScreen() {
   if (!player) return null;
 
   const isLast = idx >= total - 1;
-  const roleColor =
-    player.role === "civilian"
-      ? "text-[var(--gold)]"
-      : player.role === "undercover"
-        ? "text-[var(--ink-red)]"
-        : "text-[var(--paper)]";
+  const isMrWhite = player.role === "mr_white";
 
   return (
     <Screen className="justify-between gap-8">
@@ -79,29 +74,39 @@ export function RevealScreen() {
         </div>
 
         <Card className="space-y-4 text-center">
-          <p className={`text-sm font-semibold uppercase tracking-[0.25em] ${roleColor}`}>
-            {roleLabel(player.role)}
-          </p>
-          {player.role === "mr_white" ? (
-            <div className="space-y-2 py-4">
-              <p className="font-[family-name:var(--font-display)] text-4xl text-[var(--paper)]">
-                ???
+          {isMrWhite ? (
+            <>
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--paper)]">
+                {roleLabel("mr_white")}
               </p>
-              <p className="text-sm text-[var(--muted)]">You have no word.</p>
-            </div>
+              <div className="space-y-2 py-4">
+                <p className="font-[family-name:var(--font-display)] text-4xl text-[var(--paper)]">
+                  ???
+                </p>
+                <p className="text-sm text-[var(--muted)]">You have no word.</p>
+              </div>
+              <p className="text-sm leading-relaxed text-[var(--muted)]">
+                Listen carefully, bluff your clues, and try to guess the civilian
+                word if you’re caught.
+              </p>
+            </>
           ) : (
-            <div className="space-y-2 py-4">
-              <p className="text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
-                Your word
+            <>
+              {/* Civilian + Undercover: word only — do not reveal role */}
+              <div className="space-y-2 py-4">
+                <p className="text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
+                  Your word
+                </p>
+                <p className="font-[family-name:var(--font-display)] text-4xl tracking-wide text-[var(--gold)]">
+                  {player.word}
+                </p>
+              </div>
+              <p className="text-sm leading-relaxed text-[var(--muted)]">
+                Describe this without saying it. Find anyone who doesn’t share
+                your word — or who seems to have none.
               </p>
-              <p className="font-[family-name:var(--font-display)] text-4xl tracking-wide text-[var(--gold)]">
-                {player.word}
-              </p>
-            </div>
+            </>
           )}
-          <p className="text-sm leading-relaxed text-[var(--muted)]">
-            {roleHint(player.role)}
-          </p>
         </Card>
 
         <p className="text-center text-xs text-[var(--muted)]">
@@ -110,7 +115,11 @@ export function RevealScreen() {
       </div>
 
       <Button variant="primary" fullWidth onClick={hideReveal}>
-        {isLast ? "Hide & start discussion" : "Hide word & pass phone"}
+        {isLast
+          ? "Hide & start discussion"
+          : isMrWhite
+            ? "Hide & pass phone"
+            : "Hide word & pass phone"}
       </Button>
     </Screen>
   );

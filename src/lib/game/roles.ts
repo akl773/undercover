@@ -61,12 +61,12 @@ export function roleLabel(role: "civilian" | "undercover" | "mr_white"): string 
   }
 }
 
+/** Hints shown on secret reveal. Undercover is never told their role. */
 export function roleHint(role: "civilian" | "undercover" | "mr_white"): string {
   switch (role) {
     case "civilian":
-      return "You share the real word. Find the impostors.";
     case "undercover":
-      return "Your word is different. Blend in and survive.";
+      return "Describe this without saying it. Find anyone who doesn’t share your word.";
     case "mr_white":
       return "You have no word. Listen carefully and fake it.";
   }

@@ -23,15 +23,16 @@ export function HowToPlayScreen() {
           <ul className="space-y-2">
             <li>
               <span className="text-[var(--gold)]">Civilians</span> — all get the
-              same word. Find and eliminate impostors.
+              same word (they only see the word, not a role title).
             </li>
             <li>
               <span className="text-[var(--ink-red)]">Undercover</span> — gets a
-              related but different word. Blend in; survive.
+              related but different word. They do <strong className="text-[var(--paper)]">not</strong>{" "}
+              learn they are Undercover — only the word, same UI as civilians.
             </li>
             <li>
-              <span className="text-[var(--paper)]">Mr. White</span> — gets no
-              word. Listen, bluff, and if caught, guess the civilian word.
+              <span className="text-[var(--paper)]">Mr. White</span> — the only
+              player told their role. No word: listen, bluff, guess if caught.
             </li>
           </ul>
         </Card>
@@ -39,7 +40,10 @@ export function HowToPlayScreen() {
         <Card>
           <h2 className="mb-2 font-semibold text-[var(--paper)]">Turn flow</h2>
           <ol className="list-decimal space-y-2 pl-4">
-            <li>Pass the phone so each player privately sees their role & word.</li>
+            <li>
+              Pass the phone: most players only see a word; Mr. White sees their
+              role.
+            </li>
             <li>
               Speaking round: each living player gives a short clue (never the
               word). Order is random; Mr. White never speaks first.
