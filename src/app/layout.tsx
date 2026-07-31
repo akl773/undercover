@@ -15,10 +15,27 @@ const body = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://undercover-suj.pages.dev"),
   title: "Undercover — Word Party Game",
   description:
     "Pass-and-play PWA: Civilians, Undercover, and Mr. White. Find the impostors before they blend in.",
   applicationName: "Undercover",
+  openGraph: {
+    title: "Undercover — Word Party Game",
+    description:
+      "The pass-and-play party game of bluffing. 3–12 players, 3,000+ word pairs, one shared phone.",
+    url: "/",
+    siteName: "Undercover",
+    type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Undercover — Word Party Game",
+    description:
+      "The pass-and-play party game of bluffing. 3–12 players, 3,000+ word pairs, one shared phone.",
+    images: ["/og.png"],
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
