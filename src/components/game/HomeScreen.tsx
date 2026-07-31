@@ -1,5 +1,6 @@
 "use client";
 
+import { InstallAppButton } from "@/components/pwa/InstallAppButton";
 import { Button } from "@/components/ui/Button";
 import { BrandMark, Screen } from "@/components/ui/Screen";
 import { useGameStore } from "@/lib/store";
@@ -46,6 +47,7 @@ export function HomeScreen() {
         <Button variant="secondary" fullWidth onClick={() => setPhase("how_to_play")}>
           Full rules
         </Button>
+        <InstallAppButton />
       </div>
     </Screen>
   );

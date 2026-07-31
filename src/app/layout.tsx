@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Outfit } from "next/font/google";
+import { PwaRegister } from "@/components/pwa/PwaRegister";
 import "./globals.css";
 
 const display = Fraunces({
@@ -34,10 +35,18 @@ export const metadata: Metadata = {
     apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/manifest.webmanifest",
+  // Next may emit mobile-web-app-capable only; keep the Apple-prefixed tag too.
+  other: {
+    "apple-mobile-web-app-capable": "yes",
+    "mobile-web-app-capable": "yes",
+  },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0b0e0c",
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#0b0e0c" },
+    { color: "#0b0e0c" },
+  ],
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
@@ -57,6 +66,7 @@ export default function RootLayout({
       className={`${display.variable} ${body.variable} h-full antialiased`}
     >
       <body className="min-h-full">
+        <PwaRegister />
         <div id="__game-root">{children}</div>
       </body>
     </html>

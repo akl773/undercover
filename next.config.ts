@@ -13,8 +13,12 @@ const withPWA = withPWAInit({
   dest: "public",
   disable: process.env.NODE_ENV === "development",
   register: true,
+  // Ensure install criteria: SW with fetch handler + offline shell
   fallbacks: {
     document: "/",
+  },
+  workboxOptions: {
+    disableDevLogs: true,
   },
 });
 
