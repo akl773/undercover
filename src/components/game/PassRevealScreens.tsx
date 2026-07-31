@@ -37,7 +37,7 @@ export function PassScreen() {
         </p>
         <div className="h-24 w-24 rounded-full border-2 border-dashed border-[var(--line)] opacity-60" />
       </div>
-      <Button variant="gold" fullWidth onClick={confirmPass}>
+      <Button variant="gold" fullWidth sfx="reveal" onClick={confirmPass}>
         I’m {player.name} — show my secret
       </Button>
     </Screen>

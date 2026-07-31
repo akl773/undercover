@@ -1,7 +1,10 @@
 "use client";
 
+import { useEffect } from "react";
+import { installSfxUnlock } from "@/lib/sfx";
 import { useGameStore } from "@/lib/store";
 import { DiscussScreen } from "./DiscussScreen";
+import { EliminateScreen } from "./EliminateScreen";
 import { EliminationScreen } from "./EliminationScreen";
 import { GameOverScreen } from "./GameOverScreen";
 import { HomeScreen } from "./HomeScreen";
@@ -9,10 +12,11 @@ import { HowToPlayScreen } from "./HowToPlayScreen";
 import { MrWhiteGuessScreen } from "./MrWhiteGuessScreen";
 import { PassScreen, RevealScreen } from "./PassRevealScreens";
 import { SetupScreen } from "./SetupScreen";
-import { VoteScreen } from "./VoteScreen";
 
 export function GameApp() {
   const phase = useGameStore((s) => s.phase);
+
+  useEffect(() => installSfxUnlock(), []);
 
   switch (phase) {
     case "home":
@@ -27,8 +31,8 @@ export function GameApp() {
       return <RevealScreen />;
     case "discuss":
       return <DiscussScreen />;
-    case "vote":
-      return <VoteScreen />;
+    case "eliminate":
+      return <EliminateScreen />;
     case "elimination":
       return <EliminationScreen />;
     case "mr_white_guess":

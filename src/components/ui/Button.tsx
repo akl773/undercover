@@ -1,6 +1,7 @@
 "use client";
 
 import type { ButtonHTMLAttributes, ReactNode } from "react";
+import { playSfx, type SfxKind } from "@/lib/sfx";
 
 type Variant = "primary" | "secondary" | "danger" | "ghost" | "gold";
 
@@ -16,10 +17,20 @@ const variants: Record<Variant, string> = {
   gold: "bg-[var(--gold)] text-[var(--ink)] hover:bg-[#f0d56a] shadow-[0_4px_0_#8a7020] active:translate-y-0.5 active:shadow-[0_2px_0_#8a7020] font-semibold",
 };
 
+const defaultSfx: Record<Variant, SfxKind> = {
+  primary: "tap",
+  secondary: "soft",
+  danger: "danger",
+  ghost: "soft",
+  gold: "confirm",
+};
+
 interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: Variant;
   children: ReactNode;
   fullWidth?: boolean;
+  /** Override click sound; pass null to silence */
+  sfx?: SfxKind | null;
 }
 
 export function Button({
@@ -28,6 +39,8 @@ export function Button({
   fullWidth,
   className = "",
   type = "button",
+  sfx,
+  onClick,
   ...rest
 }: Props) {
   return (
@@ -41,6 +54,12 @@ export function Button({
       ]
         .filter(Boolean)
         .join(" ")}
+      onClick={(e) => {
+        if (sfx !== null) {
+          playSfx(sfx ?? defaultSfx[variant]);
+        }
+        onClick?.(e);
+      }}
       {...rest}
     >
       {children}

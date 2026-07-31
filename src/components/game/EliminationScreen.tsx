@@ -1,8 +1,10 @@
 "use client";
 
+import { useEffect } from "react";
 import { Button } from "@/components/ui/Button";
 import { BrandMark, Card, PhaseLabel, Screen } from "@/components/ui/Screen";
 import { roleLabel } from "@/lib/game/roles";
+import { playSfx } from "@/lib/sfx";
 import { useGameStore } from "@/lib/store";
 
 export function EliminationScreen() {
@@ -11,6 +13,10 @@ export function EliminationScreen() {
     (s) => s.continueAfterElimination,
   );
   const wordPair = useGameStore((s) => s.wordPair);
+
+  useEffect(() => {
+    if (last) playSfx("reveal");
+  }, [last?.playerId, last?.round]);
 
   if (!last) return null;
 
