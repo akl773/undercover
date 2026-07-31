@@ -34,7 +34,7 @@ export function HomeScreen() {
           <p className="mb-2 font-medium text-[var(--paper)]">How a round works</p>
           <ol className="list-decimal space-y-1.5 pl-5">
             <li>Everyone peeks at their secret (pass the phone)</li>
-            <li>Speak in turn (Mr. White never first)</li>
+            <li>Speak in turn (impostors lean late)</li>
             <li>Eliminate someone — hope you got the right one</li>
           </ol>
         </div>

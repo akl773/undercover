@@ -55,7 +55,7 @@ export interface GameState {
   /** Player ids in shuffled deal order for secret reveal */
   dealOrder: string[];
   round: number;
-  /** Shuffled speak order (player ids); Mr. White never first when possible */
+  /** Speak order (player ids); Undercover / Mr. White biased toward the end */
   speakOrder: string[];
   /** Index into speakOrder for current speaker */
   speakIndex: number;

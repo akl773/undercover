@@ -46,7 +46,7 @@ export function HowToPlayScreen() {
             </li>
             <li>
               Speaking round: each living player gives a short clue (never the
-              word). Order is random; Mr. White never speaks first.
+              word). Civilians tend to open; Undercover and Mr. White lean late.
             </li>
             <li>
               When the group agrees, open elimination and tap who goes out.

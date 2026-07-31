@@ -38,8 +38,8 @@ export function DiscussScreen() {
           Describe your word
         </h1>
         <p className="mt-2 text-sm text-[var(--muted)]">
-          One short clue each — never say the word. Order is random; Mr. White
-          never goes first.
+          One short clue each — never say the word. Civilians tend to speak
+          earlier; Undercover and Mr. White lean toward the end.
         </p>
       </div>
 
