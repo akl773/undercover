@@ -1,0 +1,65 @@
+export type Role = "civilian" | "undercover" | "mr_white";
+
+export type GamePhase =
+  | "home"
+  | "setup"
+  | "pass"
+  | "reveal"
+  | "discuss"
+  | "vote"
+  | "elimination"
+  | "mr_white_guess"
+  | "game_over"
+  | "how_to_play";
+
+export type WinnerSide = "civilians" | "impostors" | "mr_white" | null;
+
+export interface Player {
+  id: string;
+  name: string;
+  role: Role;
+  /** Secret word; null for Mr. White */
+  word: string | null;
+  eliminated: boolean;
+}
+
+export interface WordPair {
+  civilian: string;
+  undercover: string;
+}
+
+export interface RoleConfig {
+  civilian: number;
+  undercover: number;
+  mrWhite: number;
+}
+
+export interface EliminationRecord {
+  playerId: string;
+  playerName: string;
+  role: Role;
+  round: number;
+  mrWhiteGuess?: string;
+  mrWhiteGuessCorrect?: boolean;
+}
+
+export interface GameState {
+  phase: GamePhase;
+  players: Player[];
+  roleConfig: RoleConfig;
+  wordPair: WordPair | null;
+  /** Index into alive deal order during pass/reveal */
+  revealIndex: number;
+  /** Player ids in shuffled deal order for secret reveal */
+  dealOrder: string[];
+  round: number;
+  /** Current discuss turn among alive players (index into alive list) */
+  discussTurn: number;
+  votes: Record<string, string>; // voterId -> targetId
+  lastEliminated: EliminationRecord | null;
+  history: EliminationRecord[];
+  winner: WinnerSide;
+  winReason: string;
+  /** When true, skip Mr. White role entirely in setup defaults */
+  allowMrWhite: boolean;
+}
