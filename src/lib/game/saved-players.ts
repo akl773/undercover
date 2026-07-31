@@ -1,14 +1,17 @@
-import type { RoleConfig, WordDifficulty } from "./types";
+import type { Role, RoleConfig, WordDifficulty } from "./types";
 
 const STORAGE_KEY = "undercover.saved-setup.v1";
 
 const WORD_DIFFICULTIES: WordDifficulty[] = ["easy", "medium", "hard", "mixed"];
+const ROLES: Role[] = ["civilian", "undercover", "mr_white"];
 
 export interface SavedSetup {
   names: string[];
   allowMrWhite: boolean;
   roleConfig?: RoleConfig;
   wordDifficulty?: WordDifficulty;
+  /** Last deal's roles by lowercase name — used to rotate specials next game */
+  lastRoles?: Record<string, Role>;
 }
 
 function isWordDifficulty(value: unknown): value is WordDifficulty {
@@ -25,6 +28,17 @@ function isRoleConfig(value: unknown): value is RoleConfig {
   );
 }
 
+function isRole(value: unknown): value is Role {
+  return typeof value === "string" && ROLES.includes(value as Role);
+}
+
+function isLastRoles(value: unknown): value is Record<string, Role> {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return false;
+  return Object.entries(value as Record<string, unknown>).every(
+    ([k, v]) => typeof k === "string" && isRole(v),
+  );
+}
+
 function isSavedSetup(value: unknown): value is SavedSetup {
   if (!value || typeof value !== "object") return false;
   const s = value as Record<string, unknown>;
@@ -36,6 +50,7 @@ function isSavedSetup(value: unknown): value is SavedSetup {
   if (s.wordDifficulty !== undefined && !isWordDifficulty(s.wordDifficulty)) {
     return false;
   }
+  if (s.lastRoles !== undefined && !isLastRoles(s.lastRoles)) return false;
   return true;
 }
 
@@ -53,6 +68,7 @@ export function loadSavedSetup(): SavedSetup | null {
       allowMrWhite: parsed.allowMrWhite,
       roleConfig: parsed.roleConfig,
       wordDifficulty: parsed.wordDifficulty,
+      lastRoles: parsed.lastRoles,
     };
   } catch {
     return null;
@@ -69,6 +85,7 @@ export function saveSetup(data: SavedSetup): void {
       allowMrWhite: data.allowMrWhite,
       roleConfig: data.roleConfig,
       wordDifficulty: data.wordDifficulty,
+      lastRoles: data.lastRoles,
     };
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
   } catch {

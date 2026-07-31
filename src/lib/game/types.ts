@@ -78,4 +78,9 @@ export interface GameState {
   allowMrWhite: boolean;
   /** Which word-bank tier to draw from; "mixed" draws across all tiers */
   wordDifficulty: WordDifficulty;
+  /**
+   * Last deal's roles keyed by lowercase player name.
+   * Used so Undercover / Mr. White rotate across consecutive games.
+   */
+  lastRolesByName: Record<string, Role>;
 }
