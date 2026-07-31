@@ -14,6 +14,15 @@ export type GamePhase =
 
 export type WinnerSide = "civilians" | "impostors" | "mr_white" | null;
 
+/**
+ * How hard the round is for the Undercover, based on how close the two words
+ * are. "easy" = near-twin words (easy to blend in), "hard" = loosely related
+ * words (exposed fast).
+ */
+export type WordLevel = "easy" | "medium" | "hard";
+
+export type WordDifficulty = WordLevel | "mixed";
+
 export interface Player {
   id: string;
   name: string;
@@ -26,6 +35,8 @@ export interface Player {
 export interface WordPair {
   civilian: string;
   undercover: string;
+  /** Broad theme shown to Mr. White as a hint (e.g. "Food & Drink") */
+  category: string;
 }
 
 export interface RoleConfig {
@@ -65,4 +76,6 @@ export interface GameState {
   winReason: string;
   /** When true, skip Mr. White role entirely in setup defaults */
   allowMrWhite: boolean;
+  /** Which word-bank tier to draw from; "mixed" draws across all tiers */
+  wordDifficulty: WordDifficulty;
 }

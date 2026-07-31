@@ -1,11 +1,18 @@
-import type { RoleConfig } from "./types";
+import type { RoleConfig, WordDifficulty } from "./types";
 
 const STORAGE_KEY = "undercover.saved-setup.v1";
+
+const WORD_DIFFICULTIES: WordDifficulty[] = ["easy", "medium", "hard", "mixed"];
 
 export interface SavedSetup {
   names: string[];
   allowMrWhite: boolean;
   roleConfig?: RoleConfig;
+  wordDifficulty?: WordDifficulty;
+}
+
+function isWordDifficulty(value: unknown): value is WordDifficulty {
+  return WORD_DIFFICULTIES.includes(value as WordDifficulty);
 }
 
 function isRoleConfig(value: unknown): value is RoleConfig {
@@ -26,6 +33,9 @@ function isSavedSetup(value: unknown): value is SavedSetup {
   }
   if (typeof s.allowMrWhite !== "boolean") return false;
   if (s.roleConfig !== undefined && !isRoleConfig(s.roleConfig)) return false;
+  if (s.wordDifficulty !== undefined && !isWordDifficulty(s.wordDifficulty)) {
+    return false;
+  }
   return true;
 }
 
@@ -42,6 +52,7 @@ export function loadSavedSetup(): SavedSetup | null {
       names: names.slice(0, 12),
       allowMrWhite: parsed.allowMrWhite,
       roleConfig: parsed.roleConfig,
+      wordDifficulty: parsed.wordDifficulty,
     };
   } catch {
     return null;
@@ -57,6 +68,7 @@ export function saveSetup(data: SavedSetup): void {
       names,
       allowMrWhite: data.allowMrWhite,
       roleConfig: data.roleConfig,
+      wordDifficulty: data.wordDifficulty,
     };
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
   } catch {

@@ -4,9 +4,35 @@ import { useMemo, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { BrandMark, Card, PhaseLabel, Screen } from "@/components/ui/Screen";
 import { defaultRoleConfig, isValidRoleConfig } from "@/lib/game/roles";
-import { useGameStore } from "@/lib/store";
+import type { WordDifficulty } from "@/lib/game/types";
+import { DEFAULT_PLAYER_NAMES, useGameStore } from "@/lib/store";
 
-const PRESETS = ["Alex", "Sam", "Jordan", "Riley", "Casey", "Morgan"];
+const DIFFICULTIES: {
+  value: WordDifficulty;
+  label: string;
+  hint: string;
+}[] = [
+  {
+    value: "mixed",
+    label: "Mixed",
+    hint: "Any pair from the whole deck — a surprise every round.",
+  },
+  {
+    value: "easy",
+    label: "Easy",
+    hint: "Near-twin words. The Undercover blends in easily.",
+  },
+  {
+    value: "medium",
+    label: "Medium",
+    hint: "Clearly related words. A fair fight for everyone.",
+  },
+  {
+    value: "hard",
+    label: "Hard",
+    hint: "Loosely related words. The Undercover is exposed fast.",
+  },
+];
 
 export function SetupScreen() {
   const goHome = useGameStore((s) => s.goHome);
@@ -18,6 +44,8 @@ export function SetupScreen() {
   const setRoleConfig = useGameStore((s) => s.setRoleConfig);
   const allowMrWhite = useGameStore((s) => s.allowMrWhite);
   const setAllowMrWhite = useGameStore((s) => s.setAllowMrWhite);
+  const wordDifficulty = useGameStore((s) => s.wordDifficulty);
+  const setWordDifficulty = useGameStore((s) => s.setWordDifficulty);
 
   const [error, setError] = useState("");
 
@@ -53,9 +81,8 @@ export function SetupScreen() {
   }
 
   function fillDemo() {
-    const count = Math.max(5, names.length);
-    setSetupNames(PRESETS.slice(0, count));
-    setRoleConfig(defaultRoleConfig(count, allowMrWhite));
+    setSetupNames([...DEFAULT_PLAYER_NAMES]);
+    setRoleConfig(defaultRoleConfig(DEFAULT_PLAYER_NAMES.length, allowMrWhite));
     setError("");
   }
 
@@ -191,6 +218,37 @@ export function SetupScreen() {
           </Button>
         </div>
       </div>
+
+      <Card className="space-y-3">
+        <div>
+          <p className="font-semibold text-[var(--paper)]">
+            Undercover difficulty
+          </p>
+          <p className="text-xs text-[var(--muted)]">
+            How close the two secret words are
+          </p>
+        </div>
+        <div className="grid grid-cols-4 gap-2">
+          {DIFFICULTIES.map((d) => (
+            <button
+              key={d.value}
+              type="button"
+              onClick={() => setWordDifficulty(d.value)}
+              className={[
+                "rounded-xl border px-2 py-2 text-sm font-medium transition",
+                wordDifficulty === d.value
+                  ? "border-[var(--gold)] bg-[var(--gold)]/10 text-[var(--gold)]"
+                  : "border-[var(--line)] text-[var(--muted)] hover:border-[var(--gold)]/50",
+              ].join(" ")}
+            >
+              {d.label}
+            </button>
+          ))}
+        </div>
+        <p className="text-xs text-[var(--muted)]">
+          {DIFFICULTIES.find((d) => d.value === wordDifficulty)?.hint}
+        </p>
+      </Card>
 
       <Card className="space-y-4">
         <div className="flex items-center justify-between gap-3">

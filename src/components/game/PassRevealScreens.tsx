@@ -79,15 +79,20 @@ export function RevealScreen() {
               <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--paper)]">
                 {roleLabel("mr_white")}
               </p>
-              <div className="space-y-2 py-4">
+              <div className="space-y-3 py-4">
                 <p className="font-[family-name:var(--font-display)] text-4xl text-[var(--paper)]">
                   ???
                 </p>
                 <p className="text-sm text-[var(--muted)]">You have no word.</p>
+                {state.wordPair?.category && (
+                  <p className="mx-auto inline-block rounded-full border border-[var(--gold)]/50 px-4 py-1.5 text-sm text-[var(--gold)]">
+                    Hint: {state.wordPair.category}
+                  </p>
+                )}
               </div>
               <p className="text-sm leading-relaxed text-[var(--muted)]">
-                Listen carefully, bluff your clues, and try to guess the civilian
-                word if you’re caught.
+                The word is something in this theme. Listen carefully, bluff
+                your clues, and try to guess the civilian word if you’re caught.
               </p>
             </>
           ) : (

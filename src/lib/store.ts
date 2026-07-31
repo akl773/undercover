@@ -21,10 +21,36 @@ import type {
   GameState,
   Player,
   RoleConfig,
+  WinnerSide,
+  WordDifficulty,
 } from "./game/types";
 import { pickRandomWordPair } from "./game/words";
+import { playSfx } from "./sfx";
 
-const DEFAULT_SETUP_NAMES = ["", "", "", "", ""];
+function playWinSfx(winner: Exclude<WinnerSide, null>, delayMs = 0): void {
+  const kind =
+    winner === "civilians"
+      ? "victory"
+      : winner === "mr_white"
+        ? "guessRight"
+        : "defeat";
+  if (delayMs > 0) {
+    setTimeout(() => playSfx(kind), delayMs);
+  } else {
+    playSfx(kind);
+  }
+}
+
+/** Prefilled roster for a fresh setup (until a played roster is saved). */
+export const DEFAULT_PLAYER_NAMES = [
+  "Akhil",
+  "Arpita",
+  "Ajat",
+  "Riya",
+  "Kavish",
+];
+
+const EMPTY_SETUP_NAMES = ["", "", "", "", ""];
 
 function padSetupNames(names: string[], min = 3): string[] {
   if (names.length >= min) return names;
@@ -34,7 +60,7 @@ function padSetupNames(names: string[], min = 3): string[] {
 const initialState: GameState = {
   phase: "home",
   players: [],
-  setupNames: [...DEFAULT_SETUP_NAMES],
+  setupNames: [...DEFAULT_PLAYER_NAMES],
   roleConfig: defaultRoleConfig(5),
   wordPair: null,
   revealIndex: 0,
@@ -47,6 +73,7 @@ const initialState: GameState = {
   winner: null,
   winReason: "",
   allowMrWhite: true,
+  wordDifficulty: "mixed",
 };
 
 interface GameActions {
@@ -56,6 +83,7 @@ interface GameActions {
   setSetupNames: (names: string[]) => void;
   clearSetupPlayers: () => void;
   setAllowMrWhite: (allow: boolean) => void;
+  setWordDifficulty: (difficulty: WordDifficulty) => void;
   setRoleConfig: (config: RoleConfig) => void;
   startGame: (names: string[]) => { ok: true } | { ok: false; error: string };
   confirmPass: () => void;
@@ -107,6 +135,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
           Math.max(3, saved.names.length),
         ),
         allowMrWhite: saved.allowMrWhite,
+        wordDifficulty: saved.wordDifficulty ?? "mixed",
         roleConfig:
           saved.roleConfig ??
           defaultRoleConfig(saved.names.length, saved.allowMrWhite),
@@ -116,7 +145,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
     set({
       ...initialState,
       phase: "setup",
-      setupNames: [...DEFAULT_SETUP_NAMES],
+      setupNames: [...DEFAULT_PLAYER_NAMES],
       roleConfig: defaultRoleConfig(5, true),
       allowMrWhite: true,
     });
@@ -127,8 +156,9 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
   clearSetupPlayers: () => {
     clearSavedSetup();
     set({
-      setupNames: [...DEFAULT_SETUP_NAMES],
+      setupNames: [...EMPTY_SETUP_NAMES],
       allowMrWhite: true,
+      wordDifficulty: "mixed",
       roleConfig: defaultRoleConfig(5, true),
     });
   },
@@ -144,6 +174,8 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       roleConfig: defaultRoleConfig(count, allow),
     });
   },
+
+  setWordDifficulty: (wordDifficulty) => set({ wordDifficulty }),
 
   setRoleConfig: (config) => set({ roleConfig: config }),
 
@@ -178,7 +210,8 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       };
     }
 
-    const wordPair = pickRandomWordPair(get().wordPair);
+    const { wordDifficulty } = get();
+    const wordPair = pickRandomWordPair(wordDifficulty, get().wordPair);
     const players = dealRoles(cleaned, roleConfig, wordPair);
     const dealOrder = shuffleIds(players);
 
@@ -186,6 +219,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       names: cleaned,
       allowMrWhite,
       roleConfig,
+      wordDifficulty,
     });
 
     set({
@@ -203,6 +237,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       winner: null,
       winReason: "",
     });
+    playSfx("fanfare");
     return { ok: true };
   },
 
@@ -252,6 +287,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
         history: [...state.history, record],
         phase: "mr_white_guess",
       });
+      playSfx("reveal");
       return { ok: true };
     }
 
@@ -264,6 +300,11 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       winner: result.winner,
       winReason: result.reason,
     });
+    if (result.winner) {
+      playWinSfx(result.winner);
+    } else {
+      playSfx(target.role === "civilian" ? "elimSad" : "elimGood");
+    }
     return { ok: true };
   },
 
@@ -293,6 +334,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
         winner: "mr_white",
         winReason: `${last.playerName} (Mr. White) guessed the word: “${civilianWord}”.`,
       });
+      playSfx("guessRight");
       return;
     }
 
@@ -304,6 +346,10 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       winner: result.winner,
       winReason: result.reason,
     });
+    playSfx("guessWrong");
+    if (result.winner) {
+      playWinSfx(result.winner, 700);
+    }
   },
 
   continueAfterElimination: () => {
