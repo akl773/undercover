@@ -11,6 +11,11 @@ import {
   makeEliminationRecord,
 } from "./game/engine";
 import { defaultRoleConfig, isValidRoleConfig } from "./game/roles";
+import {
+  clearSavedSetup,
+  loadSavedSetup,
+  saveSetup,
+} from "./game/saved-players";
 import type {
   GamePhase,
   GameState,
@@ -19,9 +24,17 @@ import type {
 } from "./game/types";
 import { pickRandomWordPair } from "./game/words";
 
+const DEFAULT_SETUP_NAMES = ["", "", "", "", ""];
+
+function padSetupNames(names: string[], min = 3): string[] {
+  if (names.length >= min) return names;
+  return [...names, ...Array(min - names.length).fill("")];
+}
+
 const initialState: GameState = {
   phase: "home",
   players: [],
+  setupNames: [...DEFAULT_SETUP_NAMES],
   roleConfig: defaultRoleConfig(5),
   wordPair: null,
   revealIndex: 0,
@@ -40,6 +53,8 @@ interface GameActions {
   setPhase: (phase: GamePhase) => void;
   goHome: () => void;
   startSetup: () => void;
+  setSetupNames: (names: string[]) => void;
+  clearSetupPlayers: () => void;
   setAllowMrWhite: (allow: boolean) => void;
   setRoleConfig: (config: RoleConfig) => void;
   startGame: (names: string[]) => { ok: true } | { ok: false; error: string };
@@ -81,13 +96,42 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
 
   goHome: () => set({ ...initialState }),
 
-  startSetup: () =>
+  startSetup: () => {
+    const saved = loadSavedSetup();
+    if (saved) {
+      set({
+        ...initialState,
+        phase: "setup",
+        setupNames: padSetupNames(
+          saved.names,
+          Math.max(3, saved.names.length),
+        ),
+        allowMrWhite: saved.allowMrWhite,
+        roleConfig:
+          saved.roleConfig ??
+          defaultRoleConfig(saved.names.length, saved.allowMrWhite),
+      });
+      return;
+    }
     set({
       ...initialState,
       phase: "setup",
+      setupNames: [...DEFAULT_SETUP_NAMES],
       roleConfig: defaultRoleConfig(5, true),
       allowMrWhite: true,
-    }),
+    });
+  },
+
+  setSetupNames: (names) => set({ setupNames: names }),
+
+  clearSetupPlayers: () => {
+    clearSavedSetup();
+    set({
+      setupNames: [...DEFAULT_SETUP_NAMES],
+      allowMrWhite: true,
+      roleConfig: defaultRoleConfig(5, true),
+    });
+  },
 
   setAllowMrWhite: (allow) => {
     const { roleConfig } = get();
@@ -137,6 +181,12 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
     const wordPair = pickRandomWordPair(get().wordPair);
     const players = dealRoles(cleaned, roleConfig, wordPair);
     const dealOrder = shuffleIds(players);
+
+    saveSetup({
+      names: cleaned,
+      allowMrWhite,
+      roleConfig,
+    });
 
     set({
       phase: "pass",

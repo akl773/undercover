@@ -11,12 +11,14 @@ const PRESETS = ["Alex", "Sam", "Jordan", "Riley", "Casey", "Morgan"];
 export function SetupScreen() {
   const goHome = useGameStore((s) => s.goHome);
   const startGame = useGameStore((s) => s.startGame);
+  const names = useGameStore((s) => s.setupNames);
+  const setSetupNames = useGameStore((s) => s.setSetupNames);
+  const clearSetupPlayers = useGameStore((s) => s.clearSetupPlayers);
   const roleConfig = useGameStore((s) => s.roleConfig);
   const setRoleConfig = useGameStore((s) => s.setRoleConfig);
   const allowMrWhite = useGameStore((s) => s.allowMrWhite);
   const setAllowMrWhite = useGameStore((s) => s.setAllowMrWhite);
 
-  const [names, setNames] = useState<string[]>(["", "", "", "", ""]);
   const [error, setError] = useState("");
 
   const filledCount = names.filter((n) => n.trim()).length;
@@ -36,24 +38,29 @@ export function SetupScreen() {
   }, [filledCount, names.length, roleConfig, allowMrWhite]);
 
   function updateName(i: number, value: string) {
-    setNames((prev) => prev.map((n, idx) => (idx === i ? value : n)));
+    setSetupNames(names.map((n, idx) => (idx === i ? value : n)));
     setError("");
   }
 
   function addPlayer() {
     if (names.length >= 12) return;
-    setNames((prev) => [...prev, ""]);
+    setSetupNames([...names, ""]);
   }
 
   function removePlayer(i: number) {
     if (names.length <= 3) return;
-    setNames((prev) => prev.filter((_, idx) => idx !== i));
+    setSetupNames(names.filter((_, idx) => idx !== i));
   }
 
   function fillDemo() {
     const count = Math.max(5, names.length);
-    setNames(PRESETS.slice(0, count));
+    setSetupNames(PRESETS.slice(0, count));
     setRoleConfig(defaultRoleConfig(count, allowMrWhite));
+    setError("");
+  }
+
+  function clearPlayers() {
+    clearSetupPlayers();
     setError("");
   }
 
@@ -128,7 +135,7 @@ export function SetupScreen() {
           Who’s playing?
         </h1>
         <p className="mt-1 text-sm text-[var(--muted)]">
-          3–12 players. One shared phone.
+          3–12 players. One shared phone. Roster is saved when you deal.
         </p>
       </div>
 
@@ -158,7 +165,7 @@ export function SetupScreen() {
             )}
           </div>
         ))}
-        <div className="mt-1 flex gap-2">
+        <div className="mt-1 flex flex-wrap gap-2">
           <Button
             variant="secondary"
             onClick={addPlayer}
@@ -173,6 +180,14 @@ export function SetupScreen() {
             className="!py-2.5 text-sm"
           >
             Demo names
+          </Button>
+          <Button
+            variant="ghost"
+            onClick={clearPlayers}
+            disabled={filledCount === 0}
+            className="!py-2.5 text-sm text-[var(--muted)] hover:text-[var(--ink-red)]"
+          >
+            Clear players
           </Button>
         </div>
       </div>

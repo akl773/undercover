@@ -46,6 +46,8 @@ export interface EliminationRecord {
 export interface GameState {
   phase: GamePhase;
   players: Player[];
+  /** Draft roster on setup screen (persisted separately on deal) */
+  setupNames: string[];
   roleConfig: RoleConfig;
   wordPair: WordPair | null;
   /** Index into alive deal order during pass/reveal */
