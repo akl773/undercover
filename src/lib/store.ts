@@ -76,7 +76,7 @@ const initialState: GameState = {
   winReason: "",
   allowMrWhite: true,
   wordDifficulty: "mixed",
-  /** Previous deal roles by lowercase name — rotates Undercover / Mr. White */
+  /** Previous deal roles by lowercase name — re-roll if Mr. White repeats */
   lastRolesByName: {},
 };
 

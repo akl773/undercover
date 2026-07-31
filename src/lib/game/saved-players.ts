@@ -10,7 +10,7 @@ export interface SavedSetup {
   allowMrWhite: boolean;
   roleConfig?: RoleConfig;
   wordDifficulty?: WordDifficulty;
-  /** Last deal's roles by lowercase name — used to rotate specials next game */
+  /** Last deal's roles by lowercase name — used to re-roll same Mr. White */
   lastRoles?: Record<string, Role>;
 }
 

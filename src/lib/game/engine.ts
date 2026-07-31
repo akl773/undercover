@@ -21,7 +21,8 @@ export function createId(): string {
 }
 
 /**
- * Build a name→role map from the last deal (keys lowercased) for anti-repeat.
+ * Build a name→role map from the last deal (keys lowercased).
+ * Used only to re-roll when Mr. White would be the same person next game.
  */
 export function rolesByPlayerName(players: Player[]): Record<string, Role> {
   const map: Record<string, Role> = {};
@@ -32,84 +33,53 @@ export function rolesByPlayerName(players: Player[]): Record<string, Role> {
   return map;
 }
 
-/**
- * Assign roles so special seats (Undercover / Mr. White) rotate when possible.
- * People who held a special role last game are deprioritized for the same seat;
- * last-game civilians are preferred. Pure random when there is no history.
- */
-function assignRolesAvoidingRepeat(
-  names: string[],
-  config: RoleConfig,
-  previousByName?: Record<string, Role> | null,
-): Role[] {
-  const n = names.length;
-  const total =
-    config.civilian + config.undercover + config.mrWhite;
-  if (total !== n) {
-    throw new Error("Role count must match player count");
-  }
-
-  // No history → classic shuffle (uniform random deal).
-  if (!previousByName || Object.keys(previousByName).length === 0) {
-    const bag: Role[] = [
-      ...Array.from({ length: config.civilian }, () => "civilian" as const),
-      ...Array.from({ length: config.undercover }, () => "undercover" as const),
-      ...Array.from({ length: config.mrWhite }, () => "mr_white" as const),
-    ];
-    return shuffle(bag);
-  }
-
-  const roles: Role[] = Array.from({ length: n }, () => "civilian" as const);
-  const remaining = new Set(Array.from({ length: n }, (_, i) => i));
-
-  const weight = (index: number, target: Role): number => {
-    const prev = previousByName[names[index]!.trim().toLowerCase()];
-    // Random jitter keeps ties fair; large offsets enforce rotation.
-    let w = Math.random();
-    if (!prev || prev === "civilian") {
-      w += 100; // preferred for any special seat
-    } else if (prev !== target) {
-      w += 30; // was a different special — ok before same-role again
-    }
-    // same special role last game: keep base random only (last resort)
-    return w;
-  };
-
-  const pickFor = (target: Role): number => {
-    let best: number | null = null;
-    let bestW = -Infinity;
-    for (const i of remaining) {
-      const w = weight(i, target);
-      if (w > bestW) {
-        bestW = w;
-        best = i;
-      }
-    }
-    if (best == null) {
-      throw new Error("No players left to assign roles");
-    }
-    remaining.delete(best);
-    return best;
-  };
-
-  // Scarcer specials first so Mr. White rotates cleanly.
-  for (let i = 0; i < config.mrWhite; i++) {
-    roles[pickFor("mr_white")] = "mr_white";
-  }
-  for (let i = 0; i < config.undercover; i++) {
-    roles[pickFor("undercover")] = "undercover";
-  }
-  // remaining indices already civilian
-  return roles;
+/** Uniform random role bag for this config. */
+function randomRoleBag(config: RoleConfig): Role[] {
+  return shuffle([
+    ...Array.from({ length: config.civilian }, () => "civilian" as const),
+    ...Array.from({ length: config.undercover }, () => "undercover" as const),
+    ...Array.from({ length: config.mrWhite }, () => "mr_white" as const),
+  ]);
 }
 
+/** True if any current Mr. White was also Mr. White last game. */
+function mrWhiteRepeatsPrevious(
+  names: string[],
+  roles: Role[],
+  previousByName?: Record<string, Role> | null,
+): boolean {
+  if (!previousByName || Object.keys(previousByName).length === 0) return false;
+  for (let i = 0; i < names.length; i++) {
+    if (roles[i] !== "mr_white") continue;
+    const key = names[i]!.trim().toLowerCase();
+    if (previousByName[key] === "mr_white") return true;
+  }
+  return false;
+}
+
+/**
+ * Fully random role deal each game.
+ * Only constraint: if Mr. White would be the same person as last game,
+ * re-shuffle until it changes (or attempts are exhausted).
+ */
 export function dealRoles(
   names: string[],
   config: RoleConfig,
   wordPair: WordPair,
   previousByName?: Record<string, Role> | null,
 ): Player[] {
-  const assigned = assignRolesAvoidingRepeat(names, config, previousByName);
+  const total =
+    config.civilian + config.undercover + config.mrWhite;
+  if (total !== names.length) {
+    throw new Error("Role count must match player count");
+  }
+
+  const maxAttempts = 40;
+  let assigned = randomRoleBag(config);
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    if (!mrWhiteRepeatsPrevious(names, assigned, previousByName)) break;
+    assigned = randomRoleBag(config);
+  }
 
   return names.map((name, i) => {
     const role = assigned[i]!;

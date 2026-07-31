@@ -80,7 +80,7 @@ export interface GameState {
   wordDifficulty: WordDifficulty;
   /**
    * Last deal's roles keyed by lowercase player name.
-   * Used so Undercover / Mr. White rotate across consecutive games.
+   * Used only to re-roll when Mr. White would be the same person next game.
    */
   lastRolesByName: Record<string, Role>;
 }
