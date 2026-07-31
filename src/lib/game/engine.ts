@@ -105,36 +105,6 @@ export function evaluateWinner(players: Player[]): {
   return { winner: null, reason: "" };
 }
 
-export function tallyVotes(
-  votes: Record<string, string>,
-  aliveIds: Set<string>,
-): { targetId: string | null; counts: Record<string, number>; isTie: boolean } {
-  const counts: Record<string, number> = {};
-  for (const [voter, target] of Object.entries(votes)) {
-    if (!aliveIds.has(voter) || !aliveIds.has(target)) continue;
-    counts[target] = (counts[target] ?? 0) + 1;
-  }
-
-  let max = 0;
-  let leaders: string[] = [];
-  for (const [id, c] of Object.entries(counts)) {
-    if (c > max) {
-      max = c;
-      leaders = [id];
-    } else if (c === max) {
-      leaders.push(id);
-    }
-  }
-
-  if (leaders.length === 0 || max === 0) {
-    return { targetId: null, counts, isTie: false };
-  }
-  if (leaders.length > 1) {
-    return { targetId: null, counts, isTie: true };
-  }
-  return { targetId: leaders[0]!, counts, isTie: false };
-}
-
 export function normalizeGuess(s: string): string {
   return s
     .trim()

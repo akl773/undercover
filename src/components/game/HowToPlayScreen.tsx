@@ -41,11 +41,12 @@ export function HowToPlayScreen() {
           <ol className="list-decimal space-y-2 pl-4">
             <li>Pass the phone so each player privately sees their role & word.</li>
             <li>
-              In order, each living player describes their word in one short clue
-              — never say the word itself.
+              Discuss in person — each living player gives a short clue without
+              saying the word.
             </li>
-            <li>Discuss who sounded off, then vote. Majority eliminates one player.</li>
-            <li>Ties: no one is eliminated; vote again after more discussion.</li>
+            <li>
+              When the group agrees, open elimination and tap who goes out.
+            </li>
           </ol>
         </Card>
 

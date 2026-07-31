@@ -6,7 +6,7 @@ export type GamePhase =
   | "pass"
   | "reveal"
   | "discuss"
-  | "vote"
+  | "eliminate"
   | "elimination"
   | "mr_white_guess"
   | "game_over"
@@ -53,9 +53,6 @@ export interface GameState {
   /** Player ids in shuffled deal order for secret reveal */
   dealOrder: string[];
   round: number;
-  /** Current discuss turn among alive players (index into alive list) */
-  discussTurn: number;
-  votes: Record<string, string>; // voterId -> targetId
   lastEliminated: EliminationRecord | null;
   history: EliminationRecord[];
   winner: WinnerSide;

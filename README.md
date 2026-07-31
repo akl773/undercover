@@ -29,7 +29,7 @@ npm run deploy   # build + Cloudflare Pages
 
 1. Deal secrets (pass the phone).
 2. Each living player gives a short clue — never the actual word.
-3. Vote. Majority eliminates one player (ties = no elimination).
+3. Discuss in person, then eliminate someone on the phone.
 4. If Mr. White is out, they get one guess at the civilian word.
 5. Repeat until win conditions hit.
 

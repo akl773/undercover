@@ -34,7 +34,7 @@ export function HomeScreen() {
           <ol className="list-decimal space-y-1.5 pl-5">
             <li>Everyone peeks at their secret (pass the phone)</li>
             <li>Describe your word without saying it</li>
-            <li>Vote someone out — hope you got the right one</li>
+            <li>Eliminate someone — hope you got the right one</li>
           </ol>
         </div>
       </div>

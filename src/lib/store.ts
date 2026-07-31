@@ -8,7 +8,6 @@ import {
   evaluateWinner,
   isCorrectCivilianGuess,
   makeEliminationRecord,
-  tallyVotes,
 } from "./game/engine";
 import { defaultRoleConfig, isValidRoleConfig } from "./game/roles";
 import type {
@@ -27,8 +26,6 @@ const initialState: GameState = {
   revealIndex: 0,
   dealOrder: [],
   round: 1,
-  discussTurn: 0,
-  votes: {},
   lastEliminated: null,
   history: [],
   winner: null,
@@ -46,11 +43,10 @@ interface GameActions {
   confirmPass: () => void;
   hideReveal: () => void;
   beginDiscuss: () => void;
-  nextDiscussTurn: () => void;
-  beginVote: () => void;
-  castVote: (voterId: string, targetId: string) => void;
-  resolveVote: () => { ok: true } | { ok: false; error: string };
-  skipEliminationContinue: () => void;
+  beginEliminate: () => void;
+  eliminatePlayer: (
+    playerId: string,
+  ) => { ok: true } | { ok: false; error: string };
   submitMrWhiteGuess: (guess: string) => void;
   continueAfterElimination: () => void;
   playAgainSamePlayers: () => void;
@@ -109,15 +105,20 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
     const { allowMrWhite } = get();
     let { roleConfig } = get();
 
-    // Auto-adjust config if player count changed
     const total =
       roleConfig.civilian + roleConfig.undercover + roleConfig.mrWhite;
-    if (total !== cleaned.length || !isValidRoleConfig(roleConfig, cleaned.length)) {
+    if (
+      total !== cleaned.length ||
+      !isValidRoleConfig(roleConfig, cleaned.length)
+    ) {
       roleConfig = defaultRoleConfig(cleaned.length, allowMrWhite);
     }
 
     if (!isValidRoleConfig(roleConfig, cleaned.length)) {
-      return { ok: false, error: "Invalid role configuration for this group size." };
+      return {
+        ok: false,
+        error: "Invalid role configuration for this group size.",
+      };
     }
 
     const wordPair = pickRandomWordPair(get().wordPair);
@@ -132,8 +133,6 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       revealIndex: 0,
       dealOrder,
       round: 1,
-      discussTurn: 0,
-      votes: {},
       lastEliminated: null,
       history: [],
       winner: null,
@@ -148,68 +147,36 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
     const { revealIndex, dealOrder } = get();
     const next = revealIndex + 1;
     if (next >= dealOrder.length) {
-      set({ phase: "discuss", revealIndex: next, discussTurn: 0 });
+      set({ phase: "discuss", revealIndex: next });
     } else {
       set({ phase: "pass", revealIndex: next });
     }
   },
 
-  beginDiscuss: () => set({ phase: "discuss", discussTurn: 0 }),
+  beginDiscuss: () => set({ phase: "discuss" }),
 
-  nextDiscussTurn: () => {
-    const alive = alivePlayers(get().players);
-    if (alive.length === 0) return;
-    set({ discussTurn: (get().discussTurn + 1) % alive.length });
-  },
+  beginEliminate: () => set({ phase: "eliminate" }),
 
-  beginVote: () => set({ phase: "vote", votes: {} }),
-
-  castVote: (voterId, targetId) => {
-    const { players, votes } = get();
-    const alive = new Set(alivePlayers(players).map((p) => p.id));
-    if (!alive.has(voterId) || !alive.has(targetId) || voterId === targetId) {
-      return;
-    }
-    set({ votes: { ...votes, [voterId]: targetId } });
-  },
-
-  resolveVote: () => {
+  eliminatePlayer: (playerId) => {
     const state = get();
-    const alive = alivePlayers(state.players);
-    const aliveIds = new Set(alive.map((p) => p.id));
-
-    // Everyone alive must vote
-    for (const p of alive) {
-      if (!state.votes[p.id]) {
-        return { ok: false, error: "Every living player must cast a vote." };
-      }
+    const target = state.players.find(
+      (p) => p.id === playerId && !p.eliminated,
+    );
+    if (!target) {
+      return { ok: false, error: "Pick someone still in the game." };
     }
 
-    const { targetId, isTie } = tallyVotes(state.votes, aliveIds);
-    if (isTie || !targetId) {
-      return {
-        ok: false,
-        error: "It's a tie — discuss and vote again (no elimination).",
-      };
-    }
-
-    const target = state.players.find((p) => p.id === targetId);
-    if (!target) return { ok: false, error: "Invalid vote target." };
-
-    // Mark eliminated
     const players = state.players.map((p) =>
-      p.id === targetId ? { ...p, eliminated: true } : p,
+      p.id === playerId ? { ...p, eliminated: true } : p,
     );
     const record = makeEliminationRecord(target, state.round);
 
-    // Mr. White gets a final guess
     if (target.role === "mr_white") {
       set({
         players,
         lastEliminated: record,
         history: [...state.history, record],
         phase: "mr_white_guess",
-        votes: {},
       });
       return { ok: true };
     }
@@ -222,14 +189,8 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       phase: result.winner ? "game_over" : "elimination",
       winner: result.winner,
       winReason: result.reason,
-      votes: {},
     });
     return { ok: true };
-  },
-
-  skipEliminationContinue: () => {
-    // After tie message path — stay on vote cleared
-    set({ phase: "vote", votes: {} });
   },
 
   submitMrWhiteGuess: (guess) => {
@@ -245,7 +206,9 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       mrWhiteGuessCorrect: correct,
     };
     const history = state.history.map((h) =>
-      h.playerId === last.playerId && h.round === last.round ? updatedRecord : h,
+      h.playerId === last.playerId && h.round === last.round
+        ? updatedRecord
+        : h,
     );
 
     if (correct) {
@@ -275,7 +238,6 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       set({ phase: "game_over" });
       return;
     }
-    // Next round: re-check (safety) and advance
     const result = evaluateWinner(state.players);
     if (result.winner) {
       set({
@@ -288,8 +250,6 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
     set({
       phase: "discuss",
       round: state.round + 1,
-      discussTurn: 0,
-      votes: {},
       lastEliminated: null,
     });
   },
