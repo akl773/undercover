@@ -56,6 +56,32 @@ export function alivePlayers(players: Player[]): Player[] {
   return players.filter((p) => !p.eliminated);
 }
 
+/**
+ * Random speak order for living players.
+ * Mr. White is never first when at least one non–Mr. White is still alive
+ * (so they can hear a real clue before speaking).
+ */
+export function buildSpeakOrder(players: Player[]): string[] {
+  const alive = alivePlayers(players);
+  if (alive.length === 0) return [];
+  if (alive.length === 1) return [alive[0]!.id];
+
+  const nonWhite = alive.filter((p) => p.role !== "mr_white");
+  const whites = alive.filter((p) => p.role === "mr_white");
+
+  if (nonWhite.length === 0) {
+    return shuffle(alive.map((p) => p.id));
+  }
+
+  const firstPool = shuffle(nonWhite);
+  const first = firstPool[0]!;
+  const rest = shuffle([
+    ...firstPool.slice(1),
+    ...whites,
+  ]);
+  return [first.id, ...rest.map((p) => p.id)];
+}
+
 export function countAliveByRole(players: Player[]): {
   civilian: number;
   undercover: number;

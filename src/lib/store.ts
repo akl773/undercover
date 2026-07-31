@@ -3,6 +3,7 @@
 import { create } from "zustand";
 import {
   alivePlayers,
+  buildSpeakOrder,
   countAliveByRole,
   dealRoles,
   evaluateWinner,
@@ -26,6 +27,8 @@ const initialState: GameState = {
   revealIndex: 0,
   dealOrder: [],
   round: 1,
+  speakOrder: [],
+  speakIndex: 0,
   lastEliminated: null,
   history: [],
   winner: null,
@@ -43,6 +46,7 @@ interface GameActions {
   confirmPass: () => void;
   hideReveal: () => void;
   beginDiscuss: () => void;
+  nextSpeaker: () => void;
   beginEliminate: () => void;
   eliminatePlayer: (
     playerId: string,
@@ -59,6 +63,15 @@ function shuffleIds(players: Player[]): string[] {
     [ids[i], ids[j]] = [ids[j]!, ids[i]!];
   }
   return ids;
+}
+
+function enterDiscuss(players: Player[], extra: Partial<GameState> = {}) {
+  return {
+    phase: "discuss" as const,
+    speakOrder: buildSpeakOrder(players),
+    speakIndex: 0,
+    ...extra,
+  };
 }
 
 export const useGameStore = create<GameState & GameActions>((set, get) => ({
@@ -133,6 +146,8 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       revealIndex: 0,
       dealOrder,
       round: 1,
+      speakOrder: [],
+      speakIndex: 0,
       lastEliminated: null,
       history: [],
       winner: null,
@@ -144,16 +159,25 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
   confirmPass: () => set({ phase: "reveal" }),
 
   hideReveal: () => {
-    const { revealIndex, dealOrder } = get();
+    const { revealIndex, dealOrder, players } = get();
     const next = revealIndex + 1;
     if (next >= dealOrder.length) {
-      set({ phase: "discuss", revealIndex: next });
+      set({ ...enterDiscuss(players), revealIndex: next });
     } else {
       set({ phase: "pass", revealIndex: next });
     }
   },
 
-  beginDiscuss: () => set({ phase: "discuss" }),
+  beginDiscuss: () => {
+    const { players } = get();
+    set(enterDiscuss(players));
+  },
+
+  nextSpeaker: () => {
+    const { speakOrder, speakIndex } = get();
+    if (speakOrder.length === 0) return;
+    set({ speakIndex: (speakIndex + 1) % speakOrder.length });
+  },
 
   beginEliminate: () => set({ phase: "eliminate" }),
 
@@ -247,11 +271,12 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       });
       return;
     }
-    set({
-      phase: "discuss",
-      round: state.round + 1,
-      lastEliminated: null,
-    });
+    set(
+      enterDiscuss(state.players, {
+        round: state.round + 1,
+        lastEliminated: null,
+      }),
+    );
   },
 
   playAgainSamePlayers: () => {
@@ -264,6 +289,12 @@ export function selectCurrentRevealPlayer(state: GameState): Player | null {
   const id = state.dealOrder[state.revealIndex];
   if (!id) return null;
   return state.players.find((p) => p.id === id) ?? null;
+}
+
+export function selectCurrentSpeaker(state: GameState): Player | null {
+  const id = state.speakOrder[state.speakIndex];
+  if (!id) return null;
+  return state.players.find((p) => p.id === id && !p.eliminated) ?? null;
 }
 
 export function selectAlive(state: GameState): Player[] {

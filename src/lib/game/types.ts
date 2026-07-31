@@ -53,6 +53,10 @@ export interface GameState {
   /** Player ids in shuffled deal order for secret reveal */
   dealOrder: string[];
   round: number;
+  /** Shuffled speak order (player ids); Mr. White never first when possible */
+  speakOrder: string[];
+  /** Index into speakOrder for current speaker */
+  speakIndex: number;
   lastEliminated: EliminationRecord | null;
   history: EliminationRecord[];
   winner: WinnerSide;
