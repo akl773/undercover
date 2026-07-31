@@ -63,7 +63,7 @@ export function HowToPlayScreen() {
             </li>
             <li>
               <strong className="text-[var(--paper)]">Impostors</strong> (Undercover
-              + Mr. White) win when remaining civilians ≤ remaining impostors.
+              + Mr. White) win when only one civilian remains.
             </li>
             <li>
               <strong className="text-[var(--paper)]">Mr. White alone</strong> wins

@@ -24,7 +24,7 @@ npm run deploy   # build + Cloudflare Pages
 | Role | Word | Goal |
 |------|------|------|
 | **Civilian** | Shared word A | Eliminate all impostors |
-| **Undercover** | Related word B | Survive until impostors ≥ civilians |
+| **Undercover** | Related word B | Survive until only 1 civilian left |
 | **Mr. White** | None | Bluff; if eliminated, guess word A to solo-win |
 
 1. Deal secrets (pass the phone).
@@ -36,7 +36,7 @@ npm run deploy   # build + Cloudflare Pages
 **Wins**
 
 - **Civilians**: no Undercover or Mr. White left
-- **Impostors**: remaining civilians ≤ remaining impostors
+- **Impostors**: only 1 civilian left (official app rule)
 - **Mr. White alone**: correct word guess when eliminated
 
 3–12 players. English word pairs in `src/lib/game/words.ts`.

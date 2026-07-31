@@ -119,8 +119,10 @@ export function countAliveByRole(players: Player[]): {
 
 /**
  * Check win after an elimination (and optional failed Mr. White guess).
- * Impostors win when remaining civilians ≤ remaining impostors.
- * Civilians win when no impostors remain.
+ * Matches official Undercover (Yanstar) app rules:
+ * - Civilians win when no Undercover or Mr. White remain.
+ * - Impostors win when they survive until only 1 civilian is left
+ *   (or none remain as an edge case).
  */
 export function evaluateWinner(players: Player[]): {
   winner: WinnerSide;
@@ -135,13 +137,14 @@ export function evaluateWinner(players: Player[]): {
     };
   }
 
-  if (civilian <= impostors) {
+  // Official app: infiltrators win when only 1 civilian remains.
+  if (civilian <= 1) {
     return {
       winner: "impostors",
       reason:
         civilian === 0
           ? "No civilians remain."
-          : "Impostors equal or outnumber the civilians.",
+          : "Only one civilian remains.",
     };
   }
 
