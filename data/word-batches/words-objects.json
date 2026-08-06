@@ -20,11 +20,6 @@
     "level": "easy"
   },
   {
-    "a": "Armchair",
-    "b": "Recliner",
-    "level": "easy"
-  },
-  {
     "a": "Desk",
     "b": "Table",
     "level": "easy"
@@ -40,18 +35,8 @@
     "level": "easy"
   },
   {
-    "a": "Curtain",
-    "b": "Drapes",
-    "level": "easy"
-  },
-  {
     "a": "Stool",
     "b": "Bench",
-    "level": "easy"
-  },
-  {
-    "a": "Nightstand",
-    "b": "Side Table",
     "level": "easy"
   },
   {
@@ -67,11 +52,6 @@
   {
     "a": "Pot",
     "b": "Pan",
-    "level": "easy"
-  },
-  {
-    "a": "Jug",
-    "b": "Pitcher",
     "level": "easy"
   },
   {
@@ -92,11 +72,6 @@
   {
     "a": "Kettle",
     "b": "Teapot",
-    "level": "easy"
-  },
-  {
-    "a": "Tray",
-    "b": "Platter",
     "level": "easy"
   },
   {
@@ -180,18 +155,8 @@
     "level": "easy"
   },
   {
-    "a": "Tap",
-    "b": "Faucet",
-    "level": "easy"
-  },
-  {
     "a": "Bathtub",
     "b": "Shower",
-    "level": "easy"
-  },
-  {
-    "a": "Perfume",
-    "b": "Cologne",
     "level": "easy"
   },
   {
@@ -212,11 +177,6 @@
   {
     "a": "Sponge",
     "b": "Scrubber",
-    "level": "easy"
-  },
-  {
-    "a": "Bucket",
-    "b": "Pail",
     "level": "easy"
   },
   {
@@ -270,11 +230,6 @@
     "level": "easy"
   },
   {
-    "a": "Sweater",
-    "b": "Jumper",
-    "level": "easy"
-  },
-  {
     "a": "Hoodie",
     "b": "Sweatshirt",
     "level": "easy"
@@ -295,18 +250,8 @@
     "level": "easy"
   },
   {
-    "a": "Vest",
-    "b": "Tank Top",
-    "level": "easy"
-  },
-  {
     "a": "Blouse",
     "b": "Shirt",
-    "level": "easy"
-  },
-  {
-    "a": "Leggings",
-    "b": "Tights",
     "level": "easy"
   },
   {
@@ -315,43 +260,13 @@
     "level": "easy"
   },
   {
-    "a": "Suit",
-    "b": "Tuxedo",
-    "level": "easy"
-  },
-  {
-    "a": "Pajamas",
-    "b": "Nightgown",
-    "level": "easy"
-  },
-  {
     "a": "Jacket",
     "b": "Coat",
     "level": "easy"
   },
   {
-    "a": "Raincoat",
-    "b": "Windbreaker",
-    "level": "easy"
-  },
-  {
-    "a": "Poncho",
-    "b": "Cape",
-    "level": "easy"
-  },
-  {
     "a": "Scarf",
     "b": "Shawl",
-    "level": "easy"
-  },
-  {
-    "a": "Gloves",
-    "b": "Mittens",
-    "level": "easy"
-  },
-  {
-    "a": "Sneakers",
-    "b": "Trainers",
     "level": "easy"
   },
   {
@@ -362,16 +277,6 @@
   {
     "a": "Slippers",
     "b": "Sandals",
-    "level": "easy"
-  },
-  {
-    "a": "Heels",
-    "b": "Stilettos",
-    "level": "easy"
-  },
-  {
-    "a": "Socks",
-    "b": "Stockings",
     "level": "easy"
   },
   {
@@ -405,11 +310,6 @@
     "level": "easy"
   },
   {
-    "a": "Backpack",
-    "b": "Rucksack",
-    "level": "easy"
-  },
-  {
     "a": "Suitcase",
     "b": "Trolley Bag",
     "level": "easy"
@@ -427,11 +327,6 @@
   {
     "a": "Tote Bag",
     "b": "Shopping Bag",
-    "level": "easy"
-  },
-  {
-    "a": "Briefcase",
-    "b": "Satchel",
     "level": "easy"
   },
   {
@@ -505,18 +400,8 @@
     "level": "easy"
   },
   {
-    "a": "Yarn",
-    "b": "Thread",
-    "level": "easy"
-  },
-  {
     "a": "Needle",
     "b": "Pin",
-    "level": "easy"
-  },
-  {
-    "a": "Hammer",
-    "b": "Mallet",
     "level": "easy"
   },
   {
@@ -555,11 +440,6 @@
     "level": "easy"
   },
   {
-    "a": "Rake",
-    "b": "Hoe",
-    "level": "easy"
-  },
-  {
     "a": "Watering Can",
     "b": "Hose",
     "level": "easy"
@@ -585,11 +465,6 @@
     "level": "easy"
   },
   {
-    "a": "Tablet",
-    "b": "E-Reader",
-    "level": "easy"
-  },
-  {
     "a": "Charger",
     "b": "Power Bank",
     "level": "easy"
@@ -597,11 +472,6 @@
   {
     "a": "Earphones",
     "b": "Headphones",
-    "level": "easy"
-  },
-  {
-    "a": "Camera",
-    "b": "Camcorder",
     "level": "easy"
   },
   {
@@ -665,11 +535,6 @@
     "level": "easy"
   },
   {
-    "a": "Turntable",
-    "b": "Record Player",
-    "level": "easy"
-  },
-  {
     "a": "DVD",
     "b": "CD",
     "level": "easy"
@@ -725,36 +590,6 @@
     "level": "easy"
   },
   {
-    "a": "Guitar",
-    "b": "Ukulele",
-    "level": "easy"
-  },
-  {
-    "a": "Violin",
-    "b": "Cello",
-    "level": "easy"
-  },
-  {
-    "a": "Cello",
-    "b": "Double Bass",
-    "level": "easy"
-  },
-  {
-    "a": "Flute",
-    "b": "Recorder",
-    "level": "easy"
-  },
-  {
-    "a": "Trumpet",
-    "b": "Trombone",
-    "level": "easy"
-  },
-  {
-    "a": "Saxophone",
-    "b": "Clarinet",
-    "level": "easy"
-  },
-  {
     "a": "Doll",
     "b": "Action Figure",
     "level": "easy"
@@ -772,11 +607,6 @@
   {
     "a": "Marbles",
     "b": "Beads",
-    "level": "easy"
-  },
-  {
-    "a": "Slide",
-    "b": "Swing",
     "level": "easy"
   },
   {
@@ -802,11 +632,6 @@
   {
     "a": "Crib",
     "b": "Cradle",
-    "level": "easy"
-  },
-  {
-    "a": "Rattle",
-    "b": "Teether",
     "level": "easy"
   },
   {
@@ -887,11 +712,6 @@
   {
     "a": "Table",
     "b": "Bench",
-    "level": "medium"
-  },
-  {
-    "a": "Mattress",
-    "b": "Futon",
     "level": "medium"
   },
   {
@@ -1140,18 +960,8 @@
     "level": "medium"
   },
   {
-    "a": "Swimsuit",
-    "b": "Wetsuit",
-    "level": "medium"
-  },
-  {
     "a": "Apron",
     "b": "Bib",
-    "level": "medium"
-  },
-  {
-    "a": "Belt",
-    "b": "Suspenders",
     "level": "medium"
   },
   {
@@ -1175,11 +985,6 @@
     "level": "medium"
   },
   {
-    "a": "Beanie",
-    "b": "Earmuffs",
-    "level": "medium"
-  },
-  {
     "a": "Vest",
     "b": "Jacket",
     "level": "medium"
@@ -1187,11 +992,6 @@
   {
     "a": "Boots",
     "b": "Sneakers",
-    "level": "medium"
-  },
-  {
-    "a": "Slippers",
-    "b": "Loafers",
     "level": "medium"
   },
   {
@@ -1240,11 +1040,6 @@
     "level": "medium"
   },
   {
-    "a": "Suitcase",
-    "b": "Duffel Bag",
-    "level": "medium"
-  },
-  {
     "a": "Briefcase",
     "b": "Laptop Bag",
     "level": "medium"
@@ -1277,11 +1072,6 @@
   {
     "a": "Glue",
     "b": "Tape",
-    "level": "medium"
-  },
-  {
-    "a": "Calculator",
-    "b": "Abacus",
     "level": "medium"
   },
   {
@@ -1325,11 +1115,6 @@
     "level": "medium"
   },
   {
-    "a": "Canvas",
-    "b": "Easel",
-    "level": "medium"
-  },
-  {
     "a": "Sketchbook",
     "b": "Canvas",
     "level": "medium"
@@ -1360,11 +1145,6 @@
     "level": "medium"
   },
   {
-    "a": "Knitting Needles",
-    "b": "Yarn Hook",
-    "level": "medium"
-  },
-  {
     "a": "Sewing Machine",
     "b": "Needle",
     "level": "medium"
@@ -1392,21 +1172,6 @@
   {
     "a": "Sandpaper",
     "b": "File",
-    "level": "medium"
-  },
-  {
-    "a": "Glue Gun",
-    "b": "Soldering Iron",
-    "level": "medium"
-  },
-  {
-    "a": "Tape Measure",
-    "b": "Spirit Level",
-    "level": "medium"
-  },
-  {
-    "a": "Flashlight",
-    "b": "Headlamp",
     "level": "medium"
   },
   {
@@ -1445,23 +1210,8 @@
     "level": "medium"
   },
   {
-    "a": "Pruning Shears",
-    "b": "Lawnmower",
-    "level": "medium"
-  },
-  {
     "a": "Greenhouse",
     "b": "Shed",
-    "level": "medium"
-  },
-  {
-    "a": "Trowel",
-    "b": "Rake",
-    "level": "medium"
-  },
-  {
-    "a": "Compost",
-    "b": "Mulch",
     "level": "medium"
   },
   {
@@ -1550,16 +1300,6 @@
     "level": "medium"
   },
   {
-    "a": "Cassette",
-    "b": "Vinyl Record",
-    "level": "medium"
-  },
-  {
-    "a": "CD",
-    "b": "Vinyl Record",
-    "level": "medium"
-  },
-  {
     "a": "Tripod",
     "b": "Selfie Stick",
     "level": "medium"
@@ -1625,11 +1365,6 @@
     "level": "medium"
   },
   {
-    "a": "Cymbals",
-    "b": "Gong",
-    "level": "medium"
-  },
-  {
     "a": "Kite",
     "b": "Paper Plane",
     "level": "medium"
@@ -1660,11 +1395,6 @@
     "level": "medium"
   },
   {
-    "a": "Doll",
-    "b": "Puppet",
-    "level": "medium"
-  },
-  {
     "a": "Toy Train",
     "b": "Race Car",
     "level": "medium"
@@ -1680,16 +1410,6 @@
     "level": "medium"
   },
   {
-    "a": "Pacifier",
-    "b": "Baby Bottle",
-    "level": "medium"
-  },
-  {
-    "a": "High Chair",
-    "b": "Booster Seat",
-    "level": "medium"
-  },
-  {
     "a": "Diaper",
     "b": "Baby Wipes",
     "level": "medium"
@@ -1697,11 +1417,6 @@
   {
     "a": "Stroller",
     "b": "Baby Carrier",
-    "level": "medium"
-  },
-  {
-    "a": "Crib",
-    "b": "Playpen",
     "level": "medium"
   },
   {
@@ -2030,11 +1745,6 @@
     "level": "hard"
   },
   {
-    "a": "Easel",
-    "b": "Music Stand",
-    "level": "hard"
-  },
-  {
     "a": "Vase",
     "b": "Trophy",
     "level": "hard"
@@ -2175,11 +1885,6 @@
     "level": "hard"
   },
   {
-    "a": "Spatula",
-    "b": "Trowel",
-    "level": "hard"
-  },
-  {
     "a": "Rolling Pin",
     "b": "Paint Roller",
     "level": "hard"
@@ -2222,16 +1927,6 @@
   {
     "a": "Laundry Basket",
     "b": "Trash Can",
-    "level": "hard"
-  },
-  {
-    "a": "Comforter",
-    "b": "Sleeping Bag",
-    "level": "hard"
-  },
-  {
-    "a": "Hanging Bed",
-    "b": "Swing",
     "level": "hard"
   },
   {
@@ -2295,11 +1990,6 @@
     "level": "hard"
   },
   {
-    "a": "Cassette",
-    "b": "Film Roll",
-    "level": "hard"
-  },
-  {
     "a": "Playlist",
     "b": "Photo Album",
     "level": "hard"
@@ -2325,18 +2015,8 @@
     "level": "hard"
   },
   {
-    "a": "Recorder",
-    "b": "Straw",
-    "level": "hard"
-  },
-  {
     "a": "Yo-Yo",
     "b": "Fishing Rod",
-    "level": "hard"
-  },
-  {
-    "a": "Frisbee",
-    "b": "Boomerang",
     "level": "hard"
   },
   {
@@ -2352,11 +2032,6 @@
   {
     "a": "Paper Plane",
     "b": "Drone",
-    "level": "hard"
-  },
-  {
-    "a": "Playpen",
-    "b": "Birdcage",
     "level": "hard"
   },
   {

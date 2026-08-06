@@ -20,26 +20,6 @@
     "level": "easy"
   },
   {
-    "a": "Rugby",
-    "b": "American Football",
-    "level": "easy"
-  },
-  {
-    "a": "Basketball",
-    "b": "Netball",
-    "level": "easy"
-  },
-  {
-    "a": "Baseball",
-    "b": "Softball",
-    "level": "easy"
-  },
-  {
-    "a": "Dodgeball",
-    "b": "Kickball",
-    "level": "easy"
-  },
-  {
     "a": "Squash",
     "b": "Table Tennis",
     "level": "easy"
@@ -55,63 +35,13 @@
     "level": "easy"
   },
   {
-    "a": "Judo",
-    "b": "Jiu-Jitsu",
-    "level": "easy"
-  },
-  {
-    "a": "Fencing",
-    "b": "Sword Fighting",
-    "level": "easy"
-  },
-  {
-    "a": "Kayaking",
-    "b": "Canoeing",
-    "level": "easy"
-  },
-  {
-    "a": "Snorkeling",
-    "b": "Scuba Diving",
-    "level": "easy"
-  },
-  {
-    "a": "Rafting",
-    "b": "Kayaking",
-    "level": "easy"
-  },
-  {
-    "a": "Skiing",
-    "b": "Snowboarding",
-    "level": "easy"
-  },
-  {
-    "a": "Ice Skating",
-    "b": "Rollerblading",
-    "level": "easy"
-  },
-  {
-    "a": "Surfboard",
-    "b": "Snow Board",
-    "level": "easy"
-  },
-  {
     "a": "Long Jump",
     "b": "High Jump",
     "level": "easy"
   },
   {
-    "a": "Javelin",
-    "b": "Ball Throw",
-    "level": "easy"
-  },
-  {
     "a": "Push-Ups",
     "b": "Sit-Ups",
-    "level": "easy"
-  },
-  {
-    "a": "Yoga",
-    "b": "Pilates",
     "level": "easy"
   },
   {
@@ -185,11 +115,6 @@
     "level": "easy"
   },
   {
-    "a": "Racket",
-    "b": "Paddle",
-    "level": "easy"
-  },
-  {
     "a": "Penalty",
     "b": "Foul",
     "level": "easy"
@@ -200,33 +125,8 @@
     "level": "easy"
   },
   {
-    "a": "Poker",
-    "b": "Blackjack",
-    "level": "easy"
-  },
-  {
-    "a": "Rummy",
-    "b": "Solitaire",
-    "level": "easy"
-  },
-  {
-    "a": "Ludo",
-    "b": "Backgammon",
-    "level": "easy"
-  },
-  {
     "a": "Bingo",
     "b": "Lottery",
-    "level": "easy"
-  },
-  {
-    "a": "Crossword",
-    "b": "Number Puzzle",
-    "level": "easy"
-  },
-  {
-    "a": "Charades",
-    "b": "Pictionary",
     "level": "easy"
   },
   {
@@ -235,28 +135,13 @@
     "level": "easy"
   },
   {
-    "a": "Minecraft",
-    "b": "Roblox",
-    "level": "easy"
-  },
-  {
     "a": "Fortnite",
     "b": "PUBG",
     "level": "easy"
   },
   {
-    "a": "Mario",
-    "b": "Sonic",
-    "level": "easy"
-  },
-  {
     "a": "Candy Crush",
     "b": "Angry Birds",
-    "level": "easy"
-  },
-  {
-    "a": "Tetris",
-    "b": "Pac-Man",
     "level": "easy"
   },
   {
@@ -275,33 +160,8 @@
     "level": "easy"
   },
   {
-    "a": "Hide-And-Seek",
-    "b": "Tag",
-    "level": "easy"
-  },
-  {
-    "a": "Swing",
-    "b": "Slide",
-    "level": "easy"
-  },
-  {
-    "a": "Seesaw",
-    "b": "Sandpit",
-    "level": "easy"
-  },
-  {
     "a": "Marbles",
     "b": "Spinning Top",
-    "level": "easy"
-  },
-  {
-    "a": "Puppet",
-    "b": "Doll",
-    "level": "easy"
-  },
-  {
-    "a": "Sewing",
-    "b": "Knitting",
     "level": "easy"
   },
   {
@@ -325,11 +185,6 @@
     "level": "easy"
   },
   {
-    "a": "Embroidery",
-    "b": "Weaving",
-    "level": "easy"
-  },
-  {
     "a": "Puzzle",
     "b": "Riddle",
     "level": "easy"
@@ -345,58 +200,13 @@
     "level": "easy"
   },
   {
-    "a": "Jazz",
-    "b": "Blues",
-    "level": "easy"
-  },
-  {
     "a": "Hip Hop",
     "b": "Rap",
     "level": "easy"
   },
   {
-    "a": "Country",
-    "b": "Folk",
-    "level": "easy"
-  },
-  {
-    "a": "EDM",
-    "b": "Techno",
-    "level": "easy"
-  },
-  {
-    "a": "Disco",
-    "b": "Funk",
-    "level": "easy"
-  },
-  {
-    "a": "Violin",
-    "b": "Cello",
-    "level": "easy"
-  },
-  {
-    "a": "Drums",
-    "b": "Percussion",
-    "level": "easy"
-  },
-  {
-    "a": "Flute",
-    "b": "Clarinet",
-    "level": "easy"
-  },
-  {
-    "a": "Trumpet",
-    "b": "Saxophone",
-    "level": "easy"
-  },
-  {
     "a": "Piano",
     "b": "Keyboard",
-    "level": "easy"
-  },
-  {
-    "a": "Guitar",
-    "b": "Ukulele",
     "level": "easy"
   },
   {
@@ -410,28 +220,8 @@
     "level": "easy"
   },
   {
-    "a": "Vinyl Record",
-    "b": "Cassette Tape",
-    "level": "easy"
-  },
-  {
-    "a": "Salsa",
-    "b": "Tango",
-    "level": "easy"
-  },
-  {
     "a": "Breakdancing",
     "b": "Street Dance",
-    "level": "easy"
-  },
-  {
-    "a": "Waltz",
-    "b": "Foxtrot",
-    "level": "easy"
-  },
-  {
-    "a": "Flamenco",
-    "b": "Samba",
     "level": "easy"
   },
   {
@@ -480,11 +270,6 @@
     "level": "easy"
   },
   {
-    "a": "Oscars",
-    "b": "Grammys",
-    "level": "easy"
-  },
-  {
     "a": "Subtitles",
     "b": "Dubbing",
     "level": "easy"
@@ -520,11 +305,6 @@
     "level": "easy"
   },
   {
-    "a": "Star Wars",
-    "b": "Star Trek",
-    "level": "easy"
-  },
-  {
     "a": "Marvel",
     "b": "DC",
     "level": "easy"
@@ -552,11 +332,6 @@
   {
     "a": "Toy Story",
     "b": "Shrek",
-    "level": "easy"
-  },
-  {
-    "a": "Harry Potter",
-    "b": "Narnia",
     "level": "easy"
   },
   {
@@ -610,11 +385,6 @@
     "level": "easy"
   },
   {
-    "a": "Carnival",
-    "b": "Mardi Gras",
-    "level": "easy"
-  },
-  {
     "a": "Valentines Day",
     "b": "Mothers Day",
     "level": "easy"
@@ -625,16 +395,6 @@
     "level": "easy"
   },
   {
-    "a": "Hanukkah",
-    "b": "Diwali",
-    "level": "easy"
-  },
-  {
-    "a": "Santa Claus",
-    "b": "Easter Bunny",
-    "level": "easy"
-  },
-  {
     "a": "Anniversary",
     "b": "Birthday",
     "level": "easy"
@@ -642,11 +402,6 @@
   {
     "a": "Magic Trick",
     "b": "Illusion",
-    "level": "easy"
-  },
-  {
-    "a": "Silent Actor",
-    "b": "Clown",
     "level": "easy"
   },
   {
@@ -717,11 +472,6 @@
   {
     "a": "Teacher",
     "b": "Professor",
-    "level": "easy"
-  },
-  {
-    "a": "Recess",
-    "b": "Summer Break",
     "level": "easy"
   },
   {
@@ -805,11 +555,6 @@
     "level": "easy"
   },
   {
-    "a": "Legend",
-    "b": "Old Story",
-    "level": "easy"
-  },
-  {
     "a": "Breakfast",
     "b": "Brunch",
     "level": "easy"
@@ -850,26 +595,6 @@
     "level": "medium"
   },
   {
-    "a": "Cricket",
-    "b": "Baseball",
-    "level": "medium"
-  },
-  {
-    "a": "Handball",
-    "b": "Volleyball",
-    "level": "medium"
-  },
-  {
-    "a": "Water Polo",
-    "b": "Handball",
-    "level": "medium"
-  },
-  {
-    "a": "Golf",
-    "b": "Croquet",
-    "level": "medium"
-  },
-  {
     "a": "Tennis",
     "b": "Squash",
     "level": "medium"
@@ -877,11 +602,6 @@
   {
     "a": "Badminton",
     "b": "Table Tennis",
-    "level": "medium"
-  },
-  {
-    "a": "Polo",
-    "b": "Horse Racing",
     "level": "medium"
   },
   {
@@ -902,41 +622,6 @@
   {
     "a": "Swimming",
     "b": "Diving",
-    "level": "medium"
-  },
-  {
-    "a": "Surfing",
-    "b": "Water Skiing",
-    "level": "medium"
-  },
-  {
-    "a": "Swimming",
-    "b": "Water Polo",
-    "level": "medium"
-  },
-  {
-    "a": "Sailing",
-    "b": "Windsurfing",
-    "level": "medium"
-  },
-  {
-    "a": "Skiing",
-    "b": "Sledding",
-    "level": "medium"
-  },
-  {
-    "a": "Ice Hockey",
-    "b": "Lacrosse",
-    "level": "medium"
-  },
-  {
-    "a": "Curling",
-    "b": "Bowling",
-    "level": "medium"
-  },
-  {
-    "a": "Bobsled",
-    "b": "Luge",
     "level": "medium"
   },
   {
@@ -975,11 +660,6 @@
     "level": "medium"
   },
   {
-    "a": "BMX",
-    "b": "Motocross",
-    "level": "medium"
-  },
-  {
     "a": "Zip Lining",
     "b": "Bungee Jumping",
     "level": "medium"
@@ -992,16 +672,6 @@
   {
     "a": "Coach",
     "b": "Captain",
-    "level": "medium"
-  },
-  {
-    "a": "Goal",
-    "b": "Touchdown",
-    "level": "medium"
-  },
-  {
-    "a": "Home Run",
-    "b": "Hat Trick",
     "level": "medium"
   },
   {
@@ -1080,11 +750,6 @@
     "level": "medium"
   },
   {
-    "a": "Jigsaw Puzzle",
-    "b": "Color Cube",
-    "level": "medium"
-  },
-  {
     "a": "Darts",
     "b": "Billiards",
     "level": "medium"
@@ -1105,28 +770,8 @@
     "level": "medium"
   },
   {
-    "a": "Fortnite",
-    "b": "Minecraft",
-    "level": "medium"
-  },
-  {
-    "a": "Sims",
-    "b": "Animal Crossing",
-    "level": "medium"
-  },
-  {
     "a": "Pokemon",
     "b": "Angry Birds",
-    "level": "medium"
-  },
-  {
-    "a": "Floor Jump",
-    "b": "Jump Rope",
-    "level": "medium"
-  },
-  {
-    "a": "Sandbox",
-    "b": "Treehouse",
     "level": "medium"
   },
   {
@@ -1135,23 +780,8 @@
     "level": "medium"
   },
   {
-    "a": "Rope Pull",
-    "b": "Arm Wrestling",
-    "level": "medium"
-  },
-  {
-    "a": "Musical Chairs",
-    "b": "Freeze Dance",
-    "level": "medium"
-  },
-  {
     "a": "Trampoline",
     "b": "Slide",
-    "level": "medium"
-  },
-  {
-    "a": "Pinata",
-    "b": "Balloons",
     "level": "medium"
   },
   {
@@ -1162,26 +792,6 @@
   {
     "a": "Prank",
     "b": "Joke",
-    "level": "medium"
-  },
-  {
-    "a": "Yo-Yo",
-    "b": "Boomerang",
-    "level": "medium"
-  },
-  {
-    "a": "Paper Fold",
-    "b": "Embroidery",
-    "level": "medium"
-  },
-  {
-    "a": "Scrapbooking",
-    "b": "Journaling",
-    "level": "medium"
-  },
-  {
-    "a": "Woodworking",
-    "b": "Metalwork",
     "level": "medium"
   },
   {
@@ -1210,38 +820,8 @@
     "level": "medium"
   },
   {
-    "a": "Classical",
-    "b": "Opera",
-    "level": "medium"
-  },
-  {
-    "a": "Punk",
-    "b": "Grunge",
-    "level": "medium"
-  },
-  {
-    "a": "Reggae",
-    "b": "Hip Hop",
-    "level": "medium"
-  },
-  {
-    "a": "Jazz",
-    "b": "Classical",
-    "level": "medium"
-  },
-  {
     "a": "Guitar",
     "b": "Piano",
-    "level": "medium"
-  },
-  {
-    "a": "Choir",
-    "b": "Band",
-    "level": "medium"
-  },
-  {
-    "a": "Orchestra",
-    "b": "Choir",
     "level": "medium"
   },
   {
@@ -1265,23 +845,8 @@
     "level": "medium"
   },
   {
-    "a": "Ballet",
-    "b": "Contemporary",
-    "level": "medium"
-  },
-  {
     "a": "Belly Dance",
     "b": "Bollywood",
-    "level": "medium"
-  },
-  {
-    "a": "Tap Dance",
-    "b": "Ballroom",
-    "level": "medium"
-  },
-  {
-    "a": "Salsa",
-    "b": "Zumba",
     "level": "medium"
   },
   {
@@ -1292,11 +857,6 @@
   {
     "a": "Musical",
     "b": "Play",
-    "level": "medium"
-  },
-  {
-    "a": "Western",
-    "b": "War Movie",
     "level": "medium"
   },
   {
@@ -1375,11 +935,6 @@
     "level": "medium"
   },
   {
-    "a": "Knight",
-    "b": "Japanese Warrior",
-    "level": "medium"
-  },
-  {
     "a": "Avengers",
     "b": "Justice League",
     "level": "medium"
@@ -1440,21 +995,6 @@
     "level": "medium"
   },
   {
-    "a": "Halloween",
-    "b": "Christmas",
-    "level": "medium"
-  },
-  {
-    "a": "Thanksgiving",
-    "b": "Harvest Festival",
-    "level": "medium"
-  },
-  {
-    "a": "Easter",
-    "b": "Halloween",
-    "level": "medium"
-  },
-  {
     "a": "Fireworks",
     "b": "Parade",
     "level": "medium"
@@ -1495,11 +1035,6 @@
     "level": "medium"
   },
   {
-    "a": "Ball Toss",
-    "b": "Acrobatics",
-    "level": "medium"
-  },
-  {
     "a": "Painting",
     "b": "Sculpture",
     "level": "medium"
@@ -1535,21 +1070,6 @@
     "level": "medium"
   },
   {
-    "a": "Recess",
-    "b": "Lunch Break",
-    "level": "medium"
-  },
-  {
-    "a": "Detention",
-    "b": "Suspension",
-    "level": "medium"
-  },
-  {
-    "a": "Graduation",
-    "b": "Prom",
-    "level": "medium"
-  },
-  {
     "a": "Uniform",
     "b": "Dress Code",
     "level": "medium"
@@ -1557,11 +1077,6 @@
   {
     "a": "Field Trip",
     "b": "Summer Camp",
-    "level": "medium"
-  },
-  {
-    "a": "Spelling Bee",
-    "b": "Quiz Show",
     "level": "medium"
   },
   {
@@ -1607,11 +1122,6 @@
   {
     "a": "Friendship",
     "b": "Rivalry",
-    "level": "medium"
-  },
-  {
-    "a": "Destiny",
-    "b": "Chance Meet",
     "level": "medium"
   },
   {
@@ -1735,11 +1245,6 @@
     "level": "medium"
   },
   {
-    "a": "Orchestra",
-    "b": "Marching Band",
-    "level": "medium"
-  },
-  {
     "a": "Diary",
     "b": "Blog",
     "level": "medium"
@@ -1752,11 +1257,6 @@
   {
     "a": "Museum",
     "b": "Library",
-    "level": "medium"
-  },
-  {
-    "a": "World Cup",
-    "b": "Super Bowl",
     "level": "medium"
   },
   {
@@ -1785,18 +1285,8 @@
     "level": "hard"
   },
   {
-    "a": "Fencing",
-    "b": "Debate",
-    "level": "hard"
-  },
-  {
     "a": "Yoga",
     "b": "Weightlifting",
-    "level": "hard"
-  },
-  {
-    "a": "Karaoke",
-    "b": "Joke Show",
     "level": "hard"
   },
   {
@@ -1815,11 +1305,6 @@
     "level": "hard"
   },
   {
-    "a": "Ice Dance",
-    "b": "Ballroom Dance",
-    "level": "hard"
-  },
-  {
     "a": "Horse Racing",
     "b": "Formula One",
     "level": "hard"
@@ -1830,23 +1315,8 @@
     "level": "hard"
   },
   {
-    "a": "Wrestling",
-    "b": "Rope Pull",
-    "level": "hard"
-  },
-  {
-    "a": "Sumo",
-    "b": "Ball Throw",
-    "level": "hard"
-  },
-  {
     "a": "Surfing",
     "b": "Parachute Jump",
-    "level": "hard"
-  },
-  {
-    "a": "Swimming Pool",
-    "b": "Ice Rink",
     "level": "hard"
   },
   {
@@ -1872,11 +1342,6 @@
   {
     "a": "Relay Race",
     "b": "Group Project",
-    "level": "hard"
-  },
-  {
-    "a": "Stopwatch",
-    "b": "Metronome",
     "level": "hard"
   },
   {
@@ -1910,23 +1375,8 @@
     "level": "hard"
   },
   {
-    "a": "Number Puzzle",
-    "b": "Color Cube",
-    "level": "hard"
-  },
-  {
     "a": "Puzzle",
     "b": "Mystery Novel",
-    "level": "hard"
-  },
-  {
-    "a": "Charades",
-    "b": "Sign Language",
-    "level": "hard"
-  },
-  {
-    "a": "Card Trick",
-    "b": "Ball Toss",
     "level": "hard"
   },
   {
@@ -1942,21 +1392,6 @@
   {
     "a": "Kite",
     "b": "Paper Plane",
-    "level": "hard"
-  },
-  {
-    "a": "Paper Fold",
-    "b": "Bonsai",
-    "level": "hard"
-  },
-  {
-    "a": "Opera",
-    "b": "Rap",
-    "level": "hard"
-  },
-  {
-    "a": "Ballet",
-    "b": "Karate",
     "level": "hard"
   },
   {
@@ -1987,11 +1422,6 @@
   {
     "a": "Microphone",
     "b": "Camera",
-    "level": "hard"
-  },
-  {
-    "a": "Silent Actor",
-    "b": "Silent Film",
     "level": "hard"
   },
   {
@@ -2100,11 +1530,6 @@
     "level": "hard"
   },
   {
-    "a": "Thanksgiving",
-    "b": "Family Reunion",
-    "level": "hard"
-  },
-  {
     "a": "Housewarming",
     "b": "Grand Opening",
     "level": "hard"
@@ -2177,16 +1602,6 @@
   {
     "a": "Fishing",
     "b": "Star Watching",
-    "level": "hard"
-  },
-  {
-    "a": "Bird Spotting",
-    "b": "Stamp Hobby",
-    "level": "hard"
-  },
-  {
-    "a": "Yarn Craft",
-    "b": "Braiding",
     "level": "hard"
   },
   {
@@ -2290,18 +1705,8 @@
     "level": "hard"
   },
   {
-    "a": "Detention",
-    "b": "Red Card",
-    "level": "hard"
-  },
-  {
     "a": "Teacher",
     "b": "Tour Guide",
-    "level": "hard"
-  },
-  {
-    "a": "Cheerleading",
-    "b": "Marching Band",
     "level": "hard"
   },
   {
@@ -2320,16 +1725,6 @@
     "level": "hard"
   },
   {
-    "a": "Fan Fiction",
-    "b": "Costume Play",
-    "level": "hard"
-  },
-  {
-    "a": "Old Story",
-    "b": "History",
-    "level": "hard"
-  },
-  {
     "a": "Magic",
     "b": "Science",
     "level": "hard"
@@ -2342,11 +1737,6 @@
   {
     "a": "Palm Reading",
     "b": "Weather Forecast",
-    "level": "hard"
-  },
-  {
-    "a": "Star Sign",
-    "b": "Lucky Cookie",
     "level": "hard"
   },
   {
@@ -2395,11 +1785,6 @@
     "level": "hard"
   },
   {
-    "a": "Old Memories",
-    "b": "Deep Sadness",
-    "level": "hard"
-  },
-  {
     "a": "Boredom",
     "b": "Peace",
     "level": "hard"
@@ -2435,16 +1820,6 @@
     "level": "hard"
   },
   {
-    "a": "Loneliness",
-    "b": "Being Alone",
-    "level": "hard"
-  },
-  {
-    "a": "Jealousy",
-    "b": "Deep Respect",
-    "level": "hard"
-  },
-  {
     "a": "Panic",
     "b": "Thrill",
     "level": "hard"
@@ -2457,16 +1832,6 @@
   {
     "a": "Crowd",
     "b": "Queue",
-    "level": "hard"
-  },
-  {
-    "a": "Confidence",
-    "b": "Too Proud",
-    "level": "hard"
-  },
-  {
-    "a": "Courage",
-    "b": "Giving Up",
     "level": "hard"
   },
   {
@@ -2487,21 +1852,6 @@
   {
     "a": "Curiosity",
     "b": "Suspicion",
-    "level": "hard"
-  },
-  {
-    "a": "Feeling Others",
-    "b": "Pity",
-    "level": "hard"
-  },
-  {
-    "a": "Loyalty",
-    "b": "Following Rules",
-    "level": "hard"
-  },
-  {
-    "a": "Big Goal",
-    "b": "Greed",
     "level": "hard"
   },
   {
@@ -2527,11 +1877,6 @@
   {
     "a": "Independence",
     "b": "Teamwork",
-    "level": "hard"
-  },
-  {
-    "a": "Miracle",
-    "b": "Chance Meet",
     "level": "hard"
   },
   {

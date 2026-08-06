@@ -15,21 +15,6 @@
     "level": "easy"
   },
   {
-    "a": "Cellar",
-    "b": "Basement",
-    "level": "easy"
-  },
-  {
-    "a": "Attic",
-    "b": "Loft",
-    "level": "easy"
-  },
-  {
-    "a": "Porch",
-    "b": "Veranda",
-    "level": "easy"
-  },
-  {
     "a": "Balcony",
     "b": "Terrace",
     "level": "easy"
@@ -37,11 +22,6 @@
   {
     "a": "Closet",
     "b": "Wardrobe",
-    "level": "easy"
-  },
-  {
-    "a": "Pantry",
-    "b": "Larder",
     "level": "easy"
   },
   {
@@ -95,16 +75,6 @@
     "level": "medium"
   },
   {
-    "a": "Fireplace",
-    "b": "Radiator",
-    "level": "medium"
-  },
-  {
-    "a": "Driveway",
-    "b": "Front Lawn",
-    "level": "medium"
-  },
-  {
     "a": "Kitchen",
     "b": "Bathroom",
     "level": "hard"
@@ -112,16 +82,6 @@
   {
     "a": "Bedroom",
     "b": "Garage",
-    "level": "hard"
-  },
-  {
-    "a": "Attic",
-    "b": "Porch",
-    "level": "hard"
-  },
-  {
-    "a": "Basement",
-    "b": "Balcony",
     "level": "hard"
   },
   {
@@ -145,11 +105,6 @@
     "level": "easy"
   },
   {
-    "a": "Cottage",
-    "b": "Cabin",
-    "level": "easy"
-  },
-  {
     "a": "Mansion",
     "b": "Villa",
     "level": "easy"
@@ -160,19 +115,9 @@
     "level": "easy"
   },
   {
-    "a": "Fortress",
-    "b": "Citadel",
-    "level": "easy"
-  },
-  {
     "a": "Hut",
     "b": "Shack",
     "level": "easy"
-  },
-  {
-    "a": "Barn",
-    "b": "Stable",
-    "level": "medium"
   },
   {
     "a": "Wall",
@@ -185,18 +130,8 @@
     "level": "easy"
   },
   {
-    "a": "Tent",
-    "b": "Marquee",
-    "level": "easy"
-  },
-  {
     "a": "Warehouse",
     "b": "Depot",
-    "level": "easy"
-  },
-  {
-    "a": "Apartment",
-    "b": "Condo",
     "level": "easy"
   },
   {
@@ -220,38 +155,13 @@
     "level": "medium"
   },
   {
-    "a": "Bridge",
-    "b": "Viaduct",
-    "level": "easy"
-  },
-  {
     "a": "Dam",
     "b": "Reservoir",
     "level": "medium"
   },
   {
-    "a": "Windmill",
-    "b": "Watermill",
-    "level": "easy"
-  },
-  {
-    "a": "Greenhouse",
-    "b": "Conservatory",
-    "level": "easy"
-  },
-  {
     "a": "Treehouse",
     "b": "Playhouse",
-    "level": "medium"
-  },
-  {
-    "a": "Ice House",
-    "b": "Cone Tent",
-    "level": "medium"
-  },
-  {
-    "a": "Farmhouse",
-    "b": "Ranch",
     "level": "medium"
   },
   {
@@ -270,18 +180,8 @@
     "level": "hard"
   },
   {
-    "a": "Office Tower",
-    "b": "Ice House",
-    "level": "hard"
-  },
-  {
     "a": "Palace",
     "b": "Treehouse",
-    "level": "hard"
-  },
-  {
-    "a": "Barn",
-    "b": "Opera House",
     "level": "hard"
   },
   {
@@ -310,11 +210,6 @@
     "level": "medium"
   },
   {
-    "a": "Cathedral",
-    "b": "Basilica",
-    "level": "easy"
-  },
-  {
     "a": "Church",
     "b": "Chapel",
     "level": "easy"
@@ -323,16 +218,6 @@
     "a": "Mosque",
     "b": "Synagogue",
     "level": "medium"
-  },
-  {
-    "a": "Stone Pillar",
-    "b": "Column",
-    "level": "easy"
-  },
-  {
-    "a": "Open Theatre",
-    "b": "Old Arena",
-    "level": "easy"
   },
   {
     "a": "Ruins",
@@ -345,24 +230,9 @@
     "level": "easy"
   },
   {
-    "a": "Shrine",
-    "b": "Altar",
-    "level": "easy"
-  },
-  {
     "a": "Fountain",
     "b": "Well",
     "level": "medium"
-  },
-  {
-    "a": "Pagoda",
-    "b": "Minaret",
-    "level": "medium"
-  },
-  {
-    "a": "Tomb",
-    "b": "Mausoleum",
-    "level": "easy"
   },
   {
     "a": "Pyramid",
@@ -370,64 +240,9 @@
     "level": "hard"
   },
   {
-    "a": "Stone Pillar",
-    "b": "Tomb",
-    "level": "hard"
-  },
-  {
-    "a": "Temple",
-    "b": "Open Theatre",
-    "level": "hard"
-  },
-  {
-    "a": "Eiffel Tower",
-    "b": "Big Ben",
-    "level": "medium"
-  },
-  {
     "a": "Mount Fuji",
     "b": "Mount Everest",
     "level": "easy"
-  },
-  {
-    "a": "Taj Mahal",
-    "b": "Notre Dame",
-    "level": "medium"
-  },
-  {
-    "a": "Great Wall",
-    "b": "Berlin Wall",
-    "level": "medium"
-  },
-  {
-    "a": "Pisa Tower",
-    "b": "Empire State",
-    "level": "medium"
-  },
-  {
-    "a": "Stonehenge",
-    "b": "Easter Island",
-    "level": "easy"
-  },
-  {
-    "a": "Machu Picchu",
-    "b": "Petra",
-    "level": "easy"
-  },
-  {
-    "a": "Old Arena",
-    "b": "Parthenon",
-    "level": "easy"
-  },
-  {
-    "a": "Golden Gate",
-    "b": "Tower Bridge",
-    "level": "easy"
-  },
-  {
-    "a": "Lion Statue",
-    "b": "Mount Rushmore",
-    "level": "medium"
   },
   {
     "a": "Eiffel Tower",
@@ -438,21 +253,6 @@
     "a": "Taj Mahal",
     "b": "Niagara Falls",
     "level": "hard"
-  },
-  {
-    "a": "Great Wall",
-    "b": "Times Square",
-    "level": "hard"
-  },
-  {
-    "a": "Burj Khalifa",
-    "b": "Empire State",
-    "level": "easy"
-  },
-  {
-    "a": "Louvre",
-    "b": "Vatican",
-    "level": "medium"
   },
   {
     "a": "Shop",
@@ -470,19 +270,9 @@
     "level": "easy"
   },
   {
-    "a": "Small Shop",
-    "b": "Clothing Store",
-    "level": "easy"
-  },
-  {
     "a": "Bakery",
     "b": "Cake Shop",
     "level": "easy"
-  },
-  {
-    "a": "Butcher",
-    "b": "Fishmonger",
-    "level": "medium"
   },
   {
     "a": "Pharmacy",
@@ -580,11 +370,6 @@
     "level": "easy"
   },
   {
-    "a": "Diner",
-    "b": "Canteen",
-    "level": "medium"
-  },
-  {
     "a": "Pub",
     "b": "Bar",
     "level": "easy"
@@ -605,11 +390,6 @@
     "level": "medium"
   },
   {
-    "a": "Pizzeria",
-    "b": "Steakhouse",
-    "level": "medium"
-  },
-  {
     "a": "Food Truck",
     "b": "Street Stall",
     "level": "easy"
@@ -625,11 +405,6 @@
     "level": "medium"
   },
   {
-    "a": "Winery",
-    "b": "Brewery",
-    "level": "medium"
-  },
-  {
     "a": "Nightclub",
     "b": "Cocktail Bar",
     "level": "medium"
@@ -638,11 +413,6 @@
     "a": "Picnic Spot",
     "b": "Barbecue Pit",
     "level": "medium"
-  },
-  {
-    "a": "Steakhouse",
-    "b": "Food Truck",
-    "level": "hard"
   },
   {
     "a": "Pub",
@@ -720,11 +490,6 @@
     "level": "medium"
   },
   {
-    "a": "Ice Rink",
-    "b": "Ski Slope",
-    "level": "medium"
-  },
-  {
     "a": "Cinema",
     "b": "Stadium",
     "level": "medium"
@@ -757,11 +522,6 @@
   {
     "a": "Gym",
     "b": "Circus",
-    "level": "hard"
-  },
-  {
-    "a": "Ski Slope",
-    "b": "Concert Hall",
     "level": "hard"
   },
   {
@@ -825,11 +585,6 @@
     "level": "medium"
   },
   {
-    "a": "Bank",
-    "b": "Pawn Shop",
-    "level": "medium"
-  },
-  {
     "a": "Hospital",
     "b": "Prison",
     "level": "hard"
@@ -867,11 +622,6 @@
   {
     "a": "City",
     "b": "Town",
-    "level": "easy"
-  },
-  {
-    "a": "Village",
-    "b": "Hamlet",
     "level": "easy"
   },
   {
@@ -940,16 +690,6 @@
     "level": "medium"
   },
   {
-    "a": "Cave",
-    "b": "Grotto",
-    "level": "easy"
-  },
-  {
-    "a": "Harbour",
-    "b": "Marina",
-    "level": "easy"
-  },
-  {
     "a": "City",
     "b": "Countryside",
     "level": "medium"
@@ -965,19 +705,9 @@
     "level": "medium"
   },
   {
-    "a": "Ice River",
-    "b": "Volcano",
-    "level": "medium"
-  },
-  {
     "a": "Swamp",
     "b": "Marsh",
     "level": "easy"
-  },
-  {
-    "a": "Cliff",
-    "b": "Ravine",
-    "level": "medium"
   },
   {
     "a": "Forest",
@@ -1025,16 +755,6 @@
     "level": "medium"
   },
   {
-    "a": "Rome",
-    "b": "Athens",
-    "level": "easy"
-  },
-  {
-    "a": "New York",
-    "b": "Chicago",
-    "level": "easy"
-  },
-  {
     "a": "Tokyo",
     "b": "Seoul",
     "level": "easy"
@@ -1045,24 +765,9 @@
     "level": "easy"
   },
   {
-    "a": "Venice",
-    "b": "Amsterdam",
-    "level": "easy"
-  },
-  {
     "a": "Sydney",
     "b": "Melbourne",
     "level": "easy"
-  },
-  {
-    "a": "Barcelona",
-    "b": "Madrid",
-    "level": "easy"
-  },
-  {
-    "a": "Cairo",
-    "b": "Istanbul",
-    "level": "medium"
   },
   {
     "a": "Moscow",
@@ -1070,18 +775,8 @@
     "level": "medium"
   },
   {
-    "a": "Las Vegas",
-    "b": "Monaco",
-    "level": "medium"
-  },
-  {
     "a": "Hollywood",
     "b": "Bollywood",
-    "level": "medium"
-  },
-  {
-    "a": "Rio",
-    "b": "Miami",
     "level": "medium"
   },
   {
@@ -1130,11 +825,6 @@
     "level": "medium"
   },
   {
-    "a": "Norway",
-    "b": "Sweden",
-    "level": "easy"
-  },
-  {
     "a": "India",
     "b": "Thailand",
     "level": "medium"
@@ -1147,11 +837,6 @@
   {
     "a": "Switzerland",
     "b": "Austria",
-    "level": "easy"
-  },
-  {
-    "a": "Iceland",
-    "b": "Greenland",
     "level": "easy"
   },
   {
@@ -1170,11 +855,6 @@
     "level": "easy"
   },
   {
-    "a": "Avenue",
-    "b": "Boulevard",
-    "level": "easy"
-  },
-  {
     "a": "Sidewalk",
     "b": "Footpath",
     "level": "easy"
@@ -1182,11 +862,6 @@
   {
     "a": "Crossroads",
     "b": "Junction",
-    "level": "easy"
-  },
-  {
-    "a": "Roundabout",
-    "b": "Traffic Circle",
     "level": "easy"
   },
   {
@@ -1220,11 +895,6 @@
     "level": "medium"
   },
   {
-    "a": "Bus Stop",
-    "b": "Taxi Rank",
-    "level": "easy"
-  },
-  {
     "a": "Overpass",
     "b": "Underpass",
     "level": "easy"
@@ -1255,11 +925,6 @@
     "level": "hard"
   },
   {
-    "a": "Crosswalk",
-    "b": "Parking Meter",
-    "level": "hard"
-  },
-  {
     "a": "Car",
     "b": "Automobile",
     "level": "easy"
@@ -1283,11 +948,6 @@
     "a": "Jeep",
     "b": "Pickup Truck",
     "level": "easy"
-  },
-  {
-    "a": "Limousine",
-    "b": "Sports Car",
-    "level": "medium"
   },
   {
     "a": "Coach",
@@ -1315,11 +975,6 @@
     "level": "medium"
   },
   {
-    "a": "Caravan",
-    "b": "Camper Van",
-    "level": "easy"
-  },
-  {
     "a": "Motorcycle",
     "b": "Scooter",
     "level": "medium"
@@ -1335,24 +990,9 @@
     "level": "easy"
   },
   {
-    "a": "Snow Cart",
-    "b": "Chariot",
-    "level": "medium"
-  },
-  {
     "a": "Tank",
     "b": "Armoured Car",
     "level": "easy"
-  },
-  {
-    "a": "Golf Cart",
-    "b": "Quad Bike",
-    "level": "medium"
-  },
-  {
-    "a": "Snowmobile",
-    "b": "Dune Buggy",
-    "level": "medium"
   },
   {
     "a": "Car",
@@ -1370,16 +1010,6 @@
     "level": "hard"
   },
   {
-    "a": "Tractor",
-    "b": "Limousine",
-    "level": "hard"
-  },
-  {
-    "a": "Taxi",
-    "b": "Snow Cart",
-    "level": "hard"
-  },
-  {
     "a": "Tank",
     "b": "Golf Cart",
     "level": "hard"
@@ -1387,11 +1017,6 @@
   {
     "a": "Crane",
     "b": "Rickshaw",
-    "level": "hard"
-  },
-  {
-    "a": "Hearse",
-    "b": "School Bus",
     "level": "hard"
   },
   {
@@ -1412,16 +1037,6 @@
   {
     "a": "Subway",
     "b": "Metro",
-    "level": "easy"
-  },
-  {
-    "a": "Tram",
-    "b": "Streetcar",
-    "level": "easy"
-  },
-  {
-    "a": "Monorail",
-    "b": "Light Rail",
     "level": "easy"
   },
   {
@@ -1450,16 +1065,6 @@
     "level": "medium"
   },
   {
-    "a": "Cable Car",
-    "b": "Chairlift",
-    "level": "easy"
-  },
-  {
-    "a": "Ski Lift",
-    "b": "Wire Slide",
-    "level": "medium"
-  },
-  {
     "a": "Sleeper Train",
     "b": "Cruise Cabin",
     "level": "medium"
@@ -1472,11 +1077,6 @@
   {
     "a": "Locomotive",
     "b": "Cable Car",
-    "level": "hard"
-  },
-  {
-    "a": "Metro",
-    "b": "Chairlift",
     "level": "hard"
   },
   {
@@ -1503,11 +1103,6 @@
     "a": "Airplane",
     "b": "Helicopter",
     "level": "medium"
-  },
-  {
-    "a": "Blimp",
-    "b": "Airship",
-    "level": "easy"
   },
   {
     "a": "Hang Glider",
@@ -1580,11 +1175,6 @@
     "level": "easy"
   },
   {
-    "a": "Boat",
-    "b": "Dinghy",
-    "level": "easy"
-  },
-  {
     "a": "Yacht",
     "b": "Cruise Ship",
     "level": "medium"
@@ -1593,26 +1183,6 @@
     "a": "Ferry",
     "b": "Water Taxi",
     "level": "easy"
-  },
-  {
-    "a": "Canoe",
-    "b": "Kayak",
-    "level": "easy"
-  },
-  {
-    "a": "Raft",
-    "b": "Barge",
-    "level": "medium"
-  },
-  {
-    "a": "Sailboat",
-    "b": "Catamaran",
-    "level": "easy"
-  },
-  {
-    "a": "Submarine",
-    "b": "Diving Bell",
-    "level": "medium"
   },
   {
     "a": "Canal Boat",
@@ -1625,38 +1195,13 @@
     "level": "easy"
   },
   {
-    "a": "Tugboat",
-    "b": "Trawler",
-    "level": "easy"
-  },
-  {
-    "a": "Pirate Ship",
-    "b": "Galleon",
-    "level": "easy"
-  },
-  {
     "a": "Lifeboat",
     "b": "Life Raft",
     "level": "easy"
   },
   {
-    "a": "Dock",
-    "b": "Pier",
-    "level": "easy"
-  },
-  {
-    "a": "Anchor",
-    "b": "Buoy",
-    "level": "medium"
-  },
-  {
     "a": "Cruise Ship",
     "b": "Submarine",
-    "level": "hard"
-  },
-  {
-    "a": "Canoe",
-    "b": "Oil Tanker",
     "level": "hard"
   },
   {
@@ -1680,11 +1225,6 @@
     "level": "easy"
   },
   {
-    "a": "Roller Skates",
-    "b": "Inline Skates",
-    "level": "easy"
-  },
-  {
     "a": "Bicycle",
     "b": "Tricycle",
     "level": "easy"
@@ -1695,29 +1235,9 @@
     "level": "easy"
   },
   {
-    "a": "Skis",
-    "b": "Snow Board",
-    "level": "medium"
-  },
-  {
-    "a": "Surfboard",
-    "b": "Paddleboard",
-    "level": "easy"
-  },
-  {
-    "a": "Segway",
-    "b": "Balance Board",
-    "level": "easy"
-  },
-  {
     "a": "Escalator",
     "b": "Moving Walkway",
     "level": "easy"
-  },
-  {
-    "a": "Ice Skates",
-    "b": "Roller Blades",
-    "level": "medium"
   },
   {
     "a": "Skateboard",
@@ -1728,16 +1248,6 @@
     "a": "Surfboard",
     "b": "Moving Walkway",
     "level": "hard"
-  },
-  {
-    "a": "Snow Board",
-    "b": "Balance Board",
-    "level": "hard"
-  },
-  {
-    "a": "Stilts",
-    "b": "Jump Stick",
-    "level": "medium"
   },
   {
     "a": "Boat Tour",
@@ -1790,11 +1300,6 @@
     "level": "medium"
   },
   {
-    "a": "Skiing Trip",
-    "b": "Beach Holiday",
-    "level": "medium"
-  },
-  {
     "a": "City Break",
     "b": "Weekend Getaway",
     "level": "easy"
@@ -1820,11 +1325,6 @@
     "level": "hard"
   },
   {
-    "a": "Fancy Camping",
-    "b": "Cruise",
-    "level": "hard"
-  },
-  {
     "a": "Sightseeing",
     "b": "Shopping Spree",
     "level": "hard"
@@ -1845,23 +1345,8 @@
     "level": "easy"
   },
   {
-    "a": "Motel",
-    "b": "Inn",
-    "level": "easy"
-  },
-  {
     "a": "Hostel",
     "b": "Guesthouse",
-    "level": "easy"
-  },
-  {
-    "a": "Homestay",
-    "b": "Lodge",
-    "level": "easy"
-  },
-  {
-    "a": "Chalet",
-    "b": "Ski Lodge",
     "level": "easy"
   },
   {
@@ -1885,16 +1370,6 @@
     "level": "medium"
   },
   {
-    "a": "Top Flat",
-    "b": "Studio Flat",
-    "level": "medium"
-  },
-  {
-    "a": "Hostel",
-    "b": "Barracks",
-    "level": "medium"
-  },
-  {
     "a": "Houseboat",
     "b": "Log Cabin",
     "level": "medium"
@@ -1903,11 +1378,6 @@
     "a": "Hotel Lobby",
     "b": "Reception Desk",
     "level": "easy"
-  },
-  {
-    "a": "Motel",
-    "b": "Top Flat",
-    "level": "hard"
   },
   {
     "a": "Campsite",
@@ -2002,11 +1472,6 @@
   {
     "a": "Suitcase",
     "b": "Luggage",
-    "level": "easy"
-  },
-  {
-    "a": "Backpack",
-    "b": "Duffel Bag",
     "level": "easy"
   },
   {
@@ -2110,11 +1575,6 @@
     "level": "medium"
   },
   {
-    "a": "Radio Tower",
-    "b": "Pylon",
-    "level": "medium"
-  },
-  {
     "a": "Observatory",
     "b": "Planetarium",
     "level": "medium"
@@ -2140,11 +1600,6 @@
     "level": "medium"
   },
   {
-    "a": "Swimming Pool",
-    "b": "Sauna",
-    "level": "medium"
-  },
-  {
     "a": "Scaffolding",
     "b": "Construction Site",
     "level": "medium"
@@ -2155,18 +1610,8 @@
     "level": "medium"
   },
   {
-    "a": "Antique Shop",
-    "b": "Thrift Store",
-    "level": "medium"
-  },
-  {
     "a": "Sushi Bar",
     "b": "Taco Stand",
-    "level": "medium"
-  },
-  {
-    "a": "Beer Garden",
-    "b": "Rooftop Bar",
     "level": "medium"
   },
   {
@@ -2177,16 +1622,6 @@
   {
     "a": "Town Square",
     "b": "Community Centre",
-    "level": "medium"
-  },
-  {
-    "a": "Savannah",
-    "b": "Frozen Plain",
-    "level": "medium"
-  },
-  {
-    "a": "Prairie",
-    "b": "Flat Hill",
     "level": "medium"
   },
   {
@@ -2240,11 +1675,6 @@
     "level": "medium"
   },
   {
-    "a": "Canal",
-    "b": "Lock",
-    "level": "medium"
-  },
-  {
     "a": "Hovercraft",
     "b": "Icebreaker",
     "level": "medium"
@@ -2280,16 +1710,6 @@
     "level": "medium"
   },
   {
-    "a": "Tram Stop",
-    "b": "Taxi Rank",
-    "level": "medium"
-  },
-  {
-    "a": "Turnstile",
-    "b": "Ticket Barrier",
-    "level": "medium"
-  },
-  {
     "a": "Capital City",
     "b": "Port Town",
     "level": "medium"
@@ -2297,11 +1717,6 @@
   {
     "a": "Bike Lane",
     "b": "Bus Lane",
-    "level": "medium"
-  },
-  {
-    "a": "Silo",
-    "b": "Water Tower",
     "level": "medium"
   },
   {
@@ -2360,11 +1775,6 @@
     "level": "hard"
   },
   {
-    "a": "Sewer",
-    "b": "Water Bridge",
-    "level": "hard"
-  },
-  {
     "a": "Scaffolding",
     "b": "Ruins",
     "level": "hard"
@@ -2375,11 +1785,6 @@
     "level": "hard"
   },
   {
-    "a": "Observatory",
-    "b": "Silo",
-    "level": "hard"
-  },
-  {
     "a": "Roller Coaster",
     "b": "Slide",
     "level": "hard"
@@ -2387,11 +1792,6 @@
   {
     "a": "Oil Rig",
     "b": "Solar Farm",
-    "level": "hard"
-  },
-  {
-    "a": "Sauna",
-    "b": "Ice Rink",
     "level": "hard"
   },
   {
@@ -2470,23 +1870,8 @@
     "level": "hard"
   },
   {
-    "a": "Desert Water",
-    "b": "Iceberg",
-    "level": "hard"
-  },
-  {
     "a": "Coral Reef",
     "b": "Rainforest",
-    "level": "hard"
-  },
-  {
-    "a": "Sea Cliff",
-    "b": "Ground Hole",
-    "level": "hard"
-  },
-  {
-    "a": "Jungle",
-    "b": "Ice River",
     "level": "hard"
   },
   {
@@ -2560,16 +1945,6 @@
     "level": "hard"
   },
   {
-    "a": "Level Crossing",
-    "b": "Turnstile",
-    "level": "hard"
-  },
-  {
-    "a": "Blimp",
-    "b": "Crop Duster",
-    "level": "hard"
-  },
-  {
     "a": "Cargo Hold",
     "b": "Passenger Cabin",
     "level": "hard"
@@ -2580,11 +1955,6 @@
     "level": "hard"
   },
   {
-    "a": "Shipwreck",
-    "b": "Marina",
-    "level": "hard"
-  },
-  {
     "a": "Tunnel",
     "b": "Canal",
     "level": "hard"
@@ -2592,26 +1962,6 @@
   {
     "a": "Sail",
     "b": "Oar",
-    "level": "hard"
-  },
-  {
-    "a": "Snow Cart",
-    "b": "Push Scooter",
-    "level": "hard"
-  },
-  {
-    "a": "Ladder",
-    "b": "Wire Slide",
-    "level": "hard"
-  },
-  {
-    "a": "Crutches",
-    "b": "Jump Stick",
-    "level": "hard"
-  },
-  {
-    "a": "Home Holiday",
-    "b": "Travel Year",
     "level": "hard"
   },
   {
@@ -2642,11 +1992,6 @@
   {
     "a": "Hiking Boots",
     "b": "Flip Flops",
-    "level": "hard"
-  },
-  {
-    "a": "Sleeping Bag",
-    "b": "Hanging Bed",
     "level": "hard"
   },
   {
