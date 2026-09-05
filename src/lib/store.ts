@@ -9,6 +9,7 @@ import {
   evaluateWinner,
   isCorrectCivilianGuess,
   makeEliminationRecord,
+  RECENT_DEALS_LIMIT,
   rolesByPlayerName,
 } from "./game/engine";
 import { defaultRoleConfig, isValidRoleConfig } from "./game/roles";
@@ -21,7 +22,6 @@ import type {
   GamePhase,
   GameState,
   Player,
-  Role,
   RoleConfig,
   WinnerSide,
   WordDifficulty,
@@ -76,8 +76,8 @@ const initialState: GameState = {
   winReason: "",
   allowMrWhite: true,
   wordDifficulty: "mixed",
-  /** Previous deal roles by lowercase name — re-roll if Mr. White repeats */
-  lastRolesByName: {},
+  /** Recent deals by lowercase name, newest first — re-roll to avoid echoes */
+  recentDeals: [],
 };
 
 interface GameActions {
@@ -134,7 +134,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
         roleConfig:
           saved.roleConfig ??
           defaultRoleConfig(saved.names.length, saved.allowMrWhite),
-        lastRolesByName: saved.lastRoles ?? {},
+        recentDeals: saved.recentDeals ?? [],
       });
       return;
     }
@@ -144,7 +144,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       setupNames: [...DEFAULT_PLAYER_NAMES],
       roleConfig: defaultRoleConfig(5, true),
       allowMrWhite: true,
-      lastRolesByName: {},
+      recentDeals: [],
     });
   },
 
@@ -157,7 +157,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       allowMrWhite: true,
       wordDifficulty: "mixed",
       roleConfig: defaultRoleConfig(5, true),
-      lastRolesByName: {},
+      recentDeals: [],
     });
   },
 
@@ -208,23 +208,20 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       };
     }
 
-    const { wordDifficulty, players: priorPlayers, lastRolesByName } = get();
-    // Prefer in-memory last deal; fall back to persisted map (e.g. after home).
-    const previousRoles: Record<string, Role> =
-      priorPlayers.length > 0
-        ? rolesByPlayerName(priorPlayers)
-        : lastRolesByName;
-
+    const { wordDifficulty, recentDeals } = get();
     const wordPair = pickRandomWordPair(wordDifficulty, get().wordPair);
-    const players = dealRoles(cleaned, roleConfig, wordPair, previousRoles);
-    const nextLastRoles = rolesByPlayerName(players);
+    const players = dealRoles(cleaned, roleConfig, wordPair, recentDeals);
+    const nextRecentDeals = [rolesByPlayerName(players), ...recentDeals].slice(
+      0,
+      RECENT_DEALS_LIMIT,
+    );
 
     saveSetup({
       names: cleaned,
       allowMrWhite,
       roleConfig,
       wordDifficulty,
-      lastRoles: nextLastRoles,
+      recentDeals: nextRecentDeals,
     });
 
     set({
@@ -241,7 +238,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       history: [],
       winner: null,
       winReason: "",
-      lastRolesByName: nextLastRoles,
+      recentDeals: nextRecentDeals,
     });
     playSfx("fanfare");
     return { ok: true };

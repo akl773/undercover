@@ -10,7 +10,9 @@ export interface SavedSetup {
   allowMrWhite: boolean;
   roleConfig?: RoleConfig;
   wordDifficulty?: WordDifficulty;
-  /** Last deal's roles by lowercase name — used to re-roll same Mr. White */
+  /** Recent deals' roles by lowercase name, newest first (avoid repeats) */
+  recentDeals?: Record<string, Role>[];
+  /** Legacy single-deal field; migrated into `recentDeals` on load */
   lastRoles?: Record<string, Role>;
 }
 
@@ -51,6 +53,12 @@ function isSavedSetup(value: unknown): value is SavedSetup {
     return false;
   }
   if (s.lastRoles !== undefined && !isLastRoles(s.lastRoles)) return false;
+  if (
+    s.recentDeals !== undefined &&
+    (!Array.isArray(s.recentDeals) || !s.recentDeals.every(isLastRoles))
+  ) {
+    return false;
+  }
   return true;
 }
 
@@ -68,7 +76,8 @@ export function loadSavedSetup(): SavedSetup | null {
       allowMrWhite: parsed.allowMrWhite,
       roleConfig: parsed.roleConfig,
       wordDifficulty: parsed.wordDifficulty,
-      lastRoles: parsed.lastRoles,
+      recentDeals:
+        parsed.recentDeals ?? (parsed.lastRoles ? [parsed.lastRoles] : []),
     };
   } catch {
     return null;
@@ -85,7 +94,7 @@ export function saveSetup(data: SavedSetup): void {
       allowMrWhite: data.allowMrWhite,
       roleConfig: data.roleConfig,
       wordDifficulty: data.wordDifficulty,
-      lastRoles: data.lastRoles,
+      recentDeals: data.recentDeals ?? [],
     };
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
   } catch {

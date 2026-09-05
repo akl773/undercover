@@ -80,8 +80,8 @@ export interface GameState {
   /** Which word-bank tier to draw from; "mixed" draws across all tiers */
   wordDifficulty: WordDifficulty;
   /**
-   * Last deal's roles keyed by lowercase player name.
-   * Used only to re-roll when Mr. White would be the same person next game.
+   * Recent deals' roles keyed by lowercase player name, newest first.
+   * The next deal is re-rolled so it does not echo these.
    */
-  lastRolesByName: Record<string, Role>;
+  recentDeals: Record<string, Role>[];
 }
