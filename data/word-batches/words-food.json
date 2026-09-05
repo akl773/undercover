@@ -35,11 +35,6 @@
     "level": "easy"
   },
   {
-    "a": "Chicken Nugget",
-    "b": "Chicken Strip",
-    "level": "easy"
-  },
-  {
     "a": "Chicken Soup",
     "b": "Vegetable Soup",
     "level": "easy"
@@ -57,11 +52,6 @@
   {
     "a": "Chili Powder",
     "b": "Curry Powder",
-    "level": "easy"
-  },
-  {
-    "a": "Cinnamon Roll",
-    "b": "Sweet Roll",
     "level": "easy"
   },
   {
@@ -100,16 +90,6 @@
     "level": "easy"
   },
   {
-    "a": "Caramel Pudding",
-    "b": "Custard",
-    "level": "easy"
-  },
-  {
-    "a": "Fries",
-    "b": "Wedges",
-    "level": "easy"
-  },
-  {
     "a": "Garlic Powder",
     "b": "Onion Powder",
     "level": "easy"
@@ -135,11 +115,6 @@
     "level": "easy"
   },
   {
-    "a": "Potato Patty",
-    "b": "Potato Bites",
-    "level": "easy"
-  },
-  {
     "a": "Hot Sauce",
     "b": "Chili Sauce",
     "level": "easy"
@@ -152,11 +127,6 @@
   {
     "a": "Lemon",
     "b": "Lime",
-    "level": "easy"
-  },
-  {
-    "a": "Tomato Sauce",
-    "b": "Meat Sauce",
     "level": "easy"
   },
   {
@@ -195,11 +165,6 @@
     "level": "easy"
   },
   {
-    "a": "Onion Rings",
-    "b": "Cheese Sticks",
-    "level": "easy"
-  },
-  {
     "a": "Orange Juice",
     "b": "Apple Juice",
     "level": "easy"
@@ -235,11 +200,6 @@
     "level": "easy"
   },
   {
-    "a": "Pie",
-    "b": "Tart",
-    "level": "easy"
-  },
-  {
     "a": "Popsicle",
     "b": "Ice Lolly",
     "level": "easy"
@@ -255,11 +215,6 @@
     "level": "easy"
   },
   {
-    "a": "Kheer",
-    "b": "Bread Pudding",
-    "level": "easy"
-  },
-  {
     "a": "Salt",
     "b": "Pepper",
     "level": "easy"
@@ -267,16 +222,6 @@
   {
     "a": "Sausage",
     "b": "Hot Dog",
-    "level": "easy"
-  },
-  {
-    "a": "Sausage Roll",
-    "b": "Stuffed Pastry",
-    "level": "easy"
-  },
-  {
-    "a": "Tea Bun",
-    "b": "Biscuit",
     "level": "easy"
   },
   {
@@ -320,33 +265,13 @@
     "level": "easy"
   },
   {
-    "a": "Shakarkandi",
-    "b": "Yam",
-    "level": "easy"
-  },
-  {
     "a": "Tofu",
     "b": "Paneer",
     "level": "easy"
   },
   {
-    "a": "Tortilla",
-    "b": "Flatbread",
-    "level": "easy"
-  },
-  {
     "a": "Tuna",
     "b": "Salmon",
-    "level": "easy"
-  },
-  {
-    "a": "Turnip",
-    "b": "Radish",
-    "level": "easy"
-  },
-  {
-    "a": "Waffle",
-    "b": "Egg Toast",
     "level": "easy"
   },
   {
@@ -485,11 +410,6 @@
     "level": "medium"
   },
   {
-    "a": "Coleslaw",
-    "b": "Garden Salad",
-    "level": "medium"
-  },
-  {
     "a": "Coriander",
     "b": "Saunf",
     "level": "medium"
@@ -517,11 +437,6 @@
   {
     "a": "Date",
     "b": "Aam Papad",
-    "level": "medium"
-  },
-  {
-    "a": "Donut",
-    "b": "Puff Pastry",
     "level": "medium"
   },
   {
@@ -695,11 +610,6 @@
     "level": "medium"
   },
   {
-    "a": "Popcorn",
-    "b": "Cheese Snacks",
-    "level": "medium"
-  },
-  {
     "a": "Raisin",
     "b": "Khumani",
     "level": "medium"
@@ -725,11 +635,6 @@
     "level": "medium"
   },
   {
-    "a": "Tea Bun",
-    "b": "Muffin",
-    "level": "medium"
-  },
-  {
     "a": "Smoothie",
     "b": "Juice",
     "level": "medium"
@@ -747,11 +652,6 @@
   {
     "a": "Strawberry",
     "b": "Cherry",
-    "level": "medium"
-  },
-  {
-    "a": "Tart",
-    "b": "Cream Roll",
     "level": "medium"
   },
   {
@@ -800,11 +700,6 @@
     "level": "hard"
   },
   {
-    "a": "Ice Cream",
-    "b": "Bread Pudding",
-    "level": "hard"
-  },
-  {
     "a": "Barbecue",
     "b": "Salad",
     "level": "hard"
@@ -830,33 +725,13 @@
     "level": "hard"
   },
   {
-    "a": "Patta Gobi",
-    "b": "Yam",
-    "level": "hard"
-  },
-  {
     "a": "Lettuce Salad",
     "b": "Cut Fruit",
     "level": "hard"
   },
   {
-    "a": "Stuffed Pizza",
-    "b": "Meat Wrap",
-    "level": "hard"
-  },
-  {
     "a": "Cotton Candy",
     "b": "Chewing Gum",
-    "level": "hard"
-  },
-  {
-    "a": "Carrot Cake",
-    "b": "Cream Roll",
-    "level": "hard"
-  },
-  {
-    "a": "Phool Gobi",
-    "b": "Beet",
     "level": "hard"
   },
   {
@@ -877,11 +752,6 @@
   {
     "a": "Chicken Soup",
     "b": "Cream Soup",
-    "level": "hard"
-  },
-  {
-    "a": "Chicken Strip",
-    "b": "Sausage Roll",
     "level": "hard"
   },
   {
@@ -920,16 +790,6 @@
     "level": "hard"
   },
   {
-    "a": "Fish Stick",
-    "b": "Potato Bites",
-    "level": "hard"
-  },
-  {
-    "a": "Egg Toast",
-    "b": "Potato Patty",
-    "level": "hard"
-  },
-  {
     "a": "Garlic",
     "b": "Mint",
     "level": "hard"
@@ -965,11 +825,6 @@
     "level": "hard"
   },
   {
-    "a": "Cheese Sticks",
-    "b": "Soy Beans",
-    "level": "hard"
-  },
-  {
     "a": "Olive",
     "b": "Khumani",
     "level": "hard"
@@ -1002,11 +857,6 @@
   {
     "a": "Raspberry",
     "b": "Pear",
-    "level": "hard"
-  },
-  {
-    "a": "Kheer",
-    "b": "Cream Bun",
     "level": "hard"
   },
   {

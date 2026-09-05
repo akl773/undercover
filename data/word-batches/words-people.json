@@ -25,16 +25,6 @@
     "level": "easy"
   },
   {
-    "a": "Dentist",
-    "b": "Orthodontist",
-    "level": "easy"
-  },
-  {
-    "a": "Paramedic",
-    "b": "First Responder",
-    "level": "easy"
-  },
-  {
     "a": "Police Officer",
     "b": "Constable",
     "level": "easy"
@@ -42,16 +32,6 @@
   {
     "a": "Detective",
     "b": "Investigator",
-    "level": "easy"
-  },
-  {
-    "a": "Lawyer",
-    "b": "Attorney",
-    "level": "easy"
-  },
-  {
-    "a": "Judge",
-    "b": "Magistrate",
     "level": "easy"
   },
   {
@@ -75,33 +55,8 @@
     "level": "easy"
   },
   {
-    "a": "Criminal",
-    "b": "Outlaw",
-    "level": "easy"
-  },
-  {
-    "a": "Prison Guard",
-    "b": "Warden",
-    "level": "easy"
-  },
-  {
-    "a": "Hacker",
-    "b": "Cyber Criminal",
-    "level": "easy"
-  },
-  {
-    "a": "Gangster",
-    "b": "Mobster",
-    "level": "easy"
-  },
-  {
     "a": "Customs Officer",
     "b": "Border Guard",
-    "level": "easy"
-  },
-  {
-    "a": "Traffic Warden",
-    "b": "Parking Attendant",
     "level": "easy"
   },
   {
@@ -117,26 +72,6 @@
   {
     "a": "Principal",
     "b": "Headmaster",
-    "level": "easy"
-  },
-  {
-    "a": "Student",
-    "b": "Pupil",
-    "level": "easy"
-  },
-  {
-    "a": "Scholar",
-    "b": "Researcher",
-    "level": "easy"
-  },
-  {
-    "a": "Librarian",
-    "b": "Record Keeper",
-    "level": "easy"
-  },
-  {
-    "a": "Dean",
-    "b": "Chancellor",
     "level": "easy"
   },
   {
@@ -160,18 +95,8 @@
     "level": "easy"
   },
   {
-    "a": "Guitarist",
-    "b": "Bassist",
-    "level": "easy"
-  },
-  {
     "a": "Pianist",
     "b": "Keyboardist",
-    "level": "easy"
-  },
-  {
-    "a": "Poet",
-    "b": "Lyricist",
     "level": "easy"
   },
   {
@@ -190,18 +115,8 @@
     "level": "easy"
   },
   {
-    "a": "Editor",
-    "b": "Proofreader",
-    "level": "easy"
-  },
-  {
     "a": "Director",
     "b": "Producer",
-    "level": "easy"
-  },
-  {
-    "a": "Playwright",
-    "b": "Screenwriter",
     "level": "easy"
   },
   {
@@ -215,16 +130,6 @@
     "level": "easy"
   },
   {
-    "a": "Biologist",
-    "b": "Zoologist",
-    "level": "easy"
-  },
-  {
-    "a": "Mathematician",
-    "b": "Statistician",
-    "level": "easy"
-  },
-  {
     "a": "Data Scientist",
     "b": "Data Analyst",
     "level": "easy"
@@ -232,11 +137,6 @@
   {
     "a": "Lab Technician",
     "b": "Lab Assistant",
-    "level": "easy"
-  },
-  {
-    "a": "Meteorologist",
-    "b": "Weather Forecaster",
     "level": "easy"
   },
   {
@@ -275,11 +175,6 @@
     "level": "easy"
   },
   {
-    "a": "Manicurist",
-    "b": "Beautician",
-    "level": "easy"
-  },
-  {
     "a": "Street Vendor",
     "b": "Market Trader",
     "level": "easy"
@@ -287,21 +182,6 @@
   {
     "a": "Builder",
     "b": "Construction Worker",
-    "level": "easy"
-  },
-  {
-    "a": "Carpenter",
-    "b": "Woodworker",
-    "level": "easy"
-  },
-  {
-    "a": "Bricklayer",
-    "b": "Mason",
-    "level": "easy"
-  },
-  {
-    "a": "Plumber",
-    "b": "Pipefitter",
     "level": "easy"
   },
   {
@@ -315,23 +195,8 @@
     "level": "easy"
   },
   {
-    "a": "Cobbler",
-    "b": "Shoemaker",
-    "level": "easy"
-  },
-  {
-    "a": "Jeweler",
-    "b": "Gold Worker",
-    "level": "easy"
-  },
-  {
     "a": "Watchmaker",
     "b": "Clockmaker",
-    "level": "easy"
-  },
-  {
-    "a": "Roofer",
-    "b": "Tiler",
     "level": "easy"
   },
   {
@@ -360,11 +225,6 @@
     "level": "easy"
   },
   {
-    "a": "Stockbroker",
-    "b": "Trader",
-    "level": "easy"
-  },
-  {
     "a": "Entrepreneur",
     "b": "Business Owner",
     "level": "easy"
@@ -372,11 +232,6 @@
   {
     "a": "Secretary",
     "b": "Personal Assistant",
-    "level": "easy"
-  },
-  {
-    "a": "Recruiter",
-    "b": "Headhunter",
     "level": "easy"
   },
   {
@@ -392,11 +247,6 @@
   {
     "a": "Marketer",
     "b": "Advertiser",
-    "level": "easy"
-  },
-  {
-    "a": "Copywriter",
-    "b": "Content Writer",
     "level": "easy"
   },
   {
@@ -435,98 +285,13 @@
     "level": "easy"
   },
   {
-    "a": "Voice Actor",
-    "b": "Narrator",
-    "level": "easy"
-  },
-  {
     "a": "Talent Scout",
     "b": "Casting Director",
     "level": "easy"
   },
   {
-    "a": "Fire Eater",
-    "b": "Sword Swallower",
-    "level": "easy"
-  },
-  {
-    "a": "Commentator",
-    "b": "Pundit",
-    "level": "easy"
-  },
-  {
     "a": "Sprinter",
     "b": "Runner",
-    "level": "easy"
-  },
-  {
-    "a": "Fan",
-    "b": "Spectator",
-    "level": "easy"
-  },
-  {
-    "a": "Striker",
-    "b": "Midfielder",
-    "level": "easy"
-  },
-  {
-    "a": "Pitcher",
-    "b": "Catcher",
-    "level": "easy"
-  },
-  {
-    "a": "Queen",
-    "b": "Empress",
-    "level": "easy"
-  },
-  {
-    "a": "Sultan",
-    "b": "Sheikh",
-    "level": "easy"
-  },
-  {
-    "a": "Heir",
-    "b": "Successor",
-    "level": "easy"
-  },
-  {
-    "a": "Chieftain",
-    "b": "Tribal Leader",
-    "level": "easy"
-  },
-  {
-    "a": "Lieutenant",
-    "b": "Captain",
-    "level": "easy"
-  },
-  {
-    "a": "Admiral",
-    "b": "Naval Officer",
-    "level": "easy"
-  },
-  {
-    "a": "Prophet",
-    "b": "Oracle",
-    "level": "easy"
-  },
-  {
-    "a": "Ambassador",
-    "b": "Diplomat",
-    "level": "easy"
-  },
-  {
-    "a": "Rebel",
-    "b": "Revolutionary",
-    "level": "easy"
-  },
-  {
-    "a": "Colonel",
-    "b": "Major",
-    "level": "easy"
-  },
-  {
-    "a": "Paratrooper",
-    "b": "Commando",
     "level": "easy"
   },
   {
@@ -540,16 +305,6 @@
     "level": "easy"
   },
   {
-    "a": "Sea Monster",
-    "b": "Sea Serpent",
-    "level": "easy"
-  },
-  {
-    "a": "Werewolf",
-    "b": "Shapeshifter",
-    "level": "easy"
-  },
-  {
     "a": "Alien",
     "b": "Martian",
     "level": "easy"
@@ -560,38 +315,8 @@
     "level": "easy"
   },
   {
-    "a": "Villain",
-    "b": "Scoundrel",
-    "level": "easy"
-  },
-  {
-    "a": "Wanderer",
-    "b": "Traveler",
-    "level": "easy"
-  },
-  {
-    "a": "Trickster",
-    "b": "Prankster",
-    "level": "easy"
-  },
-  {
-    "a": "Robin Hood",
-    "b": "Outlaw",
-    "level": "easy"
-  },
-  {
     "a": "Tarzan",
     "b": "Mowgli",
-    "level": "easy"
-  },
-  {
-    "a": "Mastermind",
-    "b": "Evil Genius",
-    "level": "easy"
-  },
-  {
-    "a": "Archenemy",
-    "b": "Nemesis",
     "level": "easy"
   },
   {
@@ -602,16 +327,6 @@
   {
     "a": "Surgeon",
     "b": "Physician",
-    "level": "medium"
-  },
-  {
-    "a": "Nurse",
-    "b": "Midwife",
-    "level": "medium"
-  },
-  {
-    "a": "Paramedic",
-    "b": "Lifeguard",
     "level": "medium"
   },
   {
@@ -640,28 +355,8 @@
     "level": "medium"
   },
   {
-    "a": "Prosecutor",
-    "b": "Defense Lawyer",
-    "level": "medium"
-  },
-  {
-    "a": "Juror",
-    "b": "Witness",
-    "level": "medium"
-  },
-  {
-    "a": "Thief",
-    "b": "Con Artist",
-    "level": "medium"
-  },
-  {
     "a": "Firefighter",
     "b": "Forest Ranger",
-    "level": "medium"
-  },
-  {
-    "a": "Executioner",
-    "b": "Jailer",
     "level": "medium"
   },
   {
@@ -672,16 +367,6 @@
   {
     "a": "Librarian",
     "b": "Bookseller",
-    "level": "medium"
-  },
-  {
-    "a": "Linguist",
-    "b": "Translator",
-    "level": "medium"
-  },
-  {
-    "a": "Pupil",
-    "b": "Classmate",
     "level": "medium"
   },
   {
@@ -715,11 +400,6 @@
     "level": "medium"
   },
   {
-    "a": "Potter",
-    "b": "Glass Artist",
-    "level": "medium"
-  },
-  {
     "a": "Architect",
     "b": "Interior Designer",
     "level": "medium"
@@ -735,11 +415,6 @@
     "level": "medium"
   },
   {
-    "a": "Geologist",
-    "b": "Meteorologist",
-    "level": "medium"
-  },
-  {
     "a": "Engineer",
     "b": "Inventor",
     "level": "medium"
@@ -752,26 +427,6 @@
   {
     "a": "Game Developer",
     "b": "Game Tester",
-    "level": "medium"
-  },
-  {
-    "a": "Statistician",
-    "b": "Accountant",
-    "level": "medium"
-  },
-  {
-    "a": "Housekeeper",
-    "b": "Butler",
-    "level": "medium"
-  },
-  {
-    "a": "Janitor",
-    "b": "Groundskeeper",
-    "level": "medium"
-  },
-  {
-    "a": "Hotel Manager",
-    "b": "Innkeeper",
     "level": "medium"
   },
   {
@@ -795,31 +450,6 @@
     "level": "medium"
   },
   {
-    "a": "Locksmith",
-    "b": "Safecracker",
-    "level": "medium"
-  },
-  {
-    "a": "Carpenter",
-    "b": "Bricklayer",
-    "level": "medium"
-  },
-  {
-    "a": "Mechanic",
-    "b": "Machinist",
-    "level": "medium"
-  },
-  {
-    "a": "Contractor",
-    "b": "Foreman",
-    "level": "medium"
-  },
-  {
-    "a": "Crane Operator",
-    "b": "Dockworker",
-    "level": "medium"
-  },
-  {
     "a": "Tailor",
     "b": "Shoemaker",
     "level": "medium"
@@ -832,11 +462,6 @@
   {
     "a": "Bus Driver",
     "b": "Taxi Driver",
-    "level": "medium"
-  },
-  {
-    "a": "Boatman",
-    "b": "Boat Driver",
     "level": "medium"
   },
   {
@@ -910,11 +535,6 @@
     "level": "medium"
   },
   {
-    "a": "Ringmaster",
-    "b": "Circus Performer",
-    "level": "medium"
-  },
-  {
     "a": "Critic",
     "b": "Blogger",
     "level": "medium"
@@ -985,53 +605,13 @@
     "level": "medium"
   },
   {
-    "a": "Emperor",
-    "b": "Conqueror",
-    "level": "medium"
-  },
-  {
     "a": "Princess",
     "b": "Lady",
     "level": "medium"
   },
   {
-    "a": "Chieftain",
-    "b": "Warlord",
-    "level": "medium"
-  },
-  {
-    "a": "Sniper",
-    "b": "Scout",
-    "level": "medium"
-  },
-  {
-    "a": "Commander",
-    "b": "Admiral",
-    "level": "medium"
-  },
-  {
-    "a": "Lieutenant",
-    "b": "Cadet",
-    "level": "medium"
-  },
-  {
-    "a": "Barbarian",
-    "b": "Warlord",
-    "level": "medium"
-  },
-  {
     "a": "Priest",
     "b": "Church Leader",
-    "level": "medium"
-  },
-  {
-    "a": "Hermit",
-    "b": "Wanderer",
-    "level": "medium"
-  },
-  {
-    "a": "Nomad",
-    "b": "Explorer",
     "level": "medium"
   },
   {
@@ -1042,11 +622,6 @@
   {
     "a": "Skeleton",
     "b": "Mummy",
-    "level": "medium"
-  },
-  {
-    "a": "Sorcerer",
-    "b": "Potion Maker",
     "level": "medium"
   },
   {
@@ -1070,16 +645,6 @@
     "level": "medium"
   },
   {
-    "a": "Sidekick",
-    "b": "Henchman",
-    "level": "medium"
-  },
-  {
-    "a": "Beggar",
-    "b": "Peasant",
-    "level": "medium"
-  },
-  {
     "a": "Prisoner",
     "b": "Runaway",
     "level": "medium"
@@ -1092,11 +657,6 @@
   {
     "a": "Snowman",
     "b": "Scarecrow",
-    "level": "medium"
-  },
-  {
-    "a": "Pied Piper",
-    "b": "Snake Charmer",
     "level": "medium"
   },
   {
@@ -1117,11 +677,6 @@
   {
     "a": "Hulk",
     "b": "Thor",
-    "level": "medium"
-  },
-  {
-    "a": "Cupid",
-    "b": "Matchmaker",
     "level": "medium"
   },
   {
@@ -1175,11 +730,6 @@
     "level": "medium"
   },
   {
-    "a": "Stepfather",
-    "b": "Godfather",
-    "level": "medium"
-  },
-  {
     "a": "Bachelor",
     "b": "Newlywed",
     "level": "medium"
@@ -1225,23 +775,8 @@
     "level": "medium"
   },
   {
-    "a": "Green Goblin",
-    "b": "Riddler",
-    "level": "medium"
-  },
-  {
     "a": "Aladdin",
     "b": "Sinbad",
-    "level": "medium"
-  },
-  {
-    "a": "Trumpeter",
-    "b": "Saxophonist",
-    "level": "medium"
-  },
-  {
-    "a": "Calligrapher",
-    "b": "Tattoo Artist",
     "level": "medium"
   },
   {
@@ -1255,38 +790,13 @@
     "level": "medium"
   },
   {
-    "a": "Masseur",
-    "b": "Physiotherapist",
-    "level": "medium"
-  },
-  {
     "a": "Dog Walker",
     "b": "Pet Groomer",
     "level": "medium"
   },
   {
-    "a": "Zoologist",
-    "b": "Marine Biologist",
-    "level": "medium"
-  },
-  {
     "a": "Cricketer",
     "b": "Baseball Player",
-    "level": "medium"
-  },
-  {
-    "a": "Sumo Wrestler",
-    "b": "Kickboxer",
-    "level": "medium"
-  },
-  {
-    "a": "Tightrope Walker",
-    "b": "Stilt Walker",
-    "level": "medium"
-  },
-  {
-    "a": "Lion Tamer",
-    "b": "Ringmaster",
     "level": "medium"
   },
   {
@@ -1307,11 +817,6 @@
   {
     "a": "Insurance Agent",
     "b": "Loan Officer",
-    "level": "medium"
-  },
-  {
-    "a": "Dragon Slayer",
-    "b": "Monster Hunter",
     "level": "medium"
   },
   {
@@ -1352,11 +857,6 @@
   {
     "a": "Clown",
     "b": "Magician",
-    "level": "hard"
-  },
-  {
-    "a": "Teacher",
-    "b": "Drill Sergeant",
     "level": "hard"
   },
   {
@@ -1465,11 +965,6 @@
     "level": "hard"
   },
   {
-    "a": "Witch",
-    "b": "Herb Doctor",
-    "level": "hard"
-  },
-  {
     "a": "Spider-Man",
     "b": "Acrobat",
     "level": "hard"
@@ -1485,16 +980,6 @@
     "level": "hard"
   },
   {
-    "a": "Cowboy",
-    "b": "Jockey",
-    "level": "hard"
-  },
-  {
-    "a": "Barbarian",
-    "b": "Bodybuilder",
-    "level": "hard"
-  },
-  {
     "a": "Musician",
     "b": "Athlete",
     "level": "hard"
@@ -1502,11 +987,6 @@
   {
     "a": "Conductor",
     "b": "Coach",
-    "level": "hard"
-  },
-  {
-    "a": "Drummer",
-    "b": "Metal Worker",
     "level": "hard"
   },
   {
@@ -1545,11 +1025,6 @@
     "level": "hard"
   },
   {
-    "a": "Weightlifter",
-    "b": "Dockworker",
-    "level": "hard"
-  },
-  {
     "a": "Tennis Player",
     "b": "Waiter",
     "level": "hard"
@@ -1580,11 +1055,6 @@
     "level": "hard"
   },
   {
-    "a": "Translator",
-    "b": "Diplomat",
-    "level": "hard"
-  },
-  {
     "a": "Politician",
     "b": "Actor",
     "level": "hard"
@@ -1605,11 +1075,6 @@
     "level": "hard"
   },
   {
-    "a": "Auction Host",
-    "b": "Commentator",
-    "level": "hard"
-  },
-  {
     "a": "Santa Claus",
     "b": "Postman",
     "level": "hard"
@@ -1622,11 +1087,6 @@
   {
     "a": "Scarecrow",
     "b": "Security Guard",
-    "level": "hard"
-  },
-  {
-    "a": "Elder",
-    "b": "Newborn",
     "level": "hard"
   },
   {
@@ -1655,18 +1115,8 @@
     "level": "hard"
   },
   {
-    "a": "Baker",
-    "b": "Potter",
-    "level": "hard"
-  },
-  {
     "a": "Pilot",
     "b": "Bus Driver",
-    "level": "hard"
-  },
-  {
-    "a": "Comedian",
-    "b": "Preacher",
     "level": "hard"
   },
   {
@@ -1685,28 +1135,8 @@
     "level": "hard"
   },
   {
-    "a": "Caveman",
-    "b": "Metal Worker",
-    "level": "hard"
-  },
-  {
-    "a": "Peasant",
-    "b": "Prince",
-    "level": "hard"
-  },
-  {
-    "a": "Barber",
-    "b": "Sheep Shearer",
-    "level": "hard"
-  },
-  {
     "a": "Gardener",
     "b": "Beekeeper",
-    "level": "hard"
-  },
-  {
-    "a": "Navigator",
-    "b": "Tour Guide",
     "level": "hard"
   },
   {
@@ -1745,11 +1175,6 @@
     "level": "hard"
   },
   {
-    "a": "Hired Soldier",
-    "b": "Freelancer",
-    "level": "hard"
-  },
-  {
     "a": "Giant",
     "b": "Wrestler",
     "level": "hard"
@@ -1760,23 +1185,8 @@
     "level": "hard"
   },
   {
-    "a": "Narrator",
-    "b": "News Anchor",
-    "level": "hard"
-  },
-  {
     "a": "Beggar",
     "b": "Street Performer",
-    "level": "hard"
-  },
-  {
-    "a": "Trickster",
-    "b": "Comedian",
-    "level": "hard"
-  },
-  {
-    "a": "Zeus",
-    "b": "Emperor",
     "level": "hard"
   },
   {
@@ -1785,28 +1195,8 @@
     "level": "hard"
   },
   {
-    "a": "Iron Man",
-    "b": "Welder",
-    "level": "hard"
-  },
-  {
-    "a": "Henchman",
-    "b": "Employee",
-    "level": "hard"
-  },
-  {
     "a": "Teenager",
     "b": "Rock Star",
-    "level": "hard"
-  },
-  {
-    "a": "Elder",
-    "b": "Storyteller",
-    "level": "hard"
-  },
-  {
-    "a": "Uncle",
-    "b": "Godfather",
     "level": "hard"
   },
   {
@@ -1830,38 +1220,8 @@
     "level": "hard"
   },
   {
-    "a": "Devil",
-    "b": "Prosecutor",
-    "level": "hard"
-  },
-  {
-    "a": "Potion Maker",
-    "b": "Gold Worker",
-    "level": "hard"
-  },
-  {
-    "a": "Auction Host",
-    "b": "Market Trader",
-    "level": "hard"
-  },
-  {
-    "a": "Gambler",
-    "b": "Stockbroker",
-    "level": "hard"
-  },
-  {
     "a": "Tax Collector",
     "b": "Auditor",
-    "level": "hard"
-  },
-  {
-    "a": "Nomad",
-    "b": "Truck Driver",
-    "level": "hard"
-  },
-  {
-    "a": "Dark Wizard",
-    "b": "Puppet Master",
     "level": "hard"
   },
   {
@@ -1880,38 +1240,8 @@
     "level": "hard"
   },
   {
-    "a": "Bowler",
-    "b": "Pitcher",
-    "level": "hard"
-  },
-  {
-    "a": "Wicketkeeper",
-    "b": "Catcher",
-    "level": "hard"
-  },
-  {
     "a": "Golfer",
     "b": "Fisherman",
-    "level": "hard"
-  },
-  {
-    "a": "Rower",
-    "b": "Boat Driver",
-    "level": "hard"
-  },
-  {
-    "a": "Referee",
-    "b": "Spectator",
-    "level": "hard"
-  },
-  {
-    "a": "Welder",
-    "b": "Glass Artist",
-    "level": "hard"
-  },
-  {
-    "a": "Cobbler",
-    "b": "Watchmaker",
     "level": "hard"
   },
   {
@@ -1920,28 +1250,8 @@
     "level": "hard"
   },
   {
-    "a": "Historian",
-    "b": "Record Keeper",
-    "level": "hard"
-  },
-  {
-    "a": "Warden",
-    "b": "Headmaster",
-    "level": "hard"
-  },
-  {
-    "a": "Con Artist",
-    "b": "Salesperson",
-    "level": "hard"
-  },
-  {
     "a": "Runaway",
     "b": "Shipwrecked",
-    "level": "hard"
-  },
-  {
-    "a": "Drill Sergeant",
-    "b": "Yoga Teacher",
     "level": "hard"
   },
   {

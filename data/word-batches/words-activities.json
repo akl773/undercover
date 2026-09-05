@@ -10,11 +10,6 @@
     "level": "easy"
   },
   {
-    "a": "Chess",
-    "b": "Checkers",
-    "level": "easy"
-  },
-  {
     "a": "Cinema",
     "b": "Theatre",
     "level": "easy"
@@ -60,11 +55,6 @@
     "level": "easy"
   },
   {
-    "a": "Squats",
-    "b": "Lunges",
-    "level": "easy"
-  },
-  {
     "a": "Gymnastics",
     "b": "Acrobatics",
     "level": "easy"
@@ -77,11 +67,6 @@
   {
     "a": "Rock Climbing",
     "b": "Mountaineering",
-    "level": "easy"
-  },
-  {
-    "a": "Paragliding",
-    "b": "Hang Gliding",
     "level": "easy"
   },
   {
@@ -102,11 +87,6 @@
   {
     "a": "Championship",
     "b": "Tournament",
-    "level": "easy"
-  },
-  {
-    "a": "Halftime",
-    "b": "Intermission",
     "level": "easy"
   },
   {
@@ -177,11 +157,6 @@
   {
     "a": "Baking",
     "b": "Cooking",
-    "level": "easy"
-  },
-  {
-    "a": "Fancy Writing",
-    "b": "Handwriting",
     "level": "easy"
   },
   {
@@ -282,11 +257,6 @@
   {
     "a": "Anime",
     "b": "Manga",
-    "level": "easy"
-  },
-  {
-    "a": "Cliffhanger",
-    "b": "Plot Twist",
     "level": "easy"
   },
   {
@@ -400,11 +370,6 @@
     "level": "easy"
   },
   {
-    "a": "Magic Trick",
-    "b": "Illusion",
-    "level": "easy"
-  },
-  {
     "a": "Applause",
     "b": "Cheering",
     "level": "easy"
@@ -412,11 +377,6 @@
   {
     "a": "Portrait",
     "b": "Landscape",
-    "level": "easy"
-  },
-  {
-    "a": "Poetry",
-    "b": "Prose",
     "level": "easy"
   },
   {
@@ -515,11 +475,6 @@
     "level": "easy"
   },
   {
-    "a": "Old Memories",
-    "b": "Homesickness",
-    "level": "easy"
-  },
-  {
     "a": "Inspiration",
     "b": "Idea",
     "level": "easy"
@@ -605,18 +560,8 @@
     "level": "medium"
   },
   {
-    "a": "Kung Fu",
-    "b": "Sumo",
-    "level": "medium"
-  },
-  {
     "a": "Judo",
     "b": "Taekwondo",
-    "level": "medium"
-  },
-  {
-    "a": "Archery",
-    "b": "Javelin",
     "level": "medium"
   },
   {
@@ -632,11 +577,6 @@
   {
     "a": "Marathon",
     "b": "Sprint",
-    "level": "medium"
-  },
-  {
-    "a": "Hurdles",
-    "b": "Relay Race",
     "level": "medium"
   },
   {
@@ -685,11 +625,6 @@
     "level": "medium"
   },
   {
-    "a": "Goalkeeper",
-    "b": "Striker",
-    "level": "medium"
-  },
-  {
     "a": "Yoga Mat",
     "b": "Dumbbell",
     "level": "medium"
@@ -717,11 +652,6 @@
   {
     "a": "Tournament",
     "b": "League",
-    "level": "medium"
-  },
-  {
-    "a": "Podium",
-    "b": "Finish Line",
     "level": "medium"
   },
   {
@@ -815,11 +745,6 @@
     "level": "medium"
   },
   {
-    "a": "Bird Spotting",
-    "b": "Star Watching",
-    "level": "medium"
-  },
-  {
     "a": "Guitar",
     "b": "Piano",
     "level": "medium"
@@ -910,11 +835,6 @@
     "level": "medium"
   },
   {
-    "a": "Encore",
-    "b": "Finale",
-    "level": "medium"
-  },
-  {
     "a": "Superhero",
     "b": "Villain",
     "level": "medium"
@@ -922,11 +842,6 @@
   {
     "a": "Treasure Map",
     "b": "Compass",
-    "level": "medium"
-  },
-  {
-    "a": "Ghost Story",
-    "b": "Urban Legend",
     "level": "medium"
   },
   {
@@ -1155,11 +1070,6 @@
     "level": "medium"
   },
   {
-    "a": "Tradition",
-    "b": "Superstition",
-    "level": "medium"
-  },
-  {
     "a": "Riddle",
     "b": "Joke",
     "level": "medium"
@@ -1345,11 +1255,6 @@
     "level": "hard"
   },
   {
-    "a": "Champion",
-    "b": "Underdog",
-    "level": "hard"
-  },
-  {
     "a": "Practice",
     "b": "Performance",
     "level": "hard"
@@ -1362,11 +1267,6 @@
   {
     "a": "Marbles",
     "b": "Bowling",
-    "level": "hard"
-  },
-  {
-    "a": "Jenga",
-    "b": "Balance Beam",
     "level": "hard"
   },
   {
@@ -1400,18 +1300,8 @@
     "level": "hard"
   },
   {
-    "a": "Lullaby",
-    "b": "National Anthem",
-    "level": "hard"
-  },
-  {
     "a": "Stage",
     "b": "Screen",
-    "level": "hard"
-  },
-  {
-    "a": "Curtain Call",
-    "b": "Final Whistle",
     "level": "hard"
   },
   {
@@ -1472,11 +1362,6 @@
   {
     "a": "Director",
     "b": "Architect",
-    "level": "hard"
-  },
-  {
-    "a": "Red Carpet",
-    "b": "Podium",
     "level": "hard"
   },
   {
@@ -1560,11 +1445,6 @@
     "level": "hard"
   },
   {
-    "a": "Mural",
-    "b": "Billboard",
-    "level": "hard"
-  },
-  {
     "a": "Sandcastle",
     "b": "Sculpture",
     "level": "hard"
@@ -1597,11 +1477,6 @@
   {
     "a": "Photography",
     "b": "Hunting",
-    "level": "hard"
-  },
-  {
-    "a": "Fishing",
-    "b": "Star Watching",
     "level": "hard"
   },
   {
@@ -1700,11 +1575,6 @@
     "level": "hard"
   },
   {
-    "a": "Offside",
-    "b": "Timeout",
-    "level": "hard"
-  },
-  {
     "a": "Teacher",
     "b": "Tour Guide",
     "level": "hard"
@@ -1727,11 +1597,6 @@
   {
     "a": "Magic",
     "b": "Science",
-    "level": "hard"
-  },
-  {
-    "a": "Star Signs",
-    "b": "Astronomy",
     "level": "hard"
   },
   {
@@ -1815,11 +1680,6 @@
     "level": "hard"
   },
   {
-    "a": "Imagination",
-    "b": "Illusion",
-    "level": "hard"
-  },
-  {
     "a": "Panic",
     "b": "Thrill",
     "level": "hard"
@@ -1842,11 +1702,6 @@
   {
     "a": "Guilt",
     "b": "Responsibility",
-    "level": "hard"
-  },
-  {
-    "a": "Envy",
-    "b": "Inspiration",
     "level": "hard"
   },
   {

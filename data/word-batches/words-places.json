@@ -85,11 +85,6 @@
     "level": "hard"
   },
   {
-    "a": "Pantry",
-    "b": "Nursery",
-    "level": "hard"
-  },
-  {
     "a": "Chimney",
     "b": "Doormat",
     "level": "hard"
@@ -130,11 +125,6 @@
     "level": "easy"
   },
   {
-    "a": "Warehouse",
-    "b": "Depot",
-    "level": "easy"
-  },
-  {
     "a": "House",
     "b": "Apartment",
     "level": "medium"
@@ -145,34 +135,14 @@
     "level": "medium"
   },
   {
-    "a": "Castle",
-    "b": "Cathedral",
-    "level": "medium"
-  },
-  {
     "a": "Lighthouse",
     "b": "Water Tower",
-    "level": "medium"
-  },
-  {
-    "a": "Dam",
-    "b": "Reservoir",
     "level": "medium"
   },
   {
     "a": "Treehouse",
     "b": "Playhouse",
     "level": "medium"
-  },
-  {
-    "a": "Bunker",
-    "b": "Watchtower",
-    "level": "medium"
-  },
-  {
-    "a": "Lighthouse",
-    "b": "Windmill",
-    "level": "hard"
   },
   {
     "a": "Bridge",
@@ -200,34 +170,9 @@
     "level": "hard"
   },
   {
-    "a": "Fence",
-    "b": "Bunker",
-    "level": "hard"
-  },
-  {
     "a": "Pyramid",
     "b": "Temple",
     "level": "medium"
-  },
-  {
-    "a": "Church",
-    "b": "Chapel",
-    "level": "easy"
-  },
-  {
-    "a": "Mosque",
-    "b": "Synagogue",
-    "level": "medium"
-  },
-  {
-    "a": "Ruins",
-    "b": "Excavation Site",
-    "level": "medium"
-  },
-  {
-    "a": "Arch",
-    "b": "Gateway",
-    "level": "easy"
   },
   {
     "a": "Fountain",
@@ -365,11 +310,6 @@
     "level": "easy"
   },
   {
-    "a": "Restaurant",
-    "b": "Bistro",
-    "level": "easy"
-  },
-  {
     "a": "Pub",
     "b": "Bar",
     "level": "easy"
@@ -417,16 +357,6 @@
   {
     "a": "Pub",
     "b": "Tea House",
-    "level": "hard"
-  },
-  {
-    "a": "Buffet",
-    "b": "Winery",
-    "level": "hard"
-  },
-  {
-    "a": "Diner",
-    "b": "Nightclub",
     "level": "hard"
   },
   {
@@ -500,11 +430,6 @@
     "level": "easy"
   },
   {
-    "a": "Festival Ground",
-    "b": "Fairground",
-    "level": "easy"
-  },
-  {
     "a": "Museum",
     "b": "Amusement Park",
     "level": "hard"
@@ -557,11 +482,6 @@
   {
     "a": "Prison",
     "b": "Jail",
-    "level": "easy"
-  },
-  {
-    "a": "Embassy",
-    "b": "Consulate",
     "level": "easy"
   },
   {
@@ -635,11 +555,6 @@
     "level": "easy"
   },
   {
-    "a": "Farm",
-    "b": "Orchard",
-    "level": "medium"
-  },
-  {
     "a": "Forest",
     "b": "Woods",
     "level": "easy"
@@ -665,21 +580,6 @@
     "level": "easy"
   },
   {
-    "a": "Desert",
-    "b": "Wasteland",
-    "level": "easy"
-  },
-  {
-    "a": "Island",
-    "b": "Peninsula",
-    "level": "medium"
-  },
-  {
-    "a": "Valley",
-    "b": "Canyon",
-    "level": "easy"
-  },
-  {
     "a": "Park",
     "b": "Playground",
     "level": "medium"
@@ -698,16 +598,6 @@
     "a": "Skyline",
     "b": "Horizon",
     "level": "medium"
-  },
-  {
-    "a": "Vineyard",
-    "b": "Plantation",
-    "level": "medium"
-  },
-  {
-    "a": "Swamp",
-    "b": "Marsh",
-    "level": "easy"
   },
   {
     "a": "Forest",
@@ -895,11 +785,6 @@
     "level": "medium"
   },
   {
-    "a": "Overpass",
-    "b": "Underpass",
-    "level": "easy"
-  },
-  {
     "a": "Dirt Track",
     "b": "Country Road",
     "level": "easy"
@@ -970,11 +855,6 @@
     "level": "medium"
   },
   {
-    "a": "Crane",
-    "b": "Forklift",
-    "level": "medium"
-  },
-  {
     "a": "Motorcycle",
     "b": "Scooter",
     "level": "medium"
@@ -982,16 +862,6 @@
   {
     "a": "Rickshaw",
     "b": "Tuk Tuk",
-    "level": "easy"
-  },
-  {
-    "a": "Carriage",
-    "b": "Wagon",
-    "level": "easy"
-  },
-  {
-    "a": "Tank",
-    "b": "Armoured Car",
     "level": "easy"
   },
   {
@@ -1020,18 +890,8 @@
     "level": "hard"
   },
   {
-    "a": "Tow Truck",
-    "b": "Garbage Truck",
-    "level": "medium"
-  },
-  {
     "a": "Race Car",
     "b": "Rally Car",
-    "level": "easy"
-  },
-  {
-    "a": "Train",
-    "b": "Locomotive",
     "level": "easy"
   },
   {
@@ -1045,11 +905,6 @@
     "level": "easy"
   },
   {
-    "a": "Freight Train",
-    "b": "Cargo Ship",
-    "level": "medium"
-  },
-  {
     "a": "Bullet Train",
     "b": "Steam Train",
     "level": "medium"
@@ -1060,24 +915,9 @@
     "level": "medium"
   },
   {
-    "a": "Subway",
-    "b": "Tram",
-    "level": "medium"
-  },
-  {
     "a": "Sleeper Train",
     "b": "Cruise Cabin",
     "level": "medium"
-  },
-  {
-    "a": "Level Crossing",
-    "b": "Signal Box",
-    "level": "medium"
-  },
-  {
-    "a": "Locomotive",
-    "b": "Cable Car",
-    "level": "hard"
   },
   {
     "a": "Steam Train",
@@ -1090,11 +930,6 @@
     "level": "medium"
   },
   {
-    "a": "Jet",
-    "b": "Airliner",
-    "level": "easy"
-  },
-  {
     "a": "Helicopter",
     "b": "Drone",
     "level": "medium"
@@ -1105,38 +940,13 @@
     "level": "medium"
   },
   {
-    "a": "Hang Glider",
-    "b": "Paraglider",
-    "level": "easy"
-  },
-  {
     "a": "Parachute",
     "b": "Paraglider",
     "level": "easy"
   },
   {
-    "a": "Rocket",
-    "b": "Space Shuttle",
-    "level": "easy"
-  },
-  {
-    "a": "Fighter Jet",
-    "b": "Bomber",
-    "level": "easy"
-  },
-  {
-    "a": "Seaplane",
-    "b": "Biplane",
-    "level": "easy"
-  },
-  {
     "a": "Cockpit",
     "b": "Control Tower",
-    "level": "medium"
-  },
-  {
-    "a": "Runway",
-    "b": "Helipad",
     "level": "medium"
   },
   {
@@ -1150,29 +960,9 @@
     "level": "easy"
   },
   {
-    "a": "Airship",
-    "b": "Fighter Jet",
-    "level": "hard"
-  },
-  {
-    "a": "Drone",
-    "b": "Space Shuttle",
-    "level": "hard"
-  },
-  {
     "a": "Parachute",
     "b": "Life Jacket",
     "level": "hard"
-  },
-  {
-    "a": "Glider",
-    "b": "Satellite",
-    "level": "hard"
-  },
-  {
-    "a": "Ship",
-    "b": "Vessel",
-    "level": "easy"
   },
   {
     "a": "Yacht",
@@ -1182,11 +972,6 @@
   {
     "a": "Ferry",
     "b": "Water Taxi",
-    "level": "easy"
-  },
-  {
-    "a": "Canal Boat",
-    "b": "Rowboat",
     "level": "easy"
   },
   {
@@ -1235,18 +1020,8 @@
     "level": "easy"
   },
   {
-    "a": "Escalator",
-    "b": "Moving Walkway",
-    "level": "easy"
-  },
-  {
     "a": "Skateboard",
     "b": "Wheelchair",
-    "level": "hard"
-  },
-  {
-    "a": "Surfboard",
-    "b": "Moving Walkway",
     "level": "hard"
   },
   {
@@ -1270,11 +1045,6 @@
     "level": "medium"
   },
   {
-    "a": "Backpacking",
-    "b": "Hitchhiking",
-    "level": "medium"
-  },
-  {
     "a": "Honeymoon",
     "b": "Anniversary Trip",
     "level": "easy"
@@ -1283,11 +1053,6 @@
     "a": "Pilgrimage",
     "b": "Retreat",
     "level": "medium"
-  },
-  {
-    "a": "Expedition",
-    "b": "Voyage",
-    "level": "easy"
   },
   {
     "a": "Cruise",
@@ -1312,11 +1077,6 @@
   {
     "a": "School Trip",
     "b": "Family Reunion",
-    "level": "hard"
-  },
-  {
-    "a": "Expedition",
-    "b": "Pilgrimage",
     "level": "hard"
   },
   {
@@ -1370,11 +1130,6 @@
     "level": "medium"
   },
   {
-    "a": "Houseboat",
-    "b": "Log Cabin",
-    "level": "medium"
-  },
-  {
     "a": "Hotel Lobby",
     "b": "Reception Desk",
     "level": "easy"
@@ -1382,11 +1137,6 @@
   {
     "a": "Campsite",
     "b": "Hostel",
-    "level": "hard"
-  },
-  {
-    "a": "Houseboat",
-    "b": "Inn",
     "level": "hard"
   },
   {
@@ -1485,11 +1235,6 @@
     "level": "medium"
   },
   {
-    "a": "Guidebook",
-    "b": "Phrasebook",
-    "level": "medium"
-  },
-  {
     "a": "Souvenir",
     "b": "Postcard",
     "level": "medium"
@@ -1575,11 +1320,6 @@
     "level": "medium"
   },
   {
-    "a": "Observatory",
-    "b": "Planetarium",
-    "level": "medium"
-  },
-  {
     "a": "Ferris Wheel",
     "b": "Roller Coaster",
     "level": "medium"
@@ -1597,11 +1337,6 @@
   {
     "a": "Golf Course",
     "b": "Race Track",
-    "level": "medium"
-  },
-  {
-    "a": "Scaffolding",
-    "b": "Construction Site",
     "level": "medium"
   },
   {
@@ -1630,23 +1365,8 @@
     "level": "medium"
   },
   {
-    "a": "Roadworks",
-    "b": "Traffic Jam",
-    "level": "medium"
-  },
-  {
     "a": "Road Sign",
     "b": "Milestone",
-    "level": "medium"
-  },
-  {
-    "a": "Detour",
-    "b": "Shortcut",
-    "level": "medium"
-  },
-  {
-    "a": "Excavator",
-    "b": "Street Sweeper",
     "level": "medium"
   },
   {
@@ -1655,38 +1375,8 @@
     "level": "medium"
   },
   {
-    "a": "Hatchback",
-    "b": "Convertible",
-    "level": "medium"
-  },
-  {
-    "a": "Hangar",
-    "b": "Airfield",
-    "level": "medium"
-  },
-  {
-    "a": "Propeller",
-    "b": "Jet Engine",
-    "level": "medium"
-  },
-  {
     "a": "Cargo Plane",
     "b": "Air Ambulance",
-    "level": "medium"
-  },
-  {
-    "a": "Hovercraft",
-    "b": "Icebreaker",
-    "level": "medium"
-  },
-  {
-    "a": "Stepping Stones",
-    "b": "Rope Bridge",
-    "level": "medium"
-  },
-  {
-    "a": "Jet Lag",
-    "b": "Layover",
     "level": "medium"
   },
   {
@@ -1720,16 +1410,6 @@
     "level": "medium"
   },
   {
-    "a": "Weather Station",
-    "b": "Research Base",
-    "level": "medium"
-  },
-  {
-    "a": "Cloakroom",
-    "b": "Locker Room",
-    "level": "medium"
-  },
-  {
     "a": "Steering Wheel",
     "b": "Handlebar",
     "level": "medium"
@@ -1738,11 +1418,6 @@
     "a": "Campfire",
     "b": "Barbecue Pit",
     "level": "medium"
-  },
-  {
-    "a": "Roof",
-    "b": "Foundation",
-    "level": "hard"
   },
   {
     "a": "Window",
@@ -1755,28 +1430,8 @@
     "level": "hard"
   },
   {
-    "a": "Patio",
-    "b": "Utility Room",
-    "level": "hard"
-  },
-  {
-    "a": "Sunroom",
-    "b": "Boiler Room",
-    "level": "hard"
-  },
-  {
-    "a": "Terrace",
-    "b": "Cellar",
-    "level": "hard"
-  },
-  {
     "a": "Wind Turbine",
     "b": "Ferris Wheel",
-    "level": "hard"
-  },
-  {
-    "a": "Scaffolding",
-    "b": "Ruins",
     "level": "hard"
   },
   {
@@ -1790,16 +1445,6 @@
     "level": "hard"
   },
   {
-    "a": "Oil Rig",
-    "b": "Solar Farm",
-    "level": "hard"
-  },
-  {
-    "a": "Bungalow",
-    "b": "Watchtower",
-    "level": "hard"
-  },
-  {
     "a": "Tower Block",
     "b": "Cottage",
     "level": "hard"
@@ -1807,16 +1452,6 @@
   {
     "a": "Mosque",
     "b": "Market",
-    "level": "hard"
-  },
-  {
-    "a": "Monastery",
-    "b": "Boarding School",
-    "level": "hard"
-  },
-  {
-    "a": "Ballroom",
-    "b": "Gymnasium",
     "level": "hard"
   },
   {
@@ -1845,23 +1480,8 @@
     "level": "hard"
   },
   {
-    "a": "Locker Room",
-    "b": "Boiler Room",
-    "level": "hard"
-  },
-  {
     "a": "Control Room",
     "b": "Waiting Room",
-    "level": "hard"
-  },
-  {
-    "a": "Reception Desk",
-    "b": "Loading Bay",
-    "level": "hard"
-  },
-  {
-    "a": "Weather Station",
-    "b": "Border Post",
     "level": "hard"
   },
   {
@@ -1880,11 +1500,6 @@
     "level": "hard"
   },
   {
-    "a": "Speed Camera",
-    "b": "Guardrail",
-    "level": "hard"
-  },
-  {
     "a": "Bike Lane",
     "b": "Highway",
     "level": "hard"
@@ -1895,11 +1510,6 @@
     "level": "hard"
   },
   {
-    "a": "Manhole",
-    "b": "Fire Hydrant",
-    "level": "hard"
-  },
-  {
     "a": "Bench",
     "b": "Bus Shelter",
     "level": "hard"
@@ -1907,11 +1517,6 @@
   {
     "a": "Postbox",
     "b": "Phone Booth",
-    "level": "hard"
-  },
-  {
-    "a": "Convertible",
-    "b": "Monster Truck",
     "level": "hard"
   },
   {
@@ -1940,38 +1545,8 @@
     "level": "hard"
   },
   {
-    "a": "Rail Yard",
-    "b": "Dining Car",
-    "level": "hard"
-  },
-  {
-    "a": "Cargo Hold",
-    "b": "Passenger Cabin",
-    "level": "hard"
-  },
-  {
-    "a": "Aircraft Carrier",
-    "b": "Rowboat",
-    "level": "hard"
-  },
-  {
     "a": "Tunnel",
     "b": "Canal",
-    "level": "hard"
-  },
-  {
-    "a": "Sail",
-    "b": "Oar",
-    "level": "hard"
-  },
-  {
-    "a": "Delay",
-    "b": "Detour",
-    "level": "hard"
-  },
-  {
-    "a": "Minibar",
-    "b": "Bunk Bed",
     "level": "hard"
   },
   {

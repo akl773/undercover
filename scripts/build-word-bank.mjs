@@ -72,7 +72,6 @@ const SEED = [
   ["Candle", "Lantern", "easy", O],
   ["Piano", "Violin", "medium", O],
   ["Sushi", "Noodle Bowl", "medium", F],
-  ["Island", "Peninsula", "easy", N],
   ["Mirror", "Window", "hard", O],
   ["Cactus", "Rose", "hard", N],
   ["Honey", "Syrup", "easy", F],
@@ -92,7 +91,6 @@ const SEED = [
   ["Helmet", "Hat", "medium", O],
   ["Envelope", "Package", "medium", O],
   ["Lighthouse", "Tower", "medium", P],
-  ["Puff Pastry", "Donut", "medium", F],
   ["Spy", "Detective", "easy", C],
   ["Spaceship", "Rocket", "easy", P],
   ["Thunder", "Lightning", "easy", N],
@@ -105,7 +103,6 @@ const SEED = [
   ["Tomato", "Potato", "medium", F],
   ["Bridge", "Tunnel", "medium", P],
   ["Keyboard", "Mouse", "medium", O],
-  ["Desert Water", "Spring", "hard", N],
   ["Medal", "Trophy", "easy", O],
   ["Curtain", "Blind", "easy", O],
 ];

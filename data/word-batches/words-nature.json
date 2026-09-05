@@ -15,11 +15,6 @@
     "level": "medium"
   },
   {
-    "a": "Moss",
-    "b": "Algae",
-    "level": "easy"
-  },
-  {
     "a": "Squirrel",
     "b": "Crow",
     "level": "hard"
@@ -50,11 +45,6 @@
     "level": "medium"
   },
   {
-    "a": "Swamp",
-    "b": "Rainforest",
-    "level": "medium"
-  },
-  {
     "a": "Fog",
     "b": "Mist",
     "level": "easy"
@@ -72,16 +62,6 @@
   {
     "a": "Storm",
     "b": "Hurricane",
-    "level": "medium"
-  },
-  {
-    "a": "Island",
-    "b": "Peninsula",
-    "level": "medium"
-  },
-  {
-    "a": "Sapphire",
-    "b": "Emerald",
     "level": "medium"
   },
   {
@@ -120,11 +100,6 @@
     "level": "medium"
   },
   {
-    "a": "Pebble",
-    "b": "Stone",
-    "level": "easy"
-  },
-  {
     "a": "Puppy",
     "b": "Kitten",
     "level": "medium"
@@ -138,16 +113,6 @@
     "a": "Hive",
     "b": "Anthill",
     "level": "medium"
-  },
-  {
-    "a": "Tusk",
-    "b": "Fang",
-    "level": "medium"
-  },
-  {
-    "a": "Ash",
-    "b": "Soot",
-    "level": "easy"
   },
   {
     "a": "Rat",
@@ -175,49 +140,14 @@
     "level": "medium"
   },
   {
-    "a": "Eagle",
-    "b": "Hawk",
-    "level": "easy"
-  },
-  {
     "a": "Lake",
     "b": "Pond",
     "level": "easy"
   },
   {
-    "a": "Bud",
-    "b": "Sprout",
-    "level": "medium"
-  },
-  {
-    "a": "Rabbit",
-    "b": "Hare",
-    "level": "easy"
-  },
-  {
-    "a": "Sea Claw",
-    "b": "Shrimp",
-    "level": "medium"
-  },
-  {
     "a": "Puddle",
     "b": "Pond",
     "level": "medium"
-  },
-  {
-    "a": "Chimpanzee",
-    "b": "Orangutan",
-    "level": "easy"
-  },
-  {
-    "a": "Buffalo",
-    "b": "Yak",
-    "level": "medium"
-  },
-  {
-    "a": "Raven",
-    "b": "Crow",
-    "level": "easy"
   },
   {
     "a": "Snake",
@@ -232,16 +162,6 @@
   {
     "a": "Chirp",
     "b": "Buzz",
-    "level": "hard"
-  },
-  {
-    "a": "Foam",
-    "b": "Bubble",
-    "level": "medium"
-  },
-  {
-    "a": "Small Stream",
-    "b": "Hot Spring",
     "level": "hard"
   },
   {
@@ -270,49 +190,9 @@
     "level": "hard"
   },
   {
-    "a": "Deer",
-    "b": "Antelope",
-    "level": "easy"
-  },
-  {
     "a": "Forest",
     "b": "Jungle",
     "level": "easy"
-  },
-  {
-    "a": "Bee",
-    "b": "Wasp",
-    "level": "easy"
-  },
-  {
-    "a": "Root",
-    "b": "Stem",
-    "level": "medium"
-  },
-  {
-    "a": "Cow",
-    "b": "Ox",
-    "level": "easy"
-  },
-  {
-    "a": "Dinosaur",
-    "b": "Mammoth",
-    "level": "medium"
-  },
-  {
-    "a": "Monkey",
-    "b": "Baboon",
-    "level": "easy"
-  },
-  {
-    "a": "Ant",
-    "b": "Termite",
-    "level": "easy"
-  },
-  {
-    "a": "Bay",
-    "b": "Peninsula",
-    "level": "hard"
   },
   {
     "a": "Woods",
@@ -330,18 +210,8 @@
     "level": "hard"
   },
   {
-    "a": "Rain",
-    "b": "Drizzle",
-    "level": "easy"
-  },
-  {
     "a": "Ruby",
     "b": "Emerald",
-    "level": "medium"
-  },
-  {
-    "a": "Driftwood",
-    "b": "Seashell",
     "level": "medium"
   },
   {
@@ -375,23 +245,8 @@
     "level": "easy"
   },
   {
-    "a": "Wild Dog",
-    "b": "Jackal",
-    "level": "easy"
-  },
-  {
-    "a": "Wing",
-    "b": "Fin",
-    "level": "hard"
-  },
-  {
     "a": "Mountain Top",
     "b": "Summit",
-    "level": "easy"
-  },
-  {
-    "a": "Frog",
-    "b": "Toad",
     "level": "easy"
   },
   {
@@ -405,19 +260,9 @@
     "level": "easy"
   },
   {
-    "a": "Burrow",
-    "b": "Den",
-    "level": "easy"
-  },
-  {
     "a": "Iron",
     "b": "Stone",
     "level": "hard"
-  },
-  {
-    "a": "Bonsai",
-    "b": "Sapling",
-    "level": "medium"
   },
   {
     "a": "Thunder",
@@ -445,21 +290,6 @@
     "level": "hard"
   },
   {
-    "a": "Vine",
-    "b": "Root",
-    "level": "hard"
-  },
-  {
-    "a": "Jungle",
-    "b": "Savanna",
-    "level": "medium"
-  },
-  {
-    "a": "Hedge",
-    "b": "Bush",
-    "level": "easy"
-  },
-  {
     "a": "Shore",
     "b": "Coast",
     "level": "easy"
@@ -480,21 +310,6 @@
     "level": "easy"
   },
   {
-    "a": "Fin",
-    "b": "Tail",
-    "level": "medium"
-  },
-  {
-    "a": "Bush",
-    "b": "Shrub",
-    "level": "easy"
-  },
-  {
-    "a": "Reef",
-    "b": "Lagoon",
-    "level": "medium"
-  },
-  {
     "a": "Wolf",
     "b": "Dog",
     "level": "medium"
@@ -505,38 +320,8 @@
     "level": "hard"
   },
   {
-    "a": "Ice",
-    "b": "Frost",
-    "level": "easy"
-  },
-  {
-    "a": "Bamboo",
-    "b": "Reed",
-    "level": "medium"
-  },
-  {
     "a": "Hill",
     "b": "Mountain",
-    "level": "easy"
-  },
-  {
-    "a": "Tide",
-    "b": "Current",
-    "level": "medium"
-  },
-  {
-    "a": "Seagull",
-    "b": "Pelican",
-    "level": "medium"
-  },
-  {
-    "a": "Cobra",
-    "b": "Viper",
-    "level": "easy"
-  },
-  {
-    "a": "Alpaca",
-    "b": "Llama",
     "level": "easy"
   },
   {
@@ -572,11 +357,6 @@
   {
     "a": "Beetle",
     "b": "Cockroach",
-    "level": "easy"
-  },
-  {
-    "a": "Wasp",
-    "b": "Hornet",
     "level": "easy"
   },
   {
@@ -620,16 +400,6 @@
     "level": "hard"
   },
   {
-    "a": "Mule",
-    "b": "Camel",
-    "level": "hard"
-  },
-  {
-    "a": "Waterfall",
-    "b": "Rapids",
-    "level": "medium"
-  },
-  {
     "a": "Rooster",
     "b": "Peacock",
     "level": "medium"
@@ -650,24 +420,9 @@
     "level": "hard"
   },
   {
-    "a": "Whisker",
-    "b": "Antenna",
-    "level": "hard"
-  },
-  {
-    "a": "Black Hole",
-    "b": "Supernova",
-    "level": "medium"
-  },
-  {
     "a": "Jasmine",
     "b": "Hibiscus",
     "level": "medium"
-  },
-  {
-    "a": "Puppy",
-    "b": "Calf",
-    "level": "hard"
   },
   {
     "a": "Space",
@@ -680,23 +435,8 @@
     "level": "easy"
   },
   {
-    "a": "Bay",
-    "b": "Gulf",
-    "level": "easy"
-  },
-  {
     "a": "Twig",
     "b": "Branch",
-    "level": "easy"
-  },
-  {
-    "a": "Hog",
-    "b": "Boar",
-    "level": "easy"
-  },
-  {
-    "a": "Slug",
-    "b": "Snail",
     "level": "easy"
   },
   {
@@ -710,11 +450,6 @@
     "level": "easy"
   },
   {
-    "a": "Web",
-    "b": "Cocoon",
-    "level": "hard"
-  },
-  {
     "a": "Cat",
     "b": "Dog",
     "level": "medium"
@@ -722,21 +457,6 @@
   {
     "a": "Saturn",
     "b": "Neptune",
-    "level": "medium"
-  },
-  {
-    "a": "Baboon",
-    "b": "Orangutan",
-    "level": "medium"
-  },
-  {
-    "a": "Killer Whale",
-    "b": "Dolphin",
-    "level": "medium"
-  },
-  {
-    "a": "Earthquake",
-    "b": "Landslide",
     "level": "medium"
   },
   {
@@ -758,11 +478,6 @@
     "a": "Constellation",
     "b": "Galaxy",
     "level": "medium"
-  },
-  {
-    "a": "Donkey",
-    "b": "Mule",
-    "level": "easy"
   },
   {
     "a": "Iron",
@@ -790,11 +505,6 @@
     "level": "medium"
   },
   {
-    "a": "Valley",
-    "b": "Canyon",
-    "level": "easy"
-  },
-  {
     "a": "Mountain Top",
     "b": "Cave",
     "level": "hard"
@@ -820,19 +530,9 @@
     "level": "easy"
   },
   {
-    "a": "Tadpole",
-    "b": "Caterpillar",
-    "level": "hard"
-  },
-  {
     "a": "Bat",
     "b": "Owl",
     "level": "hard"
-  },
-  {
-    "a": "Falcon",
-    "b": "Hawk",
-    "level": "easy"
   },
   {
     "a": "Meteor",
@@ -848,21 +548,6 @@
     "a": "Fox",
     "b": "Owl",
     "level": "hard"
-  },
-  {
-    "a": "Universe",
-    "b": "Cosmos",
-    "level": "easy"
-  },
-  {
-    "a": "Ivory",
-    "b": "Bone",
-    "level": "easy"
-  },
-  {
-    "a": "Slug",
-    "b": "Leech",
-    "level": "medium"
   },
   {
     "a": "Cactus",
@@ -890,29 +575,9 @@
     "level": "easy"
   },
   {
-    "a": "Komodo Dragon",
-    "b": "Crocodile",
-    "level": "medium"
-  },
-  {
-    "a": "Jaguar",
-    "b": "Panther",
-    "level": "easy"
-  },
-  {
     "a": "Shrimp",
     "b": "Prawn",
     "level": "easy"
-  },
-  {
-    "a": "Sea",
-    "b": "Lagoon",
-    "level": "medium"
-  },
-  {
-    "a": "Cave",
-    "b": "Burrow",
-    "level": "hard"
   },
   {
     "a": "Slope",
@@ -920,24 +585,9 @@
     "level": "hard"
   },
   {
-    "a": "Duckling",
-    "b": "Tadpole",
-    "level": "hard"
-  },
-  {
     "a": "Bear",
     "b": "Gorilla",
     "level": "hard"
-  },
-  {
-    "a": "Tick",
-    "b": "Leech",
-    "level": "medium"
-  },
-  {
-    "a": "Fern",
-    "b": "Moss",
-    "level": "medium"
   },
   {
     "a": "Comet",
@@ -955,28 +605,13 @@
     "level": "medium"
   },
   {
-    "a": "Tail",
-    "b": "Mane",
-    "level": "medium"
-  },
-  {
     "a": "Constellation",
     "b": "Milky Way",
     "level": "medium"
   },
   {
-    "a": "Tide",
-    "b": "Moonlight",
-    "level": "hard"
-  },
-  {
     "a": "Feather",
     "b": "Fur",
-    "level": "medium"
-  },
-  {
-    "a": "Hoof",
-    "b": "Paw",
     "level": "medium"
   },
   {
@@ -987,11 +622,6 @@
   {
     "a": "Duck",
     "b": "Goose",
-    "level": "easy"
-  },
-  {
-    "a": "Swamp",
-    "b": "Marsh",
     "level": "easy"
   },
   {
@@ -1010,16 +640,6 @@
     "level": "easy"
   },
   {
-    "a": "Locust",
-    "b": "Grasshopper",
-    "level": "easy"
-  },
-  {
-    "a": "Lava",
-    "b": "Honey",
-    "level": "hard"
-  },
-  {
     "a": "Alligator",
     "b": "Python",
     "level": "hard"
@@ -1030,33 +650,13 @@
     "level": "hard"
   },
   {
-    "a": "Strong Wind",
-    "b": "Drizzle",
-    "level": "hard"
-  },
-  {
-    "a": "Hornet",
-    "b": "Piranha",
-    "level": "hard"
-  },
-  {
     "a": "Mercury",
     "b": "Venus",
     "level": "easy"
   },
   {
-    "a": "Black Hole",
-    "b": "Whirlpool",
-    "level": "hard"
-  },
-  {
     "a": "Zebra",
     "b": "Donkey",
-    "level": "medium"
-  },
-  {
-    "a": "Whirlpool",
-    "b": "Rapids",
     "level": "medium"
   },
   {
@@ -1075,11 +675,6 @@
     "level": "medium"
   },
   {
-    "a": "Sloth",
-    "b": "Cheetah",
-    "level": "hard"
-  },
-  {
     "a": "Mushroom",
     "b": "Algae",
     "level": "hard"
@@ -1088,16 +683,6 @@
     "a": "Snow",
     "b": "Sand",
     "level": "hard"
-  },
-  {
-    "a": "Bumblebee",
-    "b": "Dragonfly",
-    "level": "medium"
-  },
-  {
-    "a": "Honeybee",
-    "b": "Bumblebee",
-    "level": "easy"
   },
   {
     "a": "Caterpillar",
@@ -1113,16 +698,6 @@
     "a": "Deer",
     "b": "Goat",
     "level": "medium"
-  },
-  {
-    "a": "Weed",
-    "b": "Grass",
-    "level": "medium"
-  },
-  {
-    "a": "Migration",
-    "b": "Hibernation",
-    "level": "hard"
   },
   {
     "a": "Diamond",
@@ -1145,11 +720,6 @@
     "level": "medium"
   },
   {
-    "a": "Swarm",
-    "b": "Pack",
-    "level": "medium"
-  },
-  {
     "a": "Slope",
     "b": "Plain",
     "level": "hard"
@@ -1163,11 +733,6 @@
     "a": "Bamboo",
     "b": "Palm Tree",
     "level": "hard"
-  },
-  {
-    "a": "Flea",
-    "b": "Tick",
-    "level": "easy"
   },
   {
     "a": "Berry",
@@ -1195,24 +760,9 @@
     "level": "medium"
   },
   {
-    "a": "Yak",
-    "b": "Reindeer",
-    "level": "medium"
-  },
-  {
-    "a": "Landslide",
-    "b": "Mudslide",
-    "level": "easy"
-  },
-  {
     "a": "Nest",
     "b": "Hive",
     "level": "hard"
-  },
-  {
-    "a": "Weed",
-    "b": "Wildflower",
-    "level": "medium"
   },
   {
     "a": "Coral",
@@ -1232,11 +782,6 @@
   {
     "a": "Tornado",
     "b": "Cyclone",
-    "level": "easy"
-  },
-  {
-    "a": "Boulder",
-    "b": "Rock",
     "level": "easy"
   },
   {
@@ -1275,39 +820,14 @@
     "level": "easy"
   },
   {
-    "a": "Herd",
-    "b": "Flock",
-    "level": "medium"
-  },
-  {
     "a": "Lightning",
     "b": "Earthquake",
-    "level": "hard"
-  },
-  {
-    "a": "Mole",
-    "b": "Worm",
     "level": "hard"
   },
   {
     "a": "Egg",
     "b": "Seed",
     "level": "hard"
-  },
-  {
-    "a": "Iceberg",
-    "b": "Boulder",
-    "level": "hard"
-  },
-  {
-    "a": "Beak",
-    "b": "Snout",
-    "level": "medium"
-  },
-  {
-    "a": "Eclipse",
-    "b": "Aurora",
-    "level": "medium"
   },
   {
     "a": "Sea Shell",
@@ -1320,18 +840,8 @@
     "level": "hard"
   },
   {
-    "a": "Pig",
-    "b": "Hog",
-    "level": "easy"
-  },
-  {
     "a": "Jellyfish",
     "b": "Squid",
-    "level": "medium"
-  },
-  {
-    "a": "Rainbow",
-    "b": "Aurora",
     "level": "medium"
   },
   {
@@ -1340,29 +850,9 @@
     "level": "medium"
   },
   {
-    "a": "Icicle",
-    "b": "Snowflake",
-    "level": "hard"
-  },
-  {
     "a": "Cotton",
     "b": "Silk",
     "level": "hard"
-  },
-  {
-    "a": "Creek",
-    "b": "Small Stream",
-    "level": "easy"
-  },
-  {
-    "a": "Stream",
-    "b": "Creek",
-    "level": "easy"
-  },
-  {
-    "a": "Tusk",
-    "b": "Horn",
-    "level": "medium"
   },
   {
     "a": "Horse",
@@ -1380,11 +870,6 @@
     "level": "medium"
   },
   {
-    "a": "Trunk",
-    "b": "Stem",
-    "level": "easy"
-  },
-  {
     "a": "Rain",
     "b": "Snow",
     "level": "medium"
@@ -1400,24 +885,9 @@
     "level": "hard"
   },
   {
-    "a": "Sapling",
-    "b": "Seedling",
-    "level": "easy"
-  },
-  {
-    "a": "Seed",
-    "b": "Sprout",
-    "level": "easy"
-  },
-  {
     "a": "Cat",
     "b": "Tiger",
     "level": "hard"
-  },
-  {
-    "a": "Flamingo",
-    "b": "Stork",
-    "level": "medium"
   },
   {
     "a": "Roar",
@@ -1433,11 +903,6 @@
     "a": "Bear",
     "b": "Shark",
     "level": "hard"
-  },
-  {
-    "a": "Dusk",
-    "b": "Sunset",
-    "level": "easy"
   },
   {
     "a": "Giraffe",
@@ -1458,10 +923,5 @@
     "a": "Pearl",
     "b": "Raindrop",
     "level": "hard"
-  },
-  {
-    "a": "Desert",
-    "b": "Savanna",
-    "level": "medium"
   }
 ]
