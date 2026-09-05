@@ -15,9 +15,10 @@ export type GamePhase =
 export type WinnerSide = "civilians" | "impostors" | "mr_white" | null;
 
 /**
- * How hard the round is for the Undercover, based on how close the two words
- * are. "easy" = near-twin words (easy to blend in), "hard" = loosely related
- * words (exposed fast).
+ * How close the two secret words are. Internal keys are kept for saved-setup
+ * compatibility; the UI shows them as Close / Related / Distant.
+ * "easy" = near-twin words (Undercover blends in, hard for civilians),
+ * "hard" = loosely related words (Undercover exposed fast, easy for civilians).
  */
 export type WordLevel = "easy" | "medium" | "hard";
 

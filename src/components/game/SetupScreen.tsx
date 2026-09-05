@@ -19,18 +19,18 @@ const DIFFICULTIES: {
   },
   {
     value: "easy",
-    label: "Easy",
-    hint: "Near-twin words. The Undercover blends in easily.",
+    label: "Close",
+    hint: "Near-twin words. Hard for civilians to spot the Undercover.",
   },
   {
     value: "medium",
-    label: "Medium",
+    label: "Related",
     hint: "Clearly related words. A fair fight for everyone.",
   },
   {
     value: "hard",
-    label: "Hard",
-    hint: "Loosely related words. The Undercover is exposed fast.",
+    label: "Distant",
+    hint: "Loosely related words. Easy for civilians, the Undercover is exposed fast.",
   },
 ];
 
@@ -222,10 +222,10 @@ export function SetupScreen() {
       <Card className="space-y-3">
         <div>
           <p className="font-semibold text-[var(--paper)]">
-            Undercover difficulty
+            Word closeness
           </p>
           <p className="text-xs text-[var(--muted)]">
-            How close the two secret words are
+            How similar the two secret words are
           </p>
         </div>
         <div className="grid grid-cols-4 gap-2">

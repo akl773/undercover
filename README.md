@@ -31,12 +31,12 @@ word bank keeps rounds fresh.
 - **Three roles**: Civilians (shared word A), Undercover (related word B),
   optional Mr. White (no word; category hint; solo-win guess if eliminated)
 - **3–12 players** with classic-style default role mixes and manual overrides
-- **3,000+ English word pairs** in easy / medium / hard tiers (or mixed)
+- **2,000+ everyday English word pairs** in close / related / distant tiers (or mixed)
 - **Pass-and-reveal flow** so only the current player sees their secret
 - **Discuss + eliminate loop** with win checks after each elimination
 - **Speak-order bias**: first speaker is a civilian when possible; Undercover
   and Mr. White lean later so they hear more clues first
-- **Saved setup** (roster, Mr. White toggle, difficulty) in `localStorage`
+- **Saved setup** (roster, Mr. White toggle, word closeness) in `localStorage`
 - **Installable PWA** with offline shell for phone play
 
 ## Tech Stack
@@ -132,7 +132,7 @@ npm run deploy
 Typical table flow:
 
 1. **Setup** — enter 3–12 names, set role counts (or accept defaults), choose
-   word difficulty, optionally disable Mr. White.
+   word closeness, optionally disable Mr. White.
 2. **Deal** — pass the phone; each player taps to reveal, then hands off.
    Civilians and Undercovers only see a word (same UI). Mr. White is told
    their role and a category hint, not a word.
@@ -159,14 +159,16 @@ Rules match the official Undercover (Yanstar) style used in the engine:
 - **Impostors** (Undercover + Mr. White): only 1 civilian left (or none)
 - **Mr. White alone**: correct civilian-word guess when eliminated
 
-### Word difficulty
+### Word closeness
 
 | Setting | Effect |
 |---------|--------|
-| **Easy** | Near-twin pairs — Undercover blends in |
-| **Medium** | Clearly related pairs |
-| **Hard** | Loosely related pairs — Undercover is easier to spot |
+| **Close** | Near-twin pairs. Undercover blends in, hard for civilians |
+| **Related** | Clearly related pairs. A fair fight |
+| **Distant** | Loosely related pairs. Undercover is spotted fast, easy for civilians |
 | **Mixed** | Draw from all tiers |
+
+Internally these map to the `easy` / `medium` / `hard` levels in the word bank.
 
 Default role mix (with Mr. White enabled): Mr. White from 5 players; second
 Undercover from 7. See `src/lib/game/roles.ts`.
