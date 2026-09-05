@@ -41,12 +41,12 @@ export function HowToPlayScreen() {
           <h2 className="mb-2 font-semibold text-[var(--paper)]">Turn flow</h2>
           <ol className="list-decimal space-y-2 pl-4">
             <li>
-              Pass the phone: most players only see a word; Mr. White sees their
-              role.
+              Pass the phone around: tap your own name to see your secret, hide
+              it, and hand the phone to whoever is next to you.
             </li>
             <li>
               Speaking round: each living player gives a short clue (never the
-              word). Civilians tend to open; Undercover and Mr. White lean late.
+              word). Order is random; Mr. White never opens the round.
             </li>
             <li>
               When the group agrees, open elimination and tap who goes out.

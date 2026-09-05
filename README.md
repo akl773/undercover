@@ -32,10 +32,11 @@ word bank keeps rounds fresh.
   optional Mr. White (no word; category hint; solo-win guess if eliminated)
 - **3–12 players** with classic-style default role mixes and manual overrides
 - **2,000+ everyday English word pairs** in close / related / distant tiers (or mixed)
-- **Pass-and-reveal flow** so only the current player sees their secret
+- **Tap-your-name reveal**: pass the phone in any order, each player taps
+  their own card to see their secret
 - **Discuss + eliminate loop** with win checks after each elimination
-- **Speak-order bias**: first speaker is a civilian when possible; Undercover
-  and Mr. White lean later so they hear more clues first
+- **Fair speak order**: random each round, with the official rule that
+  Mr. White never opens
 - **Saved setup** (roster, Mr. White toggle, word closeness) in `localStorage`
 - **Installable PWA** with offline shell for phone play
 
@@ -133,7 +134,8 @@ Typical table flow:
 
 1. **Setup** — enter 3–12 names, set role counts (or accept defaults), choose
    word closeness, optionally disable Mr. White.
-2. **Deal** — pass the phone; each player taps to reveal, then hands off.
+2. **Deal** — pass the phone around the table in any order. Each player taps
+   their own name card, reads their secret, hides it and hands the phone on.
    Civilians and Undercovers only see a word (same UI). Mr. White is told
    their role and a category hint, not a word.
 3. **Discuss** — follow the on-screen speak order; each living player gives a

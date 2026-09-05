@@ -62,12 +62,12 @@ export interface GameState {
   setupNames: string[];
   roleConfig: RoleConfig;
   wordPair: WordPair | null;
-  /** Index into alive deal order during pass/reveal */
-  revealIndex: number;
-  /** Player ids in shuffled deal order for secret reveal */
-  dealOrder: string[];
+  /** Player ids that have already seen their secret this deal */
+  revealedIds: string[];
+  /** Player currently viewing their secret (reveal phase) */
+  revealingId: string | null;
   round: number;
-  /** Speak order (player ids); Undercover / Mr. White biased toward the end */
+  /** Speak order (player ids); random, Mr. White never first */
   speakOrder: string[];
   /** Index into speakOrder for current speaker */
   speakIndex: number;

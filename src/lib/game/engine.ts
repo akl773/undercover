@@ -101,46 +101,21 @@ export function alivePlayers(players: Player[]): Player[] {
 }
 
 /**
- * Speak order for living players.
- * Undercover and Mr. White are biased toward the end so they hear more
- * civilian clues before speaking. First speaker is always a civilian when
- * any remain. Placement is still shuffled within that bias (not fixed seats).
+ * Speak order for living players: a uniform shuffle with one rule from the
+ * official game — Mr. White never opens the round, since they have heard no
+ * clues yet. No other role bias, so the order leaks nothing about
+ * civilians or Undercovers.
  */
 export function buildSpeakOrder(players: Player[]): string[] {
   const alive = alivePlayers(players);
-  if (alive.length === 0) return [];
-  if (alive.length === 1) return [alive[0]!.id];
+  if (alive.length <= 1) return alive.map((p) => p.id);
 
-  const civilians = shuffle(alive.filter((p) => p.role === "civilian"));
-  const specials = shuffle(
-    alive.filter((p) => p.role === "undercover" || p.role === "mr_white"),
-  );
-
-  if (civilians.length === 0) {
-    return specials.map((p) => p.id);
+  const order = shuffle(alive);
+  if (order[0]!.role === "mr_white") {
+    const swap = order.findIndex((p) => p.role !== "mr_white");
+    if (swap > 0) [order[0], order[swap]] = [order[swap]!, order[0]!];
   }
-  if (specials.length === 0) {
-    return civilians.map((p) => p.id);
-  }
-
-  // Open with a civilian whenever possible.
-  const first = civilians[0]!;
-  const restCivilians = civilians.slice(1);
-
-  // Weighted merge: civilians lean early, specials lean late, with overlap
-  // so order stays somewhat unpredictable.
-  const rest = [...restCivilians, ...specials]
-    .map((p) => {
-      const isSpecial = p.role !== "civilian";
-      const key = isSpecial
-        ? 0.55 + Math.random() // [0.55, 1.55) — mostly back half
-        : Math.random() * 0.9; // [0, 0.9) — mostly front/mid
-      return { id: p.id, key };
-    })
-    .sort((a, b) => a.key - b.key)
-    .map((x) => x.id);
-
-  return [first.id, ...rest];
+  return order.map((p) => p.id);
 }
 
 export function countAliveByRole(players: Player[]): {

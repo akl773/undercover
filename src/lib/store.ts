@@ -65,8 +65,8 @@ const initialState: GameState = {
   setupNames: [...DEFAULT_PLAYER_NAMES],
   roleConfig: defaultRoleConfig(5),
   wordPair: null,
-  revealIndex: 0,
-  dealOrder: [],
+  revealedIds: [],
+  revealingId: null,
   round: 1,
   speakOrder: [],
   speakIndex: 0,
@@ -90,7 +90,7 @@ interface GameActions {
   setWordDifficulty: (difficulty: WordDifficulty) => void;
   setRoleConfig: (config: RoleConfig) => void;
   startGame: (names: string[]) => { ok: true } | { ok: false; error: string };
-  confirmPass: () => void;
+  openReveal: (playerId: string) => void;
   hideReveal: () => void;
   beginDiscuss: () => void;
   nextSpeaker: () => void;
@@ -101,15 +101,6 @@ interface GameActions {
   submitMrWhiteGuess: (guess: string) => void;
   continueAfterElimination: () => void;
   playAgainSamePlayers: () => void;
-}
-
-function shuffleIds(players: Player[]): string[] {
-  const ids = players.map((p) => p.id);
-  for (let i = ids.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [ids[i], ids[j]] = [ids[j]!, ids[i]!];
-  }
-  return ids;
 }
 
 function enterDiscuss(players: Player[], extra: Partial<GameState> = {}) {
@@ -226,7 +217,6 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
 
     const wordPair = pickRandomWordPair(wordDifficulty, get().wordPair);
     const players = dealRoles(cleaned, roleConfig, wordPair, previousRoles);
-    const dealOrder = shuffleIds(players);
     const nextLastRoles = rolesByPlayerName(players);
 
     saveSetup({
@@ -242,8 +232,8 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
       players,
       roleConfig,
       wordPair,
-      revealIndex: 0,
-      dealOrder,
+      revealedIds: [],
+      revealingId: null,
       round: 1,
       speakOrder: [],
       speakIndex: 0,
@@ -257,15 +247,23 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
     return { ok: true };
   },
 
-  confirmPass: () => set({ phase: "reveal" }),
+  openReveal: (playerId) => {
+    const { players, revealedIds } = get();
+    if (revealedIds.includes(playerId)) return;
+    if (!players.some((p) => p.id === playerId)) return;
+    set({ phase: "reveal", revealingId: playerId });
+  },
 
   hideReveal: () => {
-    const { revealIndex, dealOrder, players } = get();
-    const next = revealIndex + 1;
-    if (next >= dealOrder.length) {
-      set({ ...enterDiscuss(players), revealIndex: next });
+    const { revealingId, revealedIds, players } = get();
+    if (!revealingId) return;
+    const revealed = revealedIds.includes(revealingId)
+      ? revealedIds
+      : [...revealedIds, revealingId];
+    if (revealed.length >= players.length) {
+      set({ ...enterDiscuss(players), revealedIds: revealed, revealingId: null });
     } else {
-      set({ phase: "pass", revealIndex: next });
+      set({ phase: "pass", revealedIds: revealed, revealingId: null });
     }
   },
 
@@ -398,7 +396,7 @@ export const useGameStore = create<GameState & GameActions>((set, get) => ({
 }));
 
 export function selectCurrentRevealPlayer(state: GameState): Player | null {
-  const id = state.dealOrder[state.revealIndex];
+  const id = state.revealingId;
   if (!id) return null;
   return state.players.find((p) => p.id === id) ?? null;
 }

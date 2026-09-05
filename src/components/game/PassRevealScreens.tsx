@@ -3,43 +3,76 @@
 import { Button } from "@/components/ui/Button";
 import { BrandMark, Card, PhaseLabel, Screen } from "@/components/ui/Screen";
 import { roleLabel } from "@/lib/game/roles";
+import { playSfx } from "@/lib/sfx";
 import {
   selectCurrentRevealPlayer,
   useGameStore,
 } from "@/lib/store";
 
 export function PassScreen() {
-  const state = useGameStore();
-  const player = selectCurrentRevealPlayer(state);
-  const confirmPass = useGameStore((s) => s.confirmPass);
-  const idx = state.revealIndex;
-  const total = state.dealOrder.length;
+  const players = useGameStore((s) => s.players);
+  const revealedIds = useGameStore((s) => s.revealedIds);
+  const openReveal = useGameStore((s) => s.openReveal);
 
-  if (!player) return null;
+  const revealed = new Set(revealedIds);
+  const waiting = players.filter((p) => !revealed.has(p.id));
+  const done = revealedIds
+    .map((id) => players.find((p) => p.id === id))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
-    <Screen className="justify-between gap-8">
-      <BrandMark small />
-      <div className="flex flex-1 flex-col items-center justify-center gap-6 text-center">
-        <PhaseLabel>
-          Secret {idx + 1} of {total}
-        </PhaseLabel>
-        <div className="space-y-3">
-          <p className="text-sm uppercase tracking-[0.2em] text-[var(--muted)]">
-            Pass the phone to
-          </p>
-          <h1 className="font-[family-name:var(--font-display)] text-5xl text-[var(--paper)]">
-            {player.name}
-          </h1>
-        </div>
-        <p className="max-w-xs text-sm text-[var(--muted)]">
-          Only {player.name} should look. Everyone else: look away.
-        </p>
-        <div className="h-24 w-24 rounded-full border-2 border-dashed border-[var(--line)] opacity-60" />
+    <Screen className="gap-6">
+      <div className="flex items-center justify-between">
+        <BrandMark small />
+        <span className="rounded-full border border-[var(--line)] px-3 py-1 text-xs text-[var(--muted)]">
+          {done.length}/{players.length} seen
+        </span>
       </div>
-      <Button variant="gold" fullWidth sfx="reveal" onClick={confirmPass}>
-        I’m {player.name} — show my secret
-      </Button>
+
+      <div>
+        <PhaseLabel>Deal</PhaseLabel>
+        <h1 className="font-[family-name:var(--font-display)] text-3xl text-[var(--paper)]">
+          Tap your name
+        </h1>
+        <p className="mt-2 text-sm text-[var(--muted)]">
+          Pass the phone around the table. Tap your own card, read your
+          secret, hide it, and hand the phone to the next person.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-2 gap-3">
+        {waiting.map((p) => (
+          <button
+            key={p.id}
+            type="button"
+            onClick={() => {
+              playSfx("reveal");
+              openReveal(p.id);
+            }}
+            className="rounded-2xl border border-[var(--gold)]/60 bg-[var(--gold)]/10 px-3 py-5 text-center font-[family-name:var(--font-display)] text-xl text-[var(--paper)] transition active:scale-95"
+          >
+            {p.name}
+          </button>
+        ))}
+      </div>
+
+      {done.length > 0 && (
+        <div>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--muted)]">
+            Already seen
+          </p>
+          <div className="grid grid-cols-2 gap-2">
+            {done.map((p) => (
+              <div
+                key={p.id}
+                className="rounded-xl border border-[var(--line)] px-3 py-2.5 text-center text-sm text-[var(--muted)] line-through"
+              >
+                {p.name}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </Screen>
   );
 }
@@ -48,12 +81,12 @@ export function RevealScreen() {
   const state = useGameStore();
   const player = selectCurrentRevealPlayer(state);
   const hideReveal = useGameStore((s) => s.hideReveal);
-  const idx = state.revealIndex;
-  const total = state.dealOrder.length;
+  const seen = state.revealedIds.length + 1;
+  const total = state.players.length;
 
   if (!player) return null;
 
-  const isLast = idx >= total - 1;
+  const isLast = seen >= total;
   const isMrWhite = player.role === "mr_white";
 
   return (
@@ -61,7 +94,7 @@ export function RevealScreen() {
       <div className="flex items-center justify-between">
         <BrandMark small />
         <span className="text-xs text-[var(--muted)]">
-          {idx + 1}/{total}
+          {seen}/{total}
         </span>
       </div>
 
